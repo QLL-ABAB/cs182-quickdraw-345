@@ -1,0 +1,18 @@
+Collecting sympy==1.14.0
+  Downloading sympy-1.14.0-py3-none-any.whl.metadata (12 kB)
+Collecting jinja2
+  Downloading jinja2-3.1.6-py3-none-any.whl.metadata (2.9 kB)
+Collecting mpmath
+  Downloading mpmath-1.4.1-py3-none-any.whl.metadata (9.1 kB)
+  Downloading mpmath-1.3.0-py3-none-any.whl.metadata (8.6 kB)
+Collecting MarkupSafe>=2.0 (from jinja2)
+  Downloading markupsafe-3.0.4-cp313-cp313-win_amd64.whl.metadata (2.8 kB)
+Downloading sympy-1.14.0-py3-none-any.whl (6.3 MB)
+   ---------------------------------------- 6.3/6.3 MB 5.1 MB/s  0:00:01
+Downloading mpmath-1.3.0-py3-none-any.whl (536 kB)
+   ---------------------------------------- 536.2/536.2 kB 4.5 MB/s  0:00:00
+Downloading jinja2-3.1.6-py3-none-any.whl (134 kB)
+Downloading markupsafe-3.0.4-cp313-cp313-win_amd64.whl (14 kB)
+Installing collected packages: mpmath, sympy, MarkupSafe, jinja2
+
+Successfully installed MarkupSafe-3.0.4 jinja2-3.1.6 mpmath-1.3.0 sympy-1.14.0

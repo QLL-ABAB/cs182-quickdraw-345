@@ -1,0 +1,9 @@
+test pilot 10350 51387
+2.13.0+cu130 NVIDIA GeForce RTX 4090 (13662552064, 25241190400)
+4 first 13.8 s 340 MiB
+4 last 16.71 s 340 MiB
+4 critical 24.6 s 340 MiB
+8 first 34.36 s 340 MiB
+8 last 36.47 s 340 MiB
+8 critical 44.06 s 340 MiB
+DONE outputs/robust.json 44.07

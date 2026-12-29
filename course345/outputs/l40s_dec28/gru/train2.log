@@ -1,0 +1,10 @@
+{"model": "gru", "parameters": 648153, "args": {"name": "gru", "work": "runs/gru", "seed": 42, "batch": 384, "side": 64, "epochs": 16, "until": 1, "lr": 0.002, "order": false, "fraction": 0.26, "limit": 0}, "start": 0, "device": "NVIDIA L40S"}
+{"loaded_seconds": 0.44751977920532227, "train": 483000, "val": 103500}
+{"epoch": 1, "step": 1, "steps": 1338, "seen": 384, "loss": 6.09158, "seconds": 0.75, "peakMB": 269}
+{"epoch": 1, "step": 50, "steps": 1338, "seen": 18176, "loss": 5.8304, "seconds": 1.53, "peakMB": 814}
+{"epoch": 1, "step": 300, "steps": 1338, "seen": 107968, "loss": 5.02441, "seconds": 4.11, "peakMB": 814}
+{"epoch": 1, "step": 600, "steps": 1338, "seen": 217084, "loss": 4.46351, "seconds": 7.19, "peakMB": 814}
+{"epoch": 1, "step": 900, "steps": 1338, "seen": 325800, "loss": 4.05229, "seconds": 12.94, "peakMB": 814}
+{"epoch": 1, "step": 1200, "steps": 1338, "seen": 432636, "loss": 3.75322, "seconds": 21.16, "peakMB": 814}
+{"epoch": 1, "step": 1338, "steps": 1338, "seen": 483000, "loss": 3.63366, "seconds": 25.04, "peakMB": 814}
+{"epoch": 1, "train_n": 483000, "loss": 3.6336609730848863, "seconds": 26.34374451637268, "val_n": 10350, "k3": 0.44173913043478263, "full": 0.5893719806763285}

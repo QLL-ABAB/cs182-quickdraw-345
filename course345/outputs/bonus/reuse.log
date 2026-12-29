@@ -1,0 +1,42 @@
+E:\miniconda3\Lib\site-packages\sklearn\base.py:442: InconsistentVersionWarning: Trying to unpickle estimator _BinMapper from version 1.9.0 when using version 1.7.2. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+E:\miniconda3\Lib\site-packages\sklearn\base.py:442: InconsistentVersionWarning: Trying to unpickle estimator HistGradientBoostingRegressor from version 1.9.0 when using version 1.7.2. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+start cuda 2.8.0+cu128 4.12.0 10350
+clean 0 450 2304 1.2
+clean 0 2250 2245 3.8
+clean 0 4050 2313 6.5
+clean 0 5850 2110 9.2
+clean 0 7650 2257 11.7
+clean 0 9450 2234 14.5
+done clean 0 16.5
+critical 8 450 21636 24.2
+critical 8 2250 19920 53.9
+critical 8 4050 20568 83.8
+critical 8 5850 19332 113.7
+critical 8 7650 21000 141.9
+critical 8 9450 21144 170.3
+done critical 8 186.4
+last 8 450 5400 189.6
+last 8 2250 5400 202.3
+last 8 4050 5400 217.1
+last 8 5850 5400 230.7
+last 8 7650 5400 245.4
+last 8 9450 5400 259.1
+done last 8 267.3
+critical 4 450 21636 275.1
+critical 4 2250 19920 306.0
+critical 4 4050 20568 335.2
+critical 4 5850 19332 366.6
+critical 4 7650 21000 400.4
+critical 4 9450 21144 436.8
+done critical 4 451.9
+last 4 450 5400 455.3
+last 4 2250 5400 469.1
+last 4 4050 5400 482.9
+last 4 5850 5400 496.0
+last 4 7650 5400 509.8
+last 4 9450 5400 522.9
+done last 4 530.6

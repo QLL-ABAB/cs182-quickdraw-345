@@ -1,0 +1,29 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "~/cs182_work/study/fast_train.py", line 180, in <module>
+    train(p.parse_args())
+  File "~/cs182_work/study/fast_train.py", line 109, in train
+    net=model(args.name,args.side)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/cs182_work/study/fast_train.py", line 82, in model
+    if name in POINTS:return build_seq(name).cuda()
+                             ^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniconda3/envs/learner312/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1097, in cuda
+    return self._apply(lambda t: t.cuda(device))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniconda3/envs/learner312/lib/python3.12/site-packages/torch/nn/modules/module.py", line 934, in _apply
+    module._apply(fn)
+  File "/root/miniconda3/envs/learner312/lib/python3.12/site-packages/torch/nn/modules/rnn.py", line 304, in _apply
+    self._init_flat_weights()
+  File "/root/miniconda3/envs/learner312/lib/python3.12/site-packages/torch/nn/modules/rnn.py", line 228, in _init_flat_weights
+    self.flatten_parameters()
+  File "/root/miniconda3/envs/learner312/lib/python3.12/site-packages/torch/nn/modules/rnn.py", line 260, in flatten_parameters
+    or not torch.backends.cudnn.is_acceptable(fw)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniconda3/envs/learner312/lib/python3.12/site-packages/torch/backends/cudnn/__init__.py", line 141, in is_acceptable
+    if not _init():
+           ^^^^^^^
+  File "/root/miniconda3/envs/learner312/lib/python3.12/site-packages/torch/backends/cudnn/__init__.py", line 74, in _init
+    raise RuntimeError(
+RuntimeError: cuDNN version incompatibility: PyTorch was compiled  against (9, 19, 0) but found runtime version (9, 7, 1). PyTorch already comes bundled with cuDNN. One option to resolving this error is to ensure PyTorch can find the bundled cuDNN. Looks like your LD_LIBRARY_PATH contains incompatible version of cudnn. Please either remove it from the path or install cudnn (9, 19, 0)

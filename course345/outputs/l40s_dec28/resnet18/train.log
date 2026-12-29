@@ -1,0 +1,10 @@
+{"model": "resnet18", "parameters": 11345241, "args": {"name": "resnet18", "work": "runs/resnet18", "seed": 42, "batch": 384, "side": 64, "epochs": 16, "until": 1, "lr": 0.002, "order": false, "fraction": 0.26, "limit": 0}, "start": 0, "device": "NVIDIA L40S"}
+{"loaded_seconds": 7.963320016860962, "train": 483000, "val": 103500}
+{"epoch": 1, "step": 1, "steps": 1258, "seen": 384, "loss": 5.96272, "seconds": 0.93, "peakMB": 975}
+{"epoch": 1, "step": 50, "steps": 1258, "seen": 19200, "loss": 5.40634, "seconds": 2.14, "peakMB": 1102}
+{"epoch": 1, "step": 300, "steps": 1258, "seen": 115200, "loss": 4.11097, "seconds": 7.63, "peakMB": 1102}
+{"epoch": 1, "step": 600, "steps": 1258, "seen": 230400, "loss": 3.5462, "seconds": 14.37, "peakMB": 1102}
+{"epoch": 1, "step": 900, "steps": 1258, "seen": 345600, "loss": 3.2534, "seconds": 20.98, "peakMB": 1102}
+{"epoch": 1, "step": 1200, "steps": 1258, "seen": 460800, "loss": 3.06587, "seconds": 27.72, "peakMB": 1102}
+{"epoch": 1, "step": 1258, "steps": 1258, "seen": 483000, "loss": 3.03742, "seconds": 29.02, "peakMB": 1102}
+{"epoch": 1, "train_n": 483000, "loss": 3.0374236542443063, "seconds": 29.59261679649353, "val_n": 10350, "k3": 0.4260869565217391, "full": 0.5622222222222222}

@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+# Raw course dataset & local caches
+course345/data/raw/
+data/raw/
+*.zip
+*.tar.gz
+
+# Large binary weights & intermediate caches (distributed via GitHub Releases)
+*.pt
+*.pth
+*.pkl
+*.joblib
+*.onnx
+*.safetensors
+*.npy
+*.npz
+!course345/outputs/aug29/policy/base.npz
+!course345/outputs/aug29/policy/geometry.npz
+!course345/outputs/aug29/policy/ink.npz
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

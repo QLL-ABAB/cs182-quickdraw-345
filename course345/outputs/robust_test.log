@@ -1,0 +1,8 @@
+test_full_rerender_matches_suffix_replay (study.robust_test.TestRobust.test_full_rerender_matches_suffix_replay) ... ok
+test_replay (study.robust_test.TestRobust.test_replay) ... ok
+test_search (study.robust_test.TestRobust.test_search) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 1.391s
+
+OK

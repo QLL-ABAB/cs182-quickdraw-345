@@ -1,0 +1,44 @@
+{
+  "val_transformer": {
+    "sha256": "79ae8d0fc840bdfd86205ce9deb5b704e073bb6662c96964cab3966c1e42f8e1",
+    "n_prefixes": 513035,
+    "top1_changed": 0,
+    "max_top5_score_error": 0.0,
+    "peak_mib": 138
+  },
+  "val_resnet18": {
+    "sha256": "ccfbe08317b41b4acd48be4f352b2219405eaded27ca138932b1c89368bc3f0a",
+    "n_prefixes": 513035,
+    "top1_changed": 0,
+    "max_top5_score_error": 0.0,
+    "peak_mib": 956
+  },
+  "val_vit": {
+    "sha256": "5c1eda4e87fb8b28799621afa88aef2582775d9bc887c1e73b01e9b5ba884422",
+    "n_prefixes": 513035,
+    "top1_changed": 0,
+    "max_top5_score_error": 0.0,
+    "peak_mib": 956
+  },
+  "test_transformer": {
+    "sha256": "79ae8d0fc840bdfd86205ce9deb5b704e073bb6662c96964cab3966c1e42f8e1",
+    "n_prefixes": 511602,
+    "top1_changed": 0,
+    "max_top5_score_error": 0.0,
+    "peak_mib": 956
+  },
+  "test_resnet18": {
+    "sha256": "ccfbe08317b41b4acd48be4f352b2219405eaded27ca138932b1c89368bc3f0a",
+    "n_prefixes": 511602,
+    "top1_changed": 0,
+    "max_top5_score_error": 0.0,
+    "peak_mib": 956
+  },
+  "test_vit": {
+    "sha256": "5c1eda4e87fb8b28799621afa88aef2582775d9bc887c1e73b01e9b5ba884422",
+    "n_prefixes": 511602,
+    "top1_changed": 0,
+    "max_top5_score_error": 0.0,
+    "peak_mib": 956
+  }
+}

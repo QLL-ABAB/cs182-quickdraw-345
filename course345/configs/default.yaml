@@ -1,0 +1,33 @@
+# CS182 Problem #1: Quick, Draw! Recognition from Early Strokes
+# 组内实验参数参考。Runner 的 --config 读取实验生成的 config.json，不读取此模板。
+
+seed: 42
+
+dataset:
+  raw_dir: "data/raw"
+  processed_dir: "data/processed"
+  num_categories: 345
+  sketches_per_category: 2000
+  split:
+    seed: 42
+    group_duplicates: true
+    train: 0.70
+    val: 0.15
+    test: 0.15
+  raster_size: 128
+
+# 供后续训练代码参考。几何逻辑回归的训练参数见 configs/geometry_lr.toml。
+training:
+  batch_size: 128
+  epochs: 30
+  learning_rate: 1.0e-3
+  weight_decay: 1.0e-4
+
+stopping_policy:
+  policy: confidence
+  threshold: 0.8
+  patience: 2
+  # fixed 的示例预算，15 笔不限制其他策略。
+  fixed_budgets: [1, 2, 3, 4, 5, 6, 8, 10, 12, 15]
+  # 验证集阈值对比示例，每次运行选择一个阈值。
+  confidence_thresholds: [0.50, 0.60, 0.70, 0.80, 0.85, 0.90, 0.95]

@@ -1,0 +1,5 @@
+gray42 2 smoke 2.8.0+cu128 NVIDIA GeForce RTX 4090
+train 5445 validation 1127 seconds 1.2178599834442139
+epoch 1 loss 2.85723 val_prefix 0.10115 seconds 1.9
+epoch 2 loss 2.30920 val_prefix 0.04880 seconds 2.0
+DONE gray42 2.057292938232422

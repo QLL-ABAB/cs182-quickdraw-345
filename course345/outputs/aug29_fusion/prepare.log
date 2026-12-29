@@ -1,0 +1,21 @@
+2026-12-29 07:01:32 val resnet18 0 peak MiB 934 0
+2026-12-29 07:02:20 val resnet18 400 peak MiB 1126 0
+2026-12-29 07:03:19 val resnet18 800 peak MiB 1126 0
+2026-12-29 07:04:19 val resnet18 1200 peak MiB 1126 0
+2026-12-29 07:04:39 val resnet18 done 0 0.0
+2026-12-29 07:04:41 val vit 0 peak MiB 1128 0
+2026-12-29 07:05:32 val vit 400 peak MiB 1128 0
+2026-12-29 07:06:21 val vit 800 peak MiB 1128 0
+2026-12-29 07:07:11 val vit 1200 peak MiB 1128 0
+2026-12-29 07:07:28 val vit done 0 0.0
+2026-12-29 07:07:30 test resnet18 0 peak MiB 1128 0
+2026-12-29 07:08:30 test resnet18 400 peak MiB 1128 0
+2026-12-29 07:09:30 test resnet18 800 peak MiB 1128 0
+2026-12-29 07:10:26 test resnet18 1200 peak MiB 1128 0
+2026-12-29 07:10:45 test resnet18 done 0 0.0
+2026-12-29 07:10:46 test vit 0 peak MiB 1128 0
+2026-12-29 07:11:25 test vit 400 peak MiB 1128 0
+2026-12-29 07:11:59 test vit 800 peak MiB 1128 0
+2026-12-29 07:12:23 test vit 1200 peak MiB 1128 0
+2026-12-29 07:12:31 test vit done 0 0.0
+2026-12-29 07:12:31 vision complete

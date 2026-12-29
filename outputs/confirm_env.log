@@ -1,0 +1,8 @@
+Looking in indexes: https://download.pytorch.org/whl/cpu
+Collecting torch==2.8.0
+  Downloading https://download-r2.pytorch.org/whl/cpu/torch-2.8.0%2Bcpu-cp313-cp313-win_amd64.whl.metadata (29 kB)
+Downloading https://download-r2.pytorch.org/whl/cpu/torch-2.8.0%2Bcpu-cp313-cp313-win_amd64.whl (619.4 MB)
+   ---------------------------------------- 619.4/619.4 MB 9.7 MB/s  0:00:45
+Installing collected packages: torch
+Successfully installed torch-2.8.0+cpu
+WARNING: Target directory ~\Desktop\cs182pj\outputs\confirm_lib\bin already exists. Specify --upgrade to force replacement.

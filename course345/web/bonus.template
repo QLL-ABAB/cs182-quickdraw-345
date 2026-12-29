@@ -1,0 +1,74 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="UTF-8"><title>等待一笔的收益与风险 · CS182</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+:root{--red:#884748;--ink:#272530;--bg:#faf8f3;--rule:#d9d5cb;--teal:#425e65}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);font:17px/1.78 "Microsoft YaHei",sans-serif;color:var(--ink)}
+nav{position:sticky;top:0;background:var(--ink);padding:12px 4vw;display:flex;gap:24px;align-items:center;overflow:auto;white-space:nowrap;font-size:15px}
+nav a,nav b{color:white;text-decoration:none}nav b{margin-right:auto}main{max-width:1030px;margin:auto;padding:44px 5vw 90px}
+section{scroll-margin-top:68px;margin-top:48px;border-top:1px solid var(--rule);padding-top:30px}
+h1,h2{font-family:SimSun,serif;line-height:1.27;margin:12px 0}h1{font-size:clamp(36px,5vw,60px)}h2{font-size:clamp(26px,3vw,36px)}
+h3{margin:25px 0 4px;font-size:20px}p{margin:10px 0}strong,.tag{color:var(--red)}.tag{font-size:15px;font-weight:bold;letter-spacing:1px}
+.intro{font-size:21px;max-width:39em}.bar{background:#e6edec;padding:15px 20px;margin:16px 0}
+.note,small{font-size:15px;color:#575b60}select{font:inherit;color:var(--ink);background:#fffdf9;border:1px solid #aba699;border-radius:5px;padding:4px;margin-left:6px;max-width:100%}
+.ctrl{display:flex;gap:14px;align-items:center;flex-wrap:wrap;font-size:16px;margin:20px 0}
+.sheet{overflow:auto;margin:16px 0}table{border-collapse:collapse;width:100%;white-space:nowrap;text-align:right;font-size:15px}th,td{padding:9px 10px;border-bottom:1px solid var(--rule)}th{background:#e3eaeb}th:first-child,td:first-child{text-align:left}
+tr.hi{background:#f3e6e2;color:var(--red);font-weight:bold}
+details{padding:14px 0;border-top:1px solid var(--rule)}summary{cursor:pointer;color:var(--teal);font-weight:bold}
+.path{overflow-wrap:anywhere;font-family:monospace}a{color:var(--red)}
+@media(max-width:650px){body{font-size:16px}nav{gap:17px;font-size:14px}nav b{display:none}main{padding-top:26px}.intro{font-size:18px}.sheet{margin-right:-4vw}td,th{padding:8px}section{margin-top:32px}.bar{padding:12px}}
+</style></head><body><nav><b>CS182　/　Quick, Draw!</b><a href="#a">等待监督</a><a href="#limit">三笔上限</a><a href="#c">扰动对照</a><a href="#check">证据边界</a></nav>
+<main><div class="tag">345 类课程集　 /　实验研习册 · 补充验证</div>
+<h1>多看一笔，究竟值在哪里？</h1>
+<p class="intro">用同样的网络识别草图，换一种办法决定何时交卷。只允许看三笔时，学会等待仍有小幅收益。换成针对不同策略挑选的扰动，领先者却会改变。</p>
+<p>先看一个反例。把针对置信度规则挑出的画交给两个策略，等待策略领先 <strong>15.79 个百分点</strong>。换成针对等待策略挑出的画，等待策略落后 <strong>4.27 个百分点</strong>。这两次比较用的是同一批原画、同样的首笔 ±8 位移和 12 次候选搜索。<a href="#c">查看完整对照</a></p>
+<section id="a"><div class="tag">01　 BONUS A</div><h2>怎样区分“我可能错了”和“等了能改对”？</h2>
+<p>第一种模型学习现在是否答错。第二种模型给下一笔的变化打分，错变对记 +1，对变错记 −1，其他情况记 0。两者都用训练集的三折折外预测，使用同样的九个输入和同样大小的回归树。两者都按各自的验证集阈值决定等还是停。</p>
+<div class="ctrl"><label>参照上限<select id="k"><option>2</option><option selected>3</option><option>4</option><option>5</option><option>7</option></select> 笔</label><label>识别模型种子<select id="seed"><option value="mean">三个种子平均</option><option>42</option><option>73</option><option>91</option></select></label></div><div id="ta"></div>
+<p class="note">差值统一用九特征单步模型减去所在行，单位为百分点。区间是同一张图配对差的 95% 正态近似区间。种子平均先按原画平均三个差值。每个策略用种子 42 的验证数据定阈值并迁移，实际成本有轻微差异。横向滑动可读完整表格。</p>
+<div class="bar">看三笔档三种子平均。只靠笔数和置信度已达到 60.93%。在当前四项上加入历史，增益为 0.23 个百分点。把监督目标换成当前错误，准确率降至 59.48%。对这些模型来说，学什么比增加历史特征影响更大。</div>
+<details><summary>输入、两步标签与重训版本</summary><p>当前四项是笔数、最高概率、前两名之差和熵。历史五项是首选是否不变、连续相同次数、置信度变化、概率差变化及熵变化。只给置信度一项的模型也训练回归树，和原来的直接置信度门槛不同。</p><p>两步模型预测最多再看两笔后，正确性变化除以实际新增笔数。如果只剩一笔，就用那一笔。实际只等一步再重新判断。三笔档中，单步减两步的区间跨零。没有证据支持换成两步就能解决葡萄一类的失败。</p><p>消融统一使用本机同版本重训的模型。种子 42 的九特征单步版为 61.30%，最初冻结版为 61.32%。表中三个种子指不同的 CNN，共用同一个等待回归器。训练、验证、测试划分始终不变。</p></details>
+<h3>回归树输出的数值有实际含义吗？</h3><p>按原冻结模型预测值分组，看每组实际多等一笔后发生的事。净收益是错变对比例减对变错比例。</p><div id="bins"></div>
+<p class="note">分母是全部 408,102 个还有下一笔的测试前缀，含策略已经交卷之后的反事实回放。长图会贡献更多前缀。这张表描述分组均值，不能当作单图保证。</p></section>
+<section id="limit"><div class="tag">02　更严格的预算</div><h2>如果任何一幅画都不能超过三笔呢？</h2>
+<p>原实验对齐平均笔数，允许给某些图多看几笔。这里把两种规则都限制到第三笔，先用原置信度规则加上限得到验证集平均 2.107 笔，再单独匹配等待门槛。等待门槛从 0.1415 变为 0.1888。</p>
+<div id="cap"></div><p class="bar">三种子平均，等待策略领先 0.51 个百分点，同时平均少看 0.006 笔。允许在图之间调配更多笔数时，等待策略的优势更大。两项实验的平均成本也不同，不能把增益差额全归因于硬上限。</p></section>
+<section id="c"><div class="tag">03　 BONUS A × C+</div><h2>谁挑的扰动，会改变结论吗？</h2>
+<p>每类取 30 张，共 10,350 张。每幅图修改一笔中最多 8 个连续点，每个点的横、纵坐标独立加或减相同的幅度。首笔、关键笔和末笔沿用原实验的位置与点数。关键笔由灰度 CNN 的概率分布变化选出。</p>
+<div class="ctrl"><label>位置<select id="pos"><option value="first">首笔</option><option value="critical">关键笔</option><option value="last">末笔</option></select></label>
+<label>单轴位移<select id="eps"><option>8</option><option>4</option></select></label></div>
+<div id="tc"></div><p class="note">准确率差与区间按百分点计，均笔为测试实际开销。同一行两种规则都使用灰度 CNN。各自搜索时，两种策略看到的扰动可以不同。其余行给两种策略同一份输入。搜索在 12 个候选中优先选更早且错误的回答，其次选答错的，再选真类概率更低的。置信度与等待阈值保留原始三笔档设置。</p>
+<h3>怎样比较“原本会答对，却提前答错”？</h3><p>通常的分母是各策略原先答对的图片。为了让比较更公平，这次还从两边都答对的同一批图计算。进一步限制到原本同一笔交卷且至少看了两笔，可以排除一开始就没有提前空间的样本。</p>
+<div class="ctrl"><label>比较分母<select id="subset"><option value="joint">双方原图都正确</option><option value="tied">双方都正确且同笔停止，至少两笔</option><option value="own">各自原图正确</option></select></label></div>
+<div id="te"></div><p id="exp" class="bar"></p>
+<details open><summary>为什么还要看平均笔数和末笔？</summary><p>首笔 ±8 各自搜索时，等待策略多用了 0.289 笔。此时不能把准确率差当作同成本收益。随机同输入时，它反而少用约 0.012 笔，准确率差仍为正。改在末笔实验里，模型若此前已经停止就不会受到影响。即使原本到末笔才交卷，修改末笔也无法让它更早交卷。因此末笔提前误判必为零，分类仍可被改变。</p></details></section>
+<section id="check"><div class="tag">04　复查与答辩</div><h2>哪些结论最经得起追问？</h2>
+<details open><summary>创新加分到底依据什么？</summary><p>课程指南第 2 页写的是创新想法或方法可加 10%，没有按 A 或 C 分配固定分值。题目明确允许比较同幅度的随机和针对性扰动。更有辨识度的贡献是从逐笔预测构造净纠错标签，把停止时刻纳入扰动评价，并用同一份输入检查结论会不会反转。</p></details>
+<details><summary>为什么数字和原始网页有细微差异？</summary><p id="audit"></p><p>原始横向表格仍然保留。新实验只在本次计算中配对，不拿新版准确率直接减旧版。扰动差值用 5,000 次按原图配对的百分位 bootstrap 区间。没有对所有对照进行多重检验校正。</p></details>
+<details><summary>还不能说明什么？</summary><p>本轮是看过原测试结果后的补充分析。没有新增独立盲测。候选搜索知道真类，不代表自然手抖的发生概率。位置相同、点数相同、坐标变化相同，视觉变化仍可能不同。没有把等待回归树与所有可能的序列策略比较过，也没有证明全局最优。</p></details>
+<p class="note path">记录以 course345 为根目录。训练与回放见 study/bonus_a.py、bonus_pair.py、bonus_cap.py、bonus_c.py、bonus_compare.py。对照表见 outputs/bonus/pair_scores.csv、pair_effects.csv、cap3.csv、paired/robust_c.csv、paired/paired_c.csv。完整操作见 docs/bonus_review.md。</p></section></main>
+<script>const D=__DATA__, $=id=>document.getElementById(id),p=x=>(x*100).toFixed(2)+'%',s=x=>Math.abs(+x)<1e-10?'0.00':(x>0?'+':'')+(x*100).toFixed(Math.abs(x)<.00005?3:2),f=x=>(+x).toFixed(3),avg=(v,k)=>v.reduce((a,b)=>a+Number(b[k]),0)/v.length
+function tab(id,h,rows,hi=-1){$(id).innerHTML='<div class="sheet" tabindex="0"><table><thead><tr>'+h.map(x=>'<th>'+x+'</th>').join('')+'</tr></thead><tbody>'+rows.map((a,i)=>'<tr class="'+(i===hi?'hi':'')+'">'+a.map(x=>'<td>'+x+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>'}
+const names={confidence:'仅置信度，预测收益',time_conf:'笔数与置信度',current:'当前四项',all:'全部九项，单步收益',error:'全部九项，预测当前错误',two:'全部九项，两步收益'}
+const edits={clean:'原图',random:'随机一次',fixed:'固定三笔策略挑选',confidence:'置信度策略挑选',value:'等待策略挑选',self:'各自搜索'}
+const ci=(r,k)=>s(r[k+'_lo'])+' 至 '+s(r[k+'_hi'])
+function A(){const k=$('k').value,seed=$('seed').value
+tab('ta',['回归模型','准确率','平均笔数','九项减本行','95% 配对区间'],Object.entries(names).map(([m,label])=>{let v=D.pair_scores.filter(x=>x.model==m&&x.k==k&&(seed=='mean'||x.seed==seed)),q=D.pair_effects.find(x=>x.k==k&&x.seed==seed&&x.all_minus==m);return [label,p(avg(v,'accuracy')),f(avg(v,'cost')),q?s(q.accuracy_delta):'参照',q?ci(q,'accuracy'):'—']}),3)}
+tab('bins',['分数范围（左闭右开）','前缀数','均分','错变对','对变错','实际净收益'],D.bins.map(x=>[x.low=='-inf'?'小于 0':x.high=='inf'?'至少 0.30':x.low+' 至 '+x.high,(+x.n).toLocaleString('en-US'),(+x.score).toFixed(4),p(x.fix),p(x.harm),s(x.gain)+' 个百分点']))
+tab('cap',['种子','置信度准确率','等待准确率','置信度均笔','等待均笔'],['42','73','91','平均'].map(a=>{let [b,c]=['confidence','value'].map(m=>D.cap3.filter(x=>x.policy==m&&(a=='平均'||x.seed==a)));return [a,p(avg(b,'accuracy')),p(avg(c,'accuracy')),f(avg(b,'mean')),f(avg(c,'mean'))]}),3)
+function C(){let where=x=>x.eps==$('eps').value&&x.position==$('pos').value,sub=$('subset').value
+let v=D.robust_c.filter(where),q=D.paired_c.filter(where),r1=[],r2=[]
+for(let [id,l] of Object.entries(edits)){
+let [b,c]=['confidence','value'].map(m=>v.find(x=>x.policy==m&&x.edit==id)),u=q.find(x=>x.edit==id)
+r1.push([l,p(b.acc),p(c.acc),f(b.avg),f(c.avg),s(u.accuracy),ci(u,'accuracy')])
+let calc=x=>sub=='own'?x.early_wrong_n+' / '+x.clean_correct_n+' ('+p(x.early_wrong)+')':x[sub+'_early_n']+' / '+x[sub+'_n']+' ('+p(x[sub+'_early'])+')'
+r2.push([l,calc(b),calc(c),sub=='own'?'分母不同':s(u[sub+'_early']),sub=='own'?'—':ci(u,sub+'_early')])}
+tab('tc',['候选来源','置信度准确率','等待准确率','置信度均笔','等待均笔','等待减置信度（百分点）','95% 区间'],r1,5)
+tab('te',['候选来源','置信度提前答错','等待提前答错','差值（百分点）','95% 区间'],r2,1)
+$('exp').textContent=sub=='own'?'各自答对的样本数不同，不宜直接把两列相减作为同一批图上的效果。':'这里的负差值表示等待规则提前答错得更少。正差值则要追问，对手是否专门挑出了这条规则最容易出错的样本。'}
+for(const id of ['k','seed'])$(id).onchange=A
+for(const id of ['eps','pos','subset'])$(id).onchange=C
+A();C()
+$('audit').textContent='新实验在本机 RTX 3060 上复用原模型和阈值。同 10,350 张原图的主实验缓存相比，置信度规则有 '+D.audit.confidence.t+' 张停止时刻不同，等待规则有 '+D.audit.value.t+' 张。未暴露到修改的画，直接复用干净前缀概率并核对停止时刻与类别。'
+</script></body></html>
+
+

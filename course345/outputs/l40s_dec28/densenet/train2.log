@@ -1,0 +1,10 @@
+{"model": "densenet", "parameters": 1664465, "args": {"name": "densenet", "work": "runs/densenet", "seed": 42, "batch": 384, "side": 64, "epochs": 16, "until": 1, "lr": 0.002, "order": false, "fraction": 0.26, "limit": 0}, "start": 0, "device": "NVIDIA L40S"}
+{"loaded_seconds": 8.207911252975464, "train": 483000, "val": 103500}
+{"epoch": 1, "step": 1, "steps": 1258, "seen": 384, "loss": 5.87961, "seconds": 1.01, "peakMB": 3103}
+{"epoch": 1, "step": 50, "steps": 1258, "seen": 19200, "loss": 5.69224, "seconds": 5.09, "peakMB": 3115}
+{"epoch": 1, "step": 300, "steps": 1258, "seen": 115200, "loss": 4.79282, "seconds": 22.44, "peakMB": 3115}
+{"epoch": 1, "step": 600, "steps": 1258, "seen": 230400, "loss": 4.12768, "seconds": 42.44, "peakMB": 3115}
+{"epoch": 1, "step": 900, "steps": 1258, "seen": 345600, "loss": 3.72068, "seconds": 63.98, "peakMB": 3115}
+{"epoch": 1, "step": 1200, "steps": 1258, "seen": 460800, "loss": 3.45705, "seconds": 88.71, "peakMB": 3115}
+{"epoch": 1, "step": 1258, "steps": 1258, "seen": 483000, "loss": 3.41741, "seconds": 93.56, "peakMB": 3115}
+{"epoch": 1, "train_n": 483000, "loss": 3.4174140786749483, "seconds": 94.93394923210144, "val_n": 10350, "k3": 0.4041545893719807, "full": 0.5340096618357488}

@@ -1,0 +1,704 @@
+﻿分类器,轮数,停止规则,参照上限,实际平均笔数,正确张数,测试张数,第一名正确率(%),原始记录
+坐标 Transformer,50,fixed,1,1.000000,26122,103500,25.238647,l40s_128_long/transformer/results.json
+坐标 Transformer,50,fixed,2,1.856415,52138,103500,50.374879,l40s_128_long/transformer/results.json
+坐标 Transformer,50,fixed,3,2.566184,64669,103500,62.482126,l40s_128_long/transformer/results.json
+坐标 Transformer,50,fixed,4,3.133507,71565,103500,69.144928,l40s_128_long/transformer/results.json
+坐标 Transformer,50,fixed,5,3.578696,75404,103500,72.854106,l40s_128_long/transformer/results.json
+坐标 Transformer,50,fixed,6,3.919643,77748,103500,75.118841,l40s_128_long/transformer/results.json
+坐标 Transformer,50,fixed,7,4.176870,79306,103500,76.624155,l40s_128_long/transformer/results.json
+坐标 Transformer,50,fixed,8,4.368889,80228,103500,77.514976,l40s_128_long/transformer/results.json
+坐标 Transformer,50,fixed,9,4.510947,80882,103500,78.146860,l40s_128_long/transformer/results.json
+坐标 Transformer,50,fixed,10,4.617082,81266,103500,78.517874,l40s_128_long/transformer/results.json
+坐标 Transformer,50,fixed,11,4.696135,81567,103500,78.808696,l40s_128_long/transformer/results.json
+坐标 Transformer,50,fixed,12,4.755169,81777,103500,79.011594,l40s_128_long/transformer/results.json
+坐标 Transformer,50,fixed,13,4.798676,81875,103500,79.106280,l40s_128_long/transformer/results.json
+坐标 Transformer,50,fixed,14,4.831179,81980,103500,79.207729,l40s_128_long/transformer/results.json
+坐标 Transformer,50,fixed,15,4.855304,82042,103500,79.267633,l40s_128_long/transformer/results.json
+坐标 Transformer,50,fixed,full,4.943014,82196,103500,79.416425,l40s_128_long/transformer/results.json
+坐标 Transformer,50,confidence,2,1.852792,49780,103500,48.096618,l40s_128_long/transformer/results.json
+坐标 Transformer,50,margin,2,1.853449,49633,103500,47.954589,l40s_128_long/transformer/results.json
+坐标 Transformer,50,confidence,3,2.559092,65284,103500,63.076329,l40s_128_long/transformer/results.json
+坐标 Transformer,50,margin,3,2.558618,64761,103500,62.571014,l40s_128_long/transformer/results.json
+坐标 Transformer,50,confidence,4,3.123401,73046,103500,70.575845,l40s_128_long/transformer/results.json
+坐标 Transformer,50,margin,4,3.126686,73032,103500,70.562319,l40s_128_long/transformer/results.json
+坐标 Transformer,50,confidence,5,3.564937,77331,103500,74.715942,l40s_128_long/transformer/results.json
+坐标 Transformer,50,margin,5,3.562261,77267,103500,74.654106,l40s_128_long/transformer/results.json
+坐标 Transformer,50,confidence,7,4.160261,80925,103500,78.188406,l40s_128_long/transformer/results.json
+坐标 Transformer,50,margin,7,4.160966,80885,103500,78.149758,l40s_128_long/transformer/results.json
+坐标 GRU,50,fixed,1,1.000000,25282,103500,24.427053,l40s_128_long/gru/results.json
+坐标 GRU,50,fixed,2,1.856415,49858,103500,48.171981,l40s_128_long/gru/results.json
+坐标 GRU,50,fixed,3,2.566184,62338,103500,60.229952,l40s_128_long/gru/results.json
+坐标 GRU,50,fixed,4,3.133507,68991,103500,66.657971,l40s_128_long/gru/results.json
+坐标 GRU,50,fixed,5,3.578696,72881,103500,70.416425,l40s_128_long/gru/results.json
+坐标 GRU,50,fixed,6,3.919643,75250,103500,72.705314,l40s_128_long/gru/results.json
+坐标 GRU,50,fixed,7,4.176870,76792,103500,74.195169,l40s_128_long/gru/results.json
+坐标 GRU,50,fixed,8,4.368889,77828,103500,75.196135,l40s_128_long/gru/results.json
+坐标 GRU,50,fixed,9,4.510947,78481,103500,75.827053,l40s_128_long/gru/results.json
+坐标 GRU,50,fixed,10,4.617082,78934,103500,76.264734,l40s_128_long/gru/results.json
+坐标 GRU,50,fixed,11,4.696135,79194,103500,76.515942,l40s_128_long/gru/results.json
+坐标 GRU,50,fixed,12,4.755169,79403,103500,76.717874,l40s_128_long/gru/results.json
+坐标 GRU,50,fixed,13,4.798676,79542,103500,76.852174,l40s_128_long/gru/results.json
+坐标 GRU,50,fixed,14,4.831179,79619,103500,76.926570,l40s_128_long/gru/results.json
+坐标 GRU,50,fixed,15,4.855304,79682,103500,76.987440,l40s_128_long/gru/results.json
+坐标 GRU,50,fixed,full,4.943014,79846,103500,77.145894,l40s_128_long/gru/results.json
+坐标 GRU,50,confidence,2,1.850744,46816,103500,45.232850,l40s_128_long/gru/results.json
+坐标 GRU,50,margin,2,1.856560,47265,103500,45.666667,l40s_128_long/gru/results.json
+坐标 GRU,50,confidence,3,2.556164,61755,103500,59.666667,l40s_128_long/gru/results.json
+坐标 GRU,50,margin,3,2.556879,61203,103500,59.133333,l40s_128_long/gru/results.json
+坐标 GRU,50,confidence,4,3.123140,69797,103500,67.436715,l40s_128_long/gru/results.json
+坐标 GRU,50,margin,4,3.125295,69734,103500,67.375845,l40s_128_long/gru/results.json
+坐标 GRU,50,confidence,5,3.558290,74189,103500,71.680193,l40s_128_long/gru/results.json
+坐标 GRU,50,margin,5,3.565565,74296,103500,71.783575,l40s_128_long/gru/results.json
+坐标 GRU,50,confidence,7,4.160792,78166,103500,75.522705,l40s_128_long/gru/results.json
+坐标 GRU,50,margin,7,4.163932,78200,103500,75.555556,l40s_128_long/gru/results.json
+ResNet-18,50,fixed,1,1.000000,25790,103500,24.917874,l40s_128_long/resnet18/results.json
+ResNet-18,50,fixed,2,1.856415,51460,103500,49.719807,l40s_128_long/resnet18/results.json
+ResNet-18,50,fixed,3,2.566184,64330,103500,62.154589,l40s_128_long/resnet18/results.json
+ResNet-18,50,fixed,4,3.133507,71216,103500,68.807729,l40s_128_long/resnet18/results.json
+ResNet-18,50,fixed,5,3.578696,75000,103500,72.463768,l40s_128_long/resnet18/results.json
+ResNet-18,50,fixed,6,3.919643,77369,103500,74.752657,l40s_128_long/resnet18/results.json
+ResNet-18,50,fixed,7,4.176870,78842,103500,76.175845,l40s_128_long/resnet18/results.json
+ResNet-18,50,fixed,8,4.368889,79755,103500,77.057971,l40s_128_long/resnet18/results.json
+ResNet-18,50,fixed,9,4.510947,80426,103500,77.706280,l40s_128_long/resnet18/results.json
+ResNet-18,50,fixed,10,4.617082,80779,103500,78.047343,l40s_128_long/resnet18/results.json
+ResNet-18,50,fixed,11,4.696135,81040,103500,78.299517,l40s_128_long/resnet18/results.json
+ResNet-18,50,fixed,12,4.755169,81242,103500,78.494686,l40s_128_long/resnet18/results.json
+ResNet-18,50,fixed,13,4.798676,81344,103500,78.593237,l40s_128_long/resnet18/results.json
+ResNet-18,50,fixed,14,4.831179,81421,103500,78.667633,l40s_128_long/resnet18/results.json
+ResNet-18,50,fixed,15,4.855304,81466,103500,78.711111,l40s_128_long/resnet18/results.json
+ResNet-18,50,fixed,full,4.943014,81598,103500,78.838647,l40s_128_long/resnet18/results.json
+ResNet-18,50,confidence,2,1.854966,49688,103500,48.007729,l40s_128_long/resnet18/results.json
+ResNet-18,50,margin,2,1.853449,49384,103500,47.714010,l40s_128_long/resnet18/results.json
+ResNet-18,50,confidence,3,2.556300,64914,103500,62.718841,l40s_128_long/resnet18/results.json
+ResNet-18,50,margin,3,2.553150,64544,103500,62.361353,l40s_128_long/resnet18/results.json
+ResNet-18,50,confidence,4,3.111633,72824,103500,70.361353,l40s_128_long/resnet18/results.json
+ResNet-18,50,margin,4,3.116686,72741,103500,70.281159,l40s_128_long/resnet18/results.json
+ResNet-18,50,confidence,5,3.553034,77032,103500,74.427053,l40s_128_long/resnet18/results.json
+ResNet-18,50,margin,5,3.554348,77021,103500,74.416425,l40s_128_long/resnet18/results.json
+ResNet-18,50,confidence,7,4.165324,80635,103500,77.908213,l40s_128_long/resnet18/results.json
+ResNet-18,50,margin,7,4.165671,80609,103500,77.883092,l40s_128_long/resnet18/results.json
+DenseNet-BC,50,fixed,1,1.000000,24236,103500,23.416425,l40s_128_long/densenet/results.json
+DenseNet-BC,50,fixed,2,1.856415,49327,103500,47.658937,l40s_128_long/densenet/results.json
+DenseNet-BC,50,fixed,3,2.566184,62521,103500,60.406763,l40s_128_long/densenet/results.json
+DenseNet-BC,50,fixed,4,3.133507,69691,103500,67.334300,l40s_128_long/densenet/results.json
+DenseNet-BC,50,fixed,5,3.578696,73751,103500,71.257005,l40s_128_long/densenet/results.json
+DenseNet-BC,50,fixed,6,3.919643,76204,103500,73.627053,l40s_128_long/densenet/results.json
+DenseNet-BC,50,fixed,7,4.176870,77824,103500,75.192271,l40s_128_long/densenet/results.json
+DenseNet-BC,50,fixed,8,4.368889,78850,103500,76.183575,l40s_128_long/densenet/results.json
+DenseNet-BC,50,fixed,9,4.510947,79507,103500,76.818357,l40s_128_long/densenet/results.json
+DenseNet-BC,50,fixed,10,4.617082,79912,103500,77.209662,l40s_128_long/densenet/results.json
+DenseNet-BC,50,fixed,11,4.696135,80179,103500,77.467633,l40s_128_long/densenet/results.json
+DenseNet-BC,50,fixed,12,4.755169,80381,103500,77.662802,l40s_128_long/densenet/results.json
+DenseNet-BC,50,fixed,13,4.798676,80486,103500,77.764251,l40s_128_long/densenet/results.json
+DenseNet-BC,50,fixed,14,4.831179,80562,103500,77.837681,l40s_128_long/densenet/results.json
+DenseNet-BC,50,fixed,15,4.855304,80624,103500,77.897585,l40s_128_long/densenet/results.json
+DenseNet-BC,50,fixed,full,4.943014,80775,103500,78.043478,l40s_128_long/densenet/results.json
+DenseNet-BC,50,confidence,2,1.852377,46913,103500,45.326570,l40s_128_long/densenet/results.json
+DenseNet-BC,50,margin,2,1.856116,47033,103500,45.442512,l40s_128_long/densenet/results.json
+DenseNet-BC,50,confidence,3,2.564386,62344,103500,60.235749,l40s_128_long/densenet/results.json
+DenseNet-BC,50,margin,3,2.560106,61763,103500,59.674396,l40s_128_long/densenet/results.json
+DenseNet-BC,50,confidence,4,3.128879,70551,103500,68.165217,l40s_128_long/densenet/results.json
+DenseNet-BC,50,margin,4,3.127034,70387,103500,68.006763,l40s_128_long/densenet/results.json
+DenseNet-BC,50,confidence,5,3.566290,75107,103500,72.567150,l40s_128_long/densenet/results.json
+DenseNet-BC,50,margin,5,3.564560,75041,103500,72.503382,l40s_128_long/densenet/results.json
+DenseNet-BC,50,confidence,7,4.162077,79257,103500,76.576812,l40s_128_long/densenet/results.json
+DenseNet-BC,50,margin,7,4.164560,79233,103500,76.553623,l40s_128_long/densenet/results.json
+ConvNeXt,50,fixed,1,1.000000,24519,103500,23.689855,l40s_128_long/convnext/results.json
+ConvNeXt,50,fixed,2,1.856415,48922,103500,47.267633,l40s_128_long/convnext/results.json
+ConvNeXt,50,fixed,3,2.566184,61567,103500,59.485024,l40s_128_long/convnext/results.json
+ConvNeXt,50,fixed,4,3.133507,68319,103500,66.008696,l40s_128_long/convnext/results.json
+ConvNeXt,50,fixed,5,3.578696,72194,103500,69.752657,l40s_128_long/convnext/results.json
+ConvNeXt,50,fixed,6,3.919643,74622,103500,72.098551,l40s_128_long/convnext/results.json
+ConvNeXt,50,fixed,7,4.176870,76209,103500,73.631884,l40s_128_long/convnext/results.json
+ConvNeXt,50,fixed,8,4.368889,77103,103500,74.495652,l40s_128_long/convnext/results.json
+ConvNeXt,50,fixed,9,4.510947,77798,103500,75.167150,l40s_128_long/convnext/results.json
+ConvNeXt,50,fixed,10,4.617082,78185,103500,75.541063,l40s_128_long/convnext/results.json
+ConvNeXt,50,fixed,11,4.696135,78438,103500,75.785507,l40s_128_long/convnext/results.json
+ConvNeXt,50,fixed,12,4.755169,78612,103500,75.953623,l40s_128_long/convnext/results.json
+ConvNeXt,50,fixed,13,4.798676,78729,103500,76.066667,l40s_128_long/convnext/results.json
+ConvNeXt,50,fixed,14,4.831179,78818,103500,76.152657,l40s_128_long/convnext/results.json
+ConvNeXt,50,fixed,15,4.855304,78860,103500,76.193237,l40s_128_long/convnext/results.json
+ConvNeXt,50,fixed,full,4.943014,78999,103500,76.327536,l40s_128_long/convnext/results.json
+ConvNeXt,50,confidence,2,1.848918,47049,103500,45.457971,l40s_128_long/convnext/results.json
+ConvNeXt,50,margin,2,1.848899,46738,103500,45.157488,l40s_128_long/convnext/results.json
+ConvNeXt,50,confidence,3,2.557014,61616,103500,59.532367,l40s_128_long/convnext/results.json
+ConvNeXt,50,margin,3,2.559372,61462,103500,59.383575,l40s_128_long/convnext/results.json
+ConvNeXt,50,confidence,4,3.123469,69447,103500,67.098551,l40s_128_long/convnext/results.json
+ConvNeXt,50,margin,4,3.127681,69266,103500,66.923671,l40s_128_long/convnext/results.json
+ConvNeXt,50,confidence,5,3.566068,73765,103500,71.270531,l40s_128_long/convnext/results.json
+ConvNeXt,50,margin,5,3.566686,73694,103500,71.201932,l40s_128_long/convnext/results.json
+ConvNeXt,50,confidence,7,4.159391,77613,103500,74.988406,l40s_128_long/convnext/results.json
+ConvNeXt,50,margin,7,4.160155,77576,103500,74.952657,l40s_128_long/convnext/results.json
+ViT,50,fixed,1,1.000000,24989,103500,24.143961,l40s_128_long/vit/results.json
+ViT,50,fixed,2,1.856415,50016,103500,48.324638,l40s_128_long/vit/results.json
+ViT,50,fixed,3,2.566184,62670,103500,60.550725,l40s_128_long/vit/results.json
+ViT,50,fixed,4,3.133507,69383,103500,67.036715,l40s_128_long/vit/results.json
+ViT,50,fixed,5,3.578696,73344,103500,70.863768,l40s_128_long/vit/results.json
+ViT,50,fixed,6,3.919643,75739,103500,73.177778,l40s_128_long/vit/results.json
+ViT,50,fixed,7,4.176870,77321,103500,74.706280,l40s_128_long/vit/results.json
+ViT,50,fixed,8,4.368889,78247,103500,75.600966,l40s_128_long/vit/results.json
+ViT,50,fixed,9,4.510947,78949,103500,76.279227,l40s_128_long/vit/results.json
+ViT,50,fixed,10,4.617082,79393,103500,76.708213,l40s_128_long/vit/results.json
+ViT,50,fixed,11,4.696135,79647,103500,76.953623,l40s_128_long/vit/results.json
+ViT,50,fixed,12,4.755169,79842,103500,77.142029,l40s_128_long/vit/results.json
+ViT,50,fixed,13,4.798676,79952,103500,77.248309,l40s_128_long/vit/results.json
+ViT,50,fixed,14,4.831179,80027,103500,77.320773,l40s_128_long/vit/results.json
+ViT,50,fixed,15,4.855304,80067,103500,77.359420,l40s_128_long/vit/results.json
+ViT,50,fixed,full,4.943014,80186,103500,77.474396,l40s_128_long/vit/results.json
+ViT,50,confidence,2,1.852502,47974,103500,46.351691,l40s_128_long/vit/results.json
+ViT,50,margin,2,1.846522,47612,103500,46.001932,l40s_128_long/vit/results.json
+ViT,50,confidence,3,2.563874,62927,103500,60.799034,l40s_128_long/vit/results.json
+ViT,50,margin,3,2.567749,62491,103500,60.377778,l40s_128_long/vit/results.json
+ViT,50,confidence,4,3.122696,70691,103500,68.300483,l40s_128_long/vit/results.json
+ViT,50,margin,4,3.119874,70518,103500,68.133333,l40s_128_long/vit/results.json
+ViT,50,confidence,5,3.557237,75012,103500,72.475362,l40s_128_long/vit/results.json
+ViT,50,margin,5,3.558300,75012,103500,72.475362,l40s_128_long/vit/results.json
+ViT,50,confidence,7,4.162570,78898,103500,76.229952,l40s_128_long/vit/results.json
+ViT,50,margin,7,4.165217,78897,103500,76.228986,l40s_128_long/vit/results.json
+小 CNN 灰度 32px,50,fixed,1,1.000000,24355,103500,23.531401,l40s_128_long/small_gray_32/results50.json
+小 CNN 灰度 32px,50,fixed,2,1.856415,48325,103500,46.690821,l40s_128_long/small_gray_32/results50.json
+小 CNN 灰度 32px,50,fixed,3,2.566184,60734,103500,58.680193,l40s_128_long/small_gray_32/results50.json
+小 CNN 灰度 32px,50,fixed,4,3.133507,67247,103500,64.972947,l40s_128_long/small_gray_32/results50.json
+小 CNN 灰度 32px,50,fixed,5,3.578696,70958,103500,68.558454,l40s_128_long/small_gray_32/results50.json
+小 CNN 灰度 32px,50,fixed,6,3.919643,73215,103500,70.739130,l40s_128_long/small_gray_32/results50.json
+小 CNN 灰度 32px,50,fixed,7,4.176870,74610,103500,72.086957,l40s_128_long/small_gray_32/results50.json
+小 CNN 灰度 32px,50,fixed,8,4.368889,75430,103500,72.879227,l40s_128_long/small_gray_32/results50.json
+小 CNN 灰度 32px,50,fixed,9,4.510947,76068,103500,73.495652,l40s_128_long/small_gray_32/results50.json
+小 CNN 灰度 32px,50,fixed,10,4.617082,76445,103500,73.859903,l40s_128_long/small_gray_32/results50.json
+小 CNN 灰度 32px,50,fixed,11,4.696135,76681,103500,74.087923,l40s_128_long/small_gray_32/results50.json
+小 CNN 灰度 32px,50,fixed,12,4.755169,76837,103500,74.238647,l40s_128_long/small_gray_32/results50.json
+小 CNN 灰度 32px,50,fixed,13,4.798676,76971,103500,74.368116,l40s_128_long/small_gray_32/results50.json
+小 CNN 灰度 32px,50,fixed,14,4.831179,77040,103500,74.434783,l40s_128_long/small_gray_32/results50.json
+小 CNN 灰度 32px,50,fixed,15,4.855304,77103,103500,74.495652,l40s_128_long/small_gray_32/results50.json
+小 CNN 灰度 32px,50,fixed,full,4.943014,77186,103500,74.575845,l40s_128_long/small_gray_32/results50.json
+小 CNN 灰度 32px,50,confidence,2,1.859691,47519,103500,45.912077,l40s_128_long/small_gray_32/results50.json
+小 CNN 灰度 32px,50,confidence,3,2.555845,61296,103500,59.223188,l40s_128_long/small_gray_32/results50.json
+小 CNN 灰度 32px,50,confidence,4,3.119643,68927,103500,66.596135,l40s_128_long/small_gray_32/results50.json
+小 CNN 灰度 32px,50,confidence,5,3.561623,73003,103500,70.534300,l40s_128_long/small_gray_32/results50.json
+小 CNN 灰度 32px,50,confidence,7,4.157285,76310,103500,73.729469,l40s_128_long/small_gray_32/results50.json
+小 CNN 灰度 32px,50,margin,2,1.858145,47320,103500,45.719807,l40s_128_long/small_gray_32/results50.json
+小 CNN 灰度 32px,50,margin,3,2.558290,61412,103500,59.335266,l40s_128_long/small_gray_32/results50.json
+小 CNN 灰度 32px,50,margin,4,3.118029,68915,103500,66.584541,l40s_128_long/small_gray_32/results50.json
+小 CNN 灰度 32px,50,margin,5,3.562077,72992,103500,70.523671,l40s_128_long/small_gray_32/results50.json
+小 CNN 灰度 32px,50,margin,7,4.156995,76320,103500,73.739130,l40s_128_long/small_gray_32/results50.json
+小 CNN 灰度 128px,50,fixed,1,1.000000,20097,103500,19.417391,l40s_128_long/small_gray_128/results50.json
+小 CNN 灰度 128px,50,fixed,2,1.856415,40740,103500,39.362319,l40s_128_long/small_gray_128/results50.json
+小 CNN 灰度 128px,50,fixed,3,2.566184,52686,103500,50.904348,l40s_128_long/small_gray_128/results50.json
+小 CNN 灰度 128px,50,fixed,4,3.133507,59568,103500,57.553623,l40s_128_long/small_gray_128/results50.json
+小 CNN 灰度 128px,50,fixed,5,3.578696,63695,103500,61.541063,l40s_128_long/small_gray_128/results50.json
+小 CNN 灰度 128px,50,fixed,6,3.919643,66282,103500,64.040580,l40s_128_long/small_gray_128/results50.json
+小 CNN 灰度 128px,50,fixed,7,4.176870,67842,103500,65.547826,l40s_128_long/small_gray_128/results50.json
+小 CNN 灰度 128px,50,fixed,8,4.368889,68854,103500,66.525604,l40s_128_long/small_gray_128/results50.json
+小 CNN 灰度 128px,50,fixed,9,4.510947,69569,103500,67.216425,l40s_128_long/small_gray_128/results50.json
+小 CNN 灰度 128px,50,fixed,10,4.617082,69927,103500,67.562319,l40s_128_long/small_gray_128/results50.json
+小 CNN 灰度 128px,50,fixed,11,4.696135,70189,103500,67.815459,l40s_128_long/small_gray_128/results50.json
+小 CNN 灰度 128px,50,fixed,12,4.755169,70381,103500,68.000966,l40s_128_long/small_gray_128/results50.json
+小 CNN 灰度 128px,50,fixed,13,4.798676,70516,103500,68.131401,l40s_128_long/small_gray_128/results50.json
+小 CNN 灰度 128px,50,fixed,14,4.831179,70598,103500,68.210628,l40s_128_long/small_gray_128/results50.json
+小 CNN 灰度 128px,50,fixed,15,4.855304,70643,103500,68.254106,l40s_128_long/small_gray_128/results50.json
+小 CNN 灰度 128px,50,fixed,full,4.943014,70790,103500,68.396135,l40s_128_long/small_gray_128/results50.json
+小 CNN 灰度 128px,50,confidence,2,1.852039,38209,103500,36.916908,l40s_128_long/small_gray_128/results50.json
+小 CNN 灰度 128px,50,confidence,3,2.563159,51288,103500,49.553623,l40s_128_long/small_gray_128/results50.json
+小 CNN 灰度 128px,50,confidence,4,3.125179,59073,103500,57.075362,l40s_128_long/small_gray_128/results50.json
+小 CNN 灰度 128px,50,confidence,5,3.565401,63718,103500,61.563285,l40s_128_long/small_gray_128/results50.json
+小 CNN 灰度 128px,50,confidence,7,4.163652,68256,103500,65.947826,l40s_128_long/small_gray_128/results50.json
+小 CNN 灰度 128px,50,margin,2,1.856415,38642,103500,37.335266,l40s_128_long/small_gray_128/results50.json
+小 CNN 灰度 128px,50,margin,3,2.563217,51145,103500,49.415459,l40s_128_long/small_gray_128/results50.json
+小 CNN 灰度 128px,50,margin,4,3.130222,59176,103500,57.174879,l40s_128_long/small_gray_128/results50.json
+小 CNN 灰度 128px,50,margin,5,3.563749,63732,103500,61.576812,l40s_128_long/small_gray_128/results50.json
+小 CNN 灰度 128px,50,margin,7,4.162725,68307,103500,65.997101,l40s_128_long/small_gray_128/results50.json
+小 CNN 笔序 32px,50,fixed,1,1.000000,24199,103500,23.380676,l40s_128_long/small_order_32/results50.json
+小 CNN 笔序 32px,50,fixed,2,1.856415,49270,103500,47.603865,l40s_128_long/small_order_32/results50.json
+小 CNN 笔序 32px,50,fixed,3,2.566184,61896,103500,59.802899,l40s_128_long/small_order_32/results50.json
+小 CNN 笔序 32px,50,fixed,4,3.133507,68436,103500,66.121739,l40s_128_long/small_order_32/results50.json
+小 CNN 笔序 32px,50,fixed,5,3.578696,72117,103500,69.678261,l40s_128_long/small_order_32/results50.json
+小 CNN 笔序 32px,50,fixed,6,3.919643,74308,103500,71.795169,l40s_128_long/small_order_32/results50.json
+小 CNN 笔序 32px,50,fixed,7,4.176870,75738,103500,73.176812,l40s_128_long/small_order_32/results50.json
+小 CNN 笔序 32px,50,fixed,8,4.368889,76691,103500,74.097585,l40s_128_long/small_order_32/results50.json
+小 CNN 笔序 32px,50,fixed,9,4.510947,77252,103500,74.639614,l40s_128_long/small_order_32/results50.json
+小 CNN 笔序 32px,50,fixed,10,4.617082,77649,103500,75.023188,l40s_128_long/small_order_32/results50.json
+小 CNN 笔序 32px,50,fixed,11,4.696135,77893,103500,75.258937,l40s_128_long/small_order_32/results50.json
+小 CNN 笔序 32px,50,fixed,12,4.755169,78070,103500,75.429952,l40s_128_long/small_order_32/results50.json
+小 CNN 笔序 32px,50,fixed,13,4.798676,78199,103500,75.554589,l40s_128_long/small_order_32/results50.json
+小 CNN 笔序 32px,50,fixed,14,4.831179,78255,103500,75.608696,l40s_128_long/small_order_32/results50.json
+小 CNN 笔序 32px,50,fixed,15,4.855304,78306,103500,75.657971,l40s_128_long/small_order_32/results50.json
+小 CNN 笔序 32px,50,fixed,full,4.943014,78407,103500,75.755556,l40s_128_long/small_order_32/results50.json
+小 CNN 笔序 32px,50,confidence,2,1.856454,48614,103500,46.970048,l40s_128_long/small_order_32/results50.json
+小 CNN 笔序 32px,50,confidence,3,2.558676,62971,103500,60.841546,l40s_128_long/small_order_32/results50.json
+小 CNN 笔序 32px,50,confidence,4,3.128464,70547,103500,68.161353,l40s_128_long/small_order_32/results50.json
+小 CNN 笔序 32px,50,confidence,5,3.566048,74506,103500,71.986473,l40s_128_long/small_order_32/results50.json
+小 CNN 笔序 32px,50,confidence,7,4.156232,77593,103500,74.969082,l40s_128_long/small_order_32/results50.json
+小 CNN 笔序 32px,50,margin,2,1.855063,48438,103500,46.800000,l40s_128_long/small_order_32/results50.json
+小 CNN 笔序 32px,50,margin,3,2.559285,62994,103500,60.863768,l40s_128_long/small_order_32/results50.json
+小 CNN 笔序 32px,50,margin,4,3.128222,70441,103500,68.058937,l40s_128_long/small_order_32/results50.json
+小 CNN 笔序 32px,50,margin,5,3.564193,74425,103500,71.908213,l40s_128_long/small_order_32/results50.json
+小 CNN 笔序 32px,50,margin,7,4.155594,77574,103500,74.950725,l40s_128_long/small_order_32/results50.json
+小 CNN 笔序 128px,50,fixed,1,1.000000,19946,103500,19.271498,l40s_128_long/small_order_128/results50.json
+小 CNN 笔序 128px,50,fixed,2,1.856415,42094,103500,40.670531,l40s_128_long/small_order_128/results50.json
+小 CNN 笔序 128px,50,fixed,3,2.566184,54356,103500,52.517874,l40s_128_long/small_order_128/results50.json
+小 CNN 笔序 128px,50,fixed,4,3.133507,61357,103500,59.282126,l40s_128_long/small_order_128/results50.json
+小 CNN 笔序 128px,50,fixed,5,3.578696,65528,103500,63.312077,l40s_128_long/small_order_128/results50.json
+小 CNN 笔序 128px,50,fixed,6,3.919643,68163,103500,65.857971,l40s_128_long/small_order_128/results50.json
+小 CNN 笔序 128px,50,fixed,7,4.176870,69817,103500,67.456039,l40s_128_long/small_order_128/results50.json
+小 CNN 笔序 128px,50,fixed,8,4.368889,70790,103500,68.396135,l40s_128_long/small_order_128/results50.json
+小 CNN 笔序 128px,50,fixed,9,4.510947,71401,103500,68.986473,l40s_128_long/small_order_128/results50.json
+小 CNN 笔序 128px,50,fixed,10,4.617082,71813,103500,69.384541,l40s_128_long/small_order_128/results50.json
+小 CNN 笔序 128px,50,fixed,11,4.696135,72100,103500,69.661836,l40s_128_long/small_order_128/results50.json
+小 CNN 笔序 128px,50,fixed,12,4.755169,72267,103500,69.823188,l40s_128_long/small_order_128/results50.json
+小 CNN 笔序 128px,50,fixed,13,4.798676,72415,103500,69.966184,l40s_128_long/small_order_128/results50.json
+小 CNN 笔序 128px,50,fixed,14,4.831179,72466,103500,70.015459,l40s_128_long/small_order_128/results50.json
+小 CNN 笔序 128px,50,fixed,15,4.855304,72513,103500,70.060870,l40s_128_long/small_order_128/results50.json
+小 CNN 笔序 128px,50,fixed,full,4.943014,72651,103500,70.194203,l40s_128_long/small_order_128/results50.json
+小 CNN 笔序 128px,50,confidence,2,1.852995,39653,103500,38.312077,l40s_128_long/small_order_128/results50.json
+小 CNN 笔序 128px,50,confidence,3,2.557159,53397,103500,51.591304,l40s_128_long/small_order_128/results50.json
+小 CNN 笔序 128px,50,confidence,4,3.120763,61494,103500,59.414493,l40s_128_long/small_order_128/results50.json
+小 CNN 笔序 128px,50,confidence,5,3.563169,65908,103500,63.679227,l40s_128_long/small_order_128/results50.json
+小 CNN 笔序 128px,50,confidence,7,4.164802,70421,103500,68.039614,l40s_128_long/small_order_128/results50.json
+小 CNN 笔序 128px,50,margin,2,1.853556,39777,103500,38.431884,l40s_128_long/small_order_128/results50.json
+小 CNN 笔序 128px,50,margin,3,2.551826,52955,103500,51.164251,l40s_128_long/small_order_128/results50.json
+小 CNN 笔序 128px,50,margin,4,3.119614,61299,103500,59.226087,l40s_128_long/small_order_128/results50.json
+小 CNN 笔序 128px,50,margin,5,3.568097,65922,103500,63.692754,l40s_128_long/small_order_128/results50.json
+小 CNN 笔序 128px,50,margin,7,4.164522,70437,103500,68.055072,l40s_128_long/small_order_128/results50.json
+小 CNN 增强 32px,50,fixed,1,1.000000,24631,103500,23.798068,l40s_128_long/small_aug_32/results50.json
+小 CNN 增强 32px,50,fixed,2,1.856415,49010,103500,47.352657,l40s_128_long/small_aug_32/results50.json
+小 CNN 增强 32px,50,fixed,3,2.566184,61234,103500,59.163285,l40s_128_long/small_aug_32/results50.json
+小 CNN 增强 32px,50,fixed,4,3.133507,67731,103500,65.440580,l40s_128_long/small_aug_32/results50.json
+小 CNN 增强 32px,50,fixed,5,3.578696,71463,103500,69.046377,l40s_128_long/small_aug_32/results50.json
+小 CNN 增强 32px,50,fixed,6,3.919643,73758,103500,71.263768,l40s_128_long/small_aug_32/results50.json
+小 CNN 增强 32px,50,fixed,7,4.176870,75148,103500,72.606763,l40s_128_long/small_aug_32/results50.json
+小 CNN 增强 32px,50,fixed,8,4.368889,75907,103500,73.340097,l40s_128_long/small_aug_32/results50.json
+小 CNN 增强 32px,50,fixed,9,4.510947,76529,103500,73.941063,l40s_128_long/small_aug_32/results50.json
+小 CNN 增强 32px,50,fixed,10,4.617082,76877,103500,74.277295,l40s_128_long/small_aug_32/results50.json
+小 CNN 增强 32px,50,fixed,11,4.696135,77152,103500,74.542995,l40s_128_long/small_aug_32/results50.json
+小 CNN 增强 32px,50,fixed,12,4.755169,77275,103500,74.661836,l40s_128_long/small_aug_32/results50.json
+小 CNN 增强 32px,50,fixed,13,4.798676,77388,103500,74.771014,l40s_128_long/small_aug_32/results50.json
+小 CNN 增强 32px,50,fixed,14,4.831179,77456,103500,74.836715,l40s_128_long/small_aug_32/results50.json
+小 CNN 增强 32px,50,fixed,15,4.855304,77513,103500,74.891787,l40s_128_long/small_aug_32/results50.json
+小 CNN 增强 32px,50,fixed,full,4.943014,77627,103500,75.001932,l40s_128_long/small_aug_32/results50.json
+小 CNN 增强 32px,50,confidence,2,1.860048,47866,103500,46.247343,l40s_128_long/small_aug_32/results50.json
+小 CNN 增强 32px,50,confidence,3,2.560271,61898,103500,59.804831,l40s_128_long/small_aug_32/results50.json
+小 CNN 增强 32px,50,confidence,4,3.122502,69346,103500,67.000966,l40s_128_long/small_aug_32/results50.json
+小 CNN 增强 32px,50,confidence,5,3.567188,73560,103500,71.072464,l40s_128_long/small_aug_32/results50.json
+小 CNN 增强 32px,50,confidence,7,4.159807,76797,103500,74.200000,l40s_128_long/small_aug_32/results50.json
+小 CNN 增强 32px,50,margin,2,1.854087,47559,103500,45.950725,l40s_128_long/small_aug_32/results50.json
+小 CNN 增强 32px,50,margin,3,2.558850,61792,103500,59.702415,l40s_128_long/small_aug_32/results50.json
+小 CNN 增强 32px,50,margin,4,3.123208,69342,103500,66.997101,l40s_128_long/small_aug_32/results50.json
+小 CNN 增强 32px,50,margin,5,3.564879,73457,103500,70.972947,l40s_128_long/small_aug_32/results50.json
+小 CNN 增强 32px,50,margin,7,4.163430,76832,103500,74.233816,l40s_128_long/small_aug_32/results50.json
+小 CNN 增强 128px,50,fixed,1,1.000000,19747,103500,19.079227,l40s_128_long/small_aug_128/results50.json
+小 CNN 增强 128px,50,fixed,2,1.856415,40239,103500,38.878261,l40s_128_long/small_aug_128/results50.json
+小 CNN 增强 128px,50,fixed,3,2.566184,52096,103500,50.334300,l40s_128_long/small_aug_128/results50.json
+小 CNN 增强 128px,50,fixed,4,3.133507,59015,103500,57.019324,l40s_128_long/small_aug_128/results50.json
+小 CNN 增强 128px,50,fixed,5,3.578696,63291,103500,61.150725,l40s_128_long/small_aug_128/results50.json
+小 CNN 增强 128px,50,fixed,6,3.919643,65844,103500,63.617391,l40s_128_long/small_aug_128/results50.json
+小 CNN 增强 128px,50,fixed,7,4.176870,67509,103500,65.226087,l40s_128_long/small_aug_128/results50.json
+小 CNN 增强 128px,50,fixed,8,4.368889,68527,103500,66.209662,l40s_128_long/small_aug_128/results50.json
+小 CNN 增强 128px,50,fixed,9,4.510947,69200,103500,66.859903,l40s_128_long/small_aug_128/results50.json
+小 CNN 增强 128px,50,fixed,10,4.617082,69560,103500,67.207729,l40s_128_long/small_aug_128/results50.json
+小 CNN 增强 128px,50,fixed,11,4.696135,69873,103500,67.510145,l40s_128_long/small_aug_128/results50.json
+小 CNN 增强 128px,50,fixed,12,4.755169,70049,103500,67.680193,l40s_128_long/small_aug_128/results50.json
+小 CNN 增强 128px,50,fixed,13,4.798676,70170,103500,67.797101,l40s_128_long/small_aug_128/results50.json
+小 CNN 增强 128px,50,fixed,14,4.831179,70253,103500,67.877295,l40s_128_long/small_aug_128/results50.json
+小 CNN 增强 128px,50,fixed,15,4.855304,70316,103500,67.938164,l40s_128_long/small_aug_128/results50.json
+小 CNN 增强 128px,50,fixed,full,4.943014,70460,103500,68.077295,l40s_128_long/small_aug_128/results50.json
+小 CNN 增强 128px,50,confidence,2,1.847536,37425,103500,36.159420,l40s_128_long/small_aug_128/results50.json
+小 CNN 增强 128px,50,confidence,3,2.557961,50432,103500,48.726570,l40s_128_long/small_aug_128/results50.json
+小 CNN 增强 128px,50,confidence,4,3.119662,58523,103500,56.543961,l40s_128_long/small_aug_128/results50.json
+小 CNN 增强 128px,50,confidence,5,3.556377,63303,103500,61.162319,l40s_128_long/small_aug_128/results50.json
+小 CNN 增强 128px,50,confidence,7,4.161246,67927,103500,65.629952,l40s_128_long/small_aug_128/results50.json
+小 CNN 增强 128px,50,margin,2,1.847710,37816,103500,36.537198,l40s_128_long/small_aug_128/results50.json
+小 CNN 增强 128px,50,margin,3,2.559990,50530,103500,48.821256,l40s_128_long/small_aug_128/results50.json
+小 CNN 增强 128px,50,margin,4,3.121275,58463,103500,56.485990,l40s_128_long/small_aug_128/results50.json
+小 CNN 增强 128px,50,margin,5,3.555671,63231,103500,61.092754,l40s_128_long/small_aug_128/results50.json
+小 CNN 增强 128px,50,margin,7,4.160879,67912,103500,65.615459,l40s_128_long/small_aug_128/results50.json
+小 CNN 集成 32px,50,fixed,1,1.000000,25272,103500,24.417391,l40s_128_long/small_ensemble_32/results50.json
+小 CNN 集成 32px,50,fixed,2,1.856415,50774,103500,49.057005,l40s_128_long/small_ensemble_32/results50.json
+小 CNN 集成 32px,50,fixed,3,2.566184,63633,103500,61.481159,l40s_128_long/small_ensemble_32/results50.json
+小 CNN 集成 32px,50,fixed,4,3.133507,70388,103500,68.007729,l40s_128_long/small_ensemble_32/results50.json
+小 CNN 集成 32px,50,fixed,5,3.578696,74192,103500,71.683092,l40s_128_long/small_ensemble_32/results50.json
+小 CNN 集成 32px,50,fixed,6,3.919643,76519,103500,73.931401,l40s_128_long/small_ensemble_32/results50.json
+小 CNN 集成 32px,50,fixed,7,4.176870,78035,103500,75.396135,l40s_128_long/small_ensemble_32/results50.json
+小 CNN 集成 32px,50,fixed,8,4.368889,78850,103500,76.183575,l40s_128_long/small_ensemble_32/results50.json
+小 CNN 集成 32px,50,fixed,9,4.510947,79459,103500,76.771981,l40s_128_long/small_ensemble_32/results50.json
+小 CNN 集成 32px,50,fixed,10,4.617082,79861,103500,77.160386,l40s_128_long/small_ensemble_32/results50.json
+小 CNN 集成 32px,50,fixed,11,4.696135,80083,103500,77.374879,l40s_128_long/small_ensemble_32/results50.json
+小 CNN 集成 32px,50,fixed,12,4.755169,80268,103500,77.553623,l40s_128_long/small_ensemble_32/results50.json
+小 CNN 集成 32px,50,fixed,13,4.798676,80385,103500,77.666667,l40s_128_long/small_ensemble_32/results50.json
+小 CNN 集成 32px,50,fixed,14,4.831179,80457,103500,77.736232,l40s_128_long/small_ensemble_32/results50.json
+小 CNN 集成 32px,50,fixed,15,4.855304,80506,103500,77.783575,l40s_128_long/small_ensemble_32/results50.json
+小 CNN 集成 32px,50,fixed,full,4.943014,80627,103500,77.900483,l40s_128_long/small_ensemble_32/results50.json
+小 CNN 集成 32px,50,confidence,2,1.854580,49713,103500,48.031884,l40s_128_long/small_ensemble_32/results50.json
+小 CNN 集成 32px,50,confidence,3,2.550754,64141,103500,61.971981,l40s_128_long/small_ensemble_32/results50.json
+小 CNN 集成 32px,50,confidence,4,3.120406,71982,103500,69.547826,l40s_128_long/small_ensemble_32/results50.json
+小 CNN 集成 32px,50,confidence,5,3.560986,76142,103500,73.567150,l40s_128_long/small_ensemble_32/results50.json
+小 CNN 集成 32px,50,confidence,7,4.162058,79624,103500,76.931401,l40s_128_long/small_ensemble_32/results50.json
+小 CNN 集成 32px,50,margin,2,1.849710,49390,103500,47.719807,l40s_128_long/small_ensemble_32/results50.json
+小 CNN 集成 32px,50,margin,3,2.557169,64203,103500,62.031884,l40s_128_long/small_ensemble_32/results50.json
+小 CNN 集成 32px,50,margin,4,3.121401,71954,103500,69.520773,l40s_128_long/small_ensemble_32/results50.json
+小 CNN 集成 32px,50,margin,5,3.558841,76082,103500,73.509179,l40s_128_long/small_ensemble_32/results50.json
+小 CNN 集成 32px,50,margin,7,4.161671,79636,103500,76.942995,l40s_128_long/small_ensemble_32/results50.json
+小 CNN 集成 128px,50,fixed,1,1.000000,20589,103500,19.892754,l40s_128_long/small_ensemble_128/results50.json
+小 CNN 集成 128px,50,fixed,2,1.856415,42554,103500,41.114976,l40s_128_long/small_ensemble_128/results50.json
+小 CNN 集成 128px,50,fixed,3,2.566184,55071,103500,53.208696,l40s_128_long/small_ensemble_128/results50.json
+小 CNN 集成 128px,50,fixed,4,3.133507,62272,103500,60.166184,l40s_128_long/small_ensemble_128/results50.json
+小 CNN 集成 128px,50,fixed,5,3.578696,66572,103500,64.320773,l40s_128_long/small_ensemble_128/results50.json
+小 CNN 集成 128px,50,fixed,6,3.919643,69214,103500,66.873430,l40s_128_long/small_ensemble_128/results50.json
+小 CNN 集成 128px,50,fixed,7,4.176870,70837,103500,68.441546,l40s_128_long/small_ensemble_128/results50.json
+小 CNN 集成 128px,50,fixed,8,4.368889,71876,103500,69.445411,l40s_128_long/small_ensemble_128/results50.json
+小 CNN 集成 128px,50,fixed,9,4.510947,72575,103500,70.120773,l40s_128_long/small_ensemble_128/results50.json
+小 CNN 集成 128px,50,fixed,10,4.617082,72947,103500,70.480193,l40s_128_long/small_ensemble_128/results50.json
+小 CNN 集成 128px,50,fixed,11,4.696135,73273,103500,70.795169,l40s_128_long/small_ensemble_128/results50.json
+小 CNN 集成 128px,50,fixed,12,4.755169,73460,103500,70.975845,l40s_128_long/small_ensemble_128/results50.json
+小 CNN 集成 128px,50,fixed,13,4.798676,73604,103500,71.114976,l40s_128_long/small_ensemble_128/results50.json
+小 CNN 集成 128px,50,fixed,14,4.831179,73682,103500,71.190338,l40s_128_long/small_ensemble_128/results50.json
+小 CNN 集成 128px,50,fixed,15,4.855304,73723,103500,71.229952,l40s_128_long/small_ensemble_128/results50.json
+小 CNN 集成 128px,50,fixed,full,4.943014,73858,103500,71.360386,l40s_128_long/small_ensemble_128/results50.json
+小 CNN 集成 128px,50,confidence,2,1.850077,39602,103500,38.262802,l40s_128_long/small_ensemble_128/results50.json
+小 CNN 集成 128px,50,confidence,3,2.563063,53591,103500,51.778744,l40s_128_long/small_ensemble_128/results50.json
+小 CNN 集成 128px,50,confidence,4,3.121324,61869,103500,59.776812,l40s_128_long/small_ensemble_128/results50.json
+小 CNN 集成 128px,50,confidence,5,3.565111,66613,103500,64.360386,l40s_128_long/small_ensemble_128/results50.json
+小 CNN 集成 128px,50,confidence,7,4.160300,71282,103500,68.871498,l40s_128_long/small_ensemble_128/results50.json
+小 CNN 集成 128px,50,margin,2,1.854329,39963,103500,38.611594,l40s_128_long/small_ensemble_128/results50.json
+小 CNN 集成 128px,50,margin,3,2.565362,53210,103500,51.410628,l40s_128_long/small_ensemble_128/results50.json
+小 CNN 集成 128px,50,margin,4,3.128763,61776,103500,59.686957,l40s_128_long/small_ensemble_128/results50.json
+小 CNN 集成 128px,50,margin,5,3.564522,66610,103500,64.357488,l40s_128_long/small_ensemble_128/results50.json
+小 CNN 集成 128px,50,margin,7,4.160444,71316,103500,68.904348,l40s_128_long/small_ensemble_128/results50.json
+坐标 + ResNet,50,fixed,1,1.000000,26976,103500,26.063768,fuse29_full/tr/results.json
+坐标 + ResNet,50,fixed,2,1.856415,53979,103500,52.153623,fuse29_full/tr/results.json
+坐标 + ResNet,50,fixed,3,2.566184,67102,103500,64.832850,fuse29_full/tr/results.json
+坐标 + ResNet,50,fixed,4,3.133507,74059,103500,71.554589,fuse29_full/tr/results.json
+坐标 + ResNet,50,fixed,5,3.578696,77917,103500,75.282126,fuse29_full/tr/results.json
+坐标 + ResNet,50,fixed,6,3.919643,80357,103500,77.639614,fuse29_full/tr/results.json
+坐标 + ResNet,50,fixed,7,4.176870,81853,103500,79.085024,fuse29_full/tr/results.json
+坐标 + ResNet,50,fixed,8,4.368889,82771,103500,79.971981,fuse29_full/tr/results.json
+坐标 + ResNet,50,fixed,9,4.510947,83429,103500,80.607729,fuse29_full/tr/results.json
+坐标 + ResNet,50,fixed,10,4.617082,83824,103500,80.989372,fuse29_full/tr/results.json
+坐标 + ResNet,50,fixed,11,4.696135,84066,103500,81.223188,fuse29_full/tr/results.json
+坐标 + ResNet,50,fixed,12,4.755169,84260,103500,81.410628,fuse29_full/tr/results.json
+坐标 + ResNet,50,fixed,13,4.798676,84382,103500,81.528502,fuse29_full/tr/results.json
+坐标 + ResNet,50,fixed,14,4.831179,84477,103500,81.620290,fuse29_full/tr/results.json
+坐标 + ResNet,50,fixed,15,4.855304,84537,103500,81.678261,fuse29_full/tr/results.json
+坐标 + ResNet,50,fixed,full,4.943014,84681,103500,81.817391,fuse29_full/tr/results.json
+坐标 + ResNet,50,confidence,2,1.852300,51594,103500,49.849275,fuse29_full/tr/results.json
+坐标 + ResNet,50,confidence,3,2.555826,67770,103500,65.478261,fuse29_full/tr/results.json
+坐标 + ResNet,50,confidence,4,3.114203,75692,103500,73.132367,fuse29_full/tr/results.json
+坐标 + ResNet,50,confidence,5,3.560937,79964,103500,77.259903,fuse29_full/tr/results.json
+坐标 + ResNet,50,confidence,7,4.162280,83564,103500,80.738164,fuse29_full/tr/results.json
+坐标 + ResNet + ViT,50,fixed,1,1.000000,26889,103500,25.979710,fuse29_full/trv/results.json
+坐标 + ResNet + ViT,50,fixed,2,1.856415,54160,103500,52.328502,fuse29_full/trv/results.json
+坐标 + ResNet + ViT,50,fixed,3,2.566184,67375,103500,65.096618,fuse29_full/trv/results.json
+坐标 + ResNet + ViT,50,fixed,4,3.133507,74297,103500,71.784541,fuse29_full/trv/results.json
+坐标 + ResNet + ViT,50,fixed,5,3.578696,78205,103500,75.560386,fuse29_full/trv/results.json
+坐标 + ResNet + ViT,50,fixed,6,3.919643,80656,103500,77.928502,fuse29_full/trv/results.json
+坐标 + ResNet + ViT,50,fixed,7,4.176870,82147,103500,79.369082,fuse29_full/trv/results.json
+坐标 + ResNet + ViT,50,fixed,8,4.368889,83072,103500,80.262802,fuse29_full/trv/results.json
+坐标 + ResNet + ViT,50,fixed,9,4.510947,83764,103500,80.931401,fuse29_full/trv/results.json
+坐标 + ResNet + ViT,50,fixed,10,4.617082,84151,103500,81.305314,fuse29_full/trv/results.json
+坐标 + ResNet + ViT,50,fixed,11,4.696135,84396,103500,81.542029,fuse29_full/trv/results.json
+坐标 + ResNet + ViT,50,fixed,12,4.755169,84608,103500,81.746860,fuse29_full/trv/results.json
+坐标 + ResNet + ViT,50,fixed,13,4.798676,84706,103500,81.841546,fuse29_full/trv/results.json
+坐标 + ResNet + ViT,50,fixed,14,4.831179,84803,103500,81.935266,fuse29_full/trv/results.json
+坐标 + ResNet + ViT,50,fixed,15,4.855304,84871,103500,82.000966,fuse29_full/trv/results.json
+坐标 + ResNet + ViT,50,fixed,full,4.943014,85019,103500,82.143961,fuse29_full/trv/results.json
+坐标 + ResNet + ViT,50,confidence,2,1.854010,51690,103500,49.942029,fuse29_full/trv/results.json
+坐标 + ResNet + ViT,50,confidence,3,2.555227,67764,103500,65.472464,fuse29_full/trv/results.json
+坐标 + ResNet + ViT,50,confidence,4,3.114029,75833,103500,73.268599,fuse29_full/trv/results.json
+坐标 + ResNet + ViT,50,confidence,5,3.562087,80149,103500,77.438647,fuse29_full/trv/results.json
+坐标 + ResNet + ViT,50,confidence,7,4.159971,83818,103500,80.983575,fuse29_full/trv/results.json
+GRU 赋权 + CNN,16,fixed,1,1.000000,24666,103500,23.831884,hybrid29/results.json
+GRU 赋权 + CNN,16,fixed,2,1.856415,49874,103500,48.187440,hybrid29/results.json
+GRU 赋权 + CNN,16,fixed,3,2.566184,62571,103500,60.455072,hybrid29/results.json
+GRU 赋权 + CNN,16,fixed,4,3.133507,69015,103500,66.681159,hybrid29/results.json
+GRU 赋权 + CNN,16,fixed,5,3.578696,72711,103500,70.252174,hybrid29/results.json
+GRU 赋权 + CNN,16,fixed,6,3.919643,75025,103500,72.487923,hybrid29/results.json
+GRU 赋权 + CNN,16,fixed,7,4.176870,76365,103500,73.782609,hybrid29/results.json
+GRU 赋权 + CNN,16,fixed,8,4.368889,77136,103500,74.527536,hybrid29/results.json
+GRU 赋权 + CNN,16,fixed,9,4.510947,77704,103500,75.076329,hybrid29/results.json
+GRU 赋权 + CNN,16,fixed,10,4.617082,78030,103500,75.391304,hybrid29/results.json
+GRU 赋权 + CNN,16,fixed,11,4.696135,78245,103500,75.599034,hybrid29/results.json
+GRU 赋权 + CNN,16,fixed,12,4.755169,78402,103500,75.750725,hybrid29/results.json
+GRU 赋权 + CNN,16,fixed,13,4.798676,78483,103500,75.828986,hybrid29/results.json
+GRU 赋权 + CNN,16,fixed,14,4.831179,78547,103500,75.890821,hybrid29/results.json
+GRU 赋权 + CNN,16,fixed,15,4.855304,78572,103500,75.914976,hybrid29/results.json
+GRU 赋权 + CNN,16,fixed,full,4.943014,78647,103500,75.987440,hybrid29/results.json
+GRU 赋权 + CNN,16,confidence,2,1.855700,48084,103500,46.457971,hybrid29/results.json
+GRU 赋权 + CNN,16,margin,2,1.857343,48202,103500,46.571981,hybrid29/results.json
+GRU 赋权 + CNN,16,confidence,3,2.557623,62524,103500,60.409662,hybrid29/results.json
+GRU 赋权 + CNN,16,margin,3,2.560435,62359,103500,60.250242,hybrid29/results.json
+GRU 赋权 + CNN,16,confidence,4,3.118377,69848,103500,67.485990,hybrid29/results.json
+GRU 赋权 + CNN,16,margin,4,3.121932,69916,103500,67.551691,hybrid29/results.json
+GRU 赋权 + CNN,16,confidence,5,3.564667,73957,103500,71.456039,hybrid29/results.json
+GRU 赋权 + CNN,16,margin,5,3.565623,74008,103500,71.505314,hybrid29/results.json
+GRU 赋权 + CNN,16,confidence,7,4.161546,77415,103500,74.797101,hybrid29/results.json
+GRU 赋权 + CNN,16,margin,7,4.161894,77439,103500,74.820290,hybrid29/results.json
+Tiny 完整,20,fixed,1,1.000000,16788,103500,16.220290,stroke29/tiny/results.json
+Tiny 完整,20,fixed,2,1.856415,37068,103500,35.814493,stroke29/tiny/results.json
+Tiny 完整,20,fixed,3,2.566184,51980,103500,50.222222,stroke29/tiny/results.json
+Tiny 完整,20,fixed,4,3.133507,61647,103500,59.562319,stroke29/tiny/results.json
+Tiny 完整,20,fixed,5,3.578696,67269,103500,64.994203,stroke29/tiny/results.json
+Tiny 完整,20,fixed,6,3.919643,70680,103500,68.289855,stroke29/tiny/results.json
+Tiny 完整,20,fixed,7,4.176870,72855,103500,70.391304,stroke29/tiny/results.json
+Tiny 完整,20,fixed,8,4.368889,74215,103500,71.705314,stroke29/tiny/results.json
+Tiny 完整,20,fixed,9,4.510947,75155,103500,72.613527,stroke29/tiny/results.json
+Tiny 完整,20,fixed,10,4.617082,75703,103500,73.142995,stroke29/tiny/results.json
+Tiny 完整,20,fixed,11,4.696135,76100,103500,73.526570,stroke29/tiny/results.json
+Tiny 完整,20,fixed,12,4.755169,76346,103500,73.764251,stroke29/tiny/results.json
+Tiny 完整,20,fixed,13,4.798676,76504,103500,73.916908,stroke29/tiny/results.json
+Tiny 完整,20,fixed,14,4.831179,76613,103500,74.022222,stroke29/tiny/results.json
+Tiny 完整,20,fixed,15,4.855304,76677,103500,74.084058,stroke29/tiny/results.json
+Tiny 完整,20,fixed,full,4.943014,76854,103500,74.255072,stroke29/tiny/results.json
+Tiny 完整,20,confidence,2,1.860483,35381,103500,34.184541,stroke29/tiny/results.json
+Tiny 完整,20,confidence,3,2.558367,48648,103500,47.002899,stroke29/tiny/results.json
+Tiny 完整,20,confidence,4,3.113072,57823,103500,55.867633,stroke29/tiny/results.json
+Tiny 完整,20,confidence,5,3.548570,64159,103500,61.989372,stroke29/tiny/results.json
+Tiny 完整,20,confidence,7,4.167585,70964,103500,68.564251,stroke29/tiny/results.json
+Tiny 完整,20,margin,2,1.859633,35944,103500,34.728502,stroke29/tiny/results.json
+Tiny 完整,20,margin,3,2.559942,48929,103500,47.274396,stroke29/tiny/results.json
+Tiny 完整,20,margin,4,3.114937,58046,103500,56.083092,stroke29/tiny/results.json
+Tiny 完整,20,margin,5,3.550715,64257,103500,62.084058,stroke29/tiny/results.json
+Tiny 完整,20,margin,7,4.166097,71109,103500,68.704348,stroke29/tiny/results.json
+Tiny 去形状,20,fixed,1,1.000000,2291,103500,2.213527,stroke29/no_shape/results.json
+Tiny 去形状,20,fixed,2,1.856415,6784,103500,6.554589,stroke29/no_shape/results.json
+Tiny 去形状,20,fixed,3,2.566184,11051,103500,10.677295,stroke29/no_shape/results.json
+Tiny 去形状,20,fixed,4,3.133507,14675,103500,14.178744,stroke29/no_shape/results.json
+Tiny 去形状,20,fixed,5,3.578696,17372,103500,16.784541,stroke29/no_shape/results.json
+Tiny 去形状,20,fixed,6,3.919643,19360,103500,18.705314,stroke29/no_shape/results.json
+Tiny 去形状,20,fixed,7,4.176870,20626,103500,19.928502,stroke29/no_shape/results.json
+Tiny 去形状,20,fixed,8,4.368889,21397,103500,20.673430,stroke29/no_shape/results.json
+Tiny 去形状,20,fixed,9,4.510947,21913,103500,21.171981,stroke29/no_shape/results.json
+Tiny 去形状,20,fixed,10,4.617082,22281,103500,21.527536,stroke29/no_shape/results.json
+Tiny 去形状,20,fixed,11,4.696135,22449,103500,21.689855,stroke29/no_shape/results.json
+Tiny 去形状,20,fixed,12,4.755169,22606,103500,21.841546,stroke29/no_shape/results.json
+Tiny 去形状,20,fixed,13,4.798676,22707,103500,21.939130,stroke29/no_shape/results.json
+Tiny 去形状,20,fixed,14,4.831179,22749,103500,21.979710,stroke29/no_shape/results.json
+Tiny 去形状,20,fixed,15,4.855304,22806,103500,22.034783,stroke29/no_shape/results.json
+Tiny 去形状,20,fixed,full,4.943014,22918,103500,22.142995,stroke29/no_shape/results.json
+Tiny 去形状,20,confidence,2,1.855420,6630,103500,6.405797,stroke29/no_shape/results.json
+Tiny 去形状,20,confidence,3,2.565845,11131,103500,10.754589,stroke29/no_shape/results.json
+Tiny 去形状,20,confidence,4,3.135836,14826,103500,14.324638,stroke29/no_shape/results.json
+Tiny 去形状,20,confidence,5,3.572000,17533,103500,16.940097,stroke29/no_shape/results.json
+Tiny 去形状,20,confidence,7,4.165768,20552,103500,19.857005,stroke29/no_shape/results.json
+Tiny 去形状,20,margin,2,1.853826,6971,103500,6.735266,stroke29/no_shape/results.json
+Tiny 去形状,20,margin,3,2.567691,11309,103500,10.926570,stroke29/no_shape/results.json
+Tiny 去形状,20,margin,4,3.135111,14941,103500,14.435749,stroke29/no_shape/results.json
+Tiny 去形状,20,margin,5,3.574193,17608,103500,17.012560,stroke29/no_shape/results.json
+Tiny 去形状,20,margin,7,4.168638,20546,103500,19.851208,stroke29/no_shape/results.json
+Tiny 去位置,20,fixed,1,1.000000,17150,103500,16.570048,stroke29/no_location/results.json
+Tiny 去位置,20,fixed,2,1.856415,34541,103500,33.372947,stroke29/no_location/results.json
+Tiny 去位置,20,fixed,3,2.566184,47409,103500,45.805797,stroke29/no_location/results.json
+Tiny 去位置,20,fixed,4,3.133507,55768,103500,53.882126,stroke29/no_location/results.json
+Tiny 去位置,20,fixed,5,3.578696,60682,103500,58.629952,stroke29/no_location/results.json
+Tiny 去位置,20,fixed,6,3.919643,63755,103500,61.599034,stroke29/no_location/results.json
+Tiny 去位置,20,fixed,7,4.176870,65660,103500,63.439614,stroke29/no_location/results.json
+Tiny 去位置,20,fixed,8,4.368889,66812,103500,64.552657,stroke29/no_location/results.json
+Tiny 去位置,20,fixed,9,4.510947,67587,103500,65.301449,stroke29/no_location/results.json
+Tiny 去位置,20,fixed,10,4.617082,68055,103500,65.753623,stroke29/no_location/results.json
+Tiny 去位置,20,fixed,11,4.696135,68373,103500,66.060870,stroke29/no_location/results.json
+Tiny 去位置,20,fixed,12,4.755169,68601,103500,66.281159,stroke29/no_location/results.json
+Tiny 去位置,20,fixed,13,4.798676,68771,103500,66.445411,stroke29/no_location/results.json
+Tiny 去位置,20,fixed,14,4.831179,68879,103500,66.549758,stroke29/no_location/results.json
+Tiny 去位置,20,fixed,15,4.855304,68941,103500,66.609662,stroke29/no_location/results.json
+Tiny 去位置,20,fixed,full,4.943014,69084,103500,66.747826,stroke29/no_location/results.json
+Tiny 去位置,20,confidence,2,1.849836,32604,103500,31.501449,stroke29/no_location/results.json
+Tiny 去位置,20,confidence,3,2.559507,43742,103500,42.262802,stroke29/no_location/results.json
+Tiny 去位置,20,confidence,4,3.134889,51659,103500,49.912077,stroke29/no_location/results.json
+Tiny 去位置,20,confidence,5,3.575585,57263,103500,55.326570,stroke29/no_location/results.json
+Tiny 去位置,20,confidence,7,4.181043,63692,103500,61.538164,stroke29/no_location/results.json
+Tiny 去位置,20,margin,2,1.853836,33077,103500,31.958454,stroke29/no_location/results.json
+Tiny 去位置,20,margin,3,2.562357,43994,103500,42.506280,stroke29/no_location/results.json
+Tiny 去位置,20,margin,4,3.134213,51810,103500,50.057971,stroke29/no_location/results.json
+Tiny 去位置,20,margin,5,3.571855,57208,103500,55.273430,stroke29/no_location/results.json
+Tiny 去位置,20,margin,7,4.185749,63781,103500,61.624155,stroke29/no_location/results.json
+Tiny 去笔序,20,fixed,1,1.000000,16911,103500,16.339130,stroke29/no_order/results.json
+Tiny 去笔序,20,fixed,2,1.856415,36882,103500,35.634783,stroke29/no_order/results.json
+Tiny 去笔序,20,fixed,3,2.566184,51698,103500,49.949758,stroke29/no_order/results.json
+Tiny 去笔序,20,fixed,4,3.133507,61191,103500,59.121739,stroke29/no_order/results.json
+Tiny 去笔序,20,fixed,5,3.578696,66850,103500,64.589372,stroke29/no_order/results.json
+Tiny 去笔序,20,fixed,6,3.919643,70265,103500,67.888889,stroke29/no_order/results.json
+Tiny 去笔序,20,fixed,7,4.176870,72496,103500,70.044444,stroke29/no_order/results.json
+Tiny 去笔序,20,fixed,8,4.368889,73781,103500,71.285990,stroke29/no_order/results.json
+Tiny 去笔序,20,fixed,9,4.510947,74672,103500,72.146860,stroke29/no_order/results.json
+Tiny 去笔序,20,fixed,10,4.617082,75243,103500,72.698551,stroke29/no_order/results.json
+Tiny 去笔序,20,fixed,11,4.696135,75616,103500,73.058937,stroke29/no_order/results.json
+Tiny 去笔序,20,fixed,12,4.755169,75860,103500,73.294686,stroke29/no_order/results.json
+Tiny 去笔序,20,fixed,13,4.798676,76030,103500,73.458937,stroke29/no_order/results.json
+Tiny 去笔序,20,fixed,14,4.831179,76120,103500,73.545894,stroke29/no_order/results.json
+Tiny 去笔序,20,fixed,15,4.855304,76198,103500,73.621256,stroke29/no_order/results.json
+Tiny 去笔序,20,fixed,full,4.943014,76374,103500,73.791304,stroke29/no_order/results.json
+Tiny 去笔序,20,confidence,2,1.850966,35406,103500,34.208696,stroke29/no_order/results.json
+Tiny 去笔序,20,confidence,3,2.552860,48363,103500,46.727536,stroke29/no_order/results.json
+Tiny 去笔序,20,confidence,4,3.127536,57598,103500,55.650242,stroke29/no_order/results.json
+Tiny 去笔序,20,confidence,5,3.568889,63916,103500,61.754589,stroke29/no_order/results.json
+Tiny 去笔序,20,confidence,7,4.171256,70701,103500,68.310145,stroke29/no_order/results.json
+Tiny 去笔序,20,margin,2,1.851324,35875,103500,34.661836,stroke29/no_order/results.json
+Tiny 去笔序,20,margin,3,2.552551,48645,103500,47.000000,stroke29/no_order/results.json
+Tiny 去笔序,20,margin,4,3.122676,57771,103500,55.817391,stroke29/no_order/results.json
+Tiny 去笔序,20,margin,5,3.566029,63998,103500,61.833816,stroke29/no_order/results.json
+Tiny 去笔序,20,margin,7,4.169758,70849,103500,68.453140,stroke29/no_order/results.json
+Tiny 混合前缀,20,fixed,1,1.000000,24060,103500,23.246377,stroke29/mixed/results.json
+Tiny 混合前缀,20,fixed,2,1.856415,50113,103500,48.418357,stroke29/mixed/results.json
+Tiny 混合前缀,20,fixed,3,2.566184,62308,103500,60.200966,stroke29/mixed/results.json
+Tiny 混合前缀,20,fixed,4,3.133507,68590,103500,66.270531,stroke29/mixed/results.json
+Tiny 混合前缀,20,fixed,5,3.578696,72065,103500,69.628019,stroke29/mixed/results.json
+Tiny 混合前缀,20,fixed,6,3.919643,74332,103500,71.818357,stroke29/mixed/results.json
+Tiny 混合前缀,20,fixed,7,4.176870,75644,103500,73.085990,stroke29/mixed/results.json
+Tiny 混合前缀,20,fixed,8,4.368889,76508,103500,73.920773,stroke29/mixed/results.json
+Tiny 混合前缀,20,fixed,9,4.510947,77113,103500,74.505314,stroke29/mixed/results.json
+Tiny 混合前缀,20,fixed,10,4.617082,77465,103500,74.845411,stroke29/mixed/results.json
+Tiny 混合前缀,20,fixed,11,4.696135,77706,103500,75.078261,stroke29/mixed/results.json
+Tiny 混合前缀,20,fixed,12,4.755169,77884,103500,75.250242,stroke29/mixed/results.json
+Tiny 混合前缀,20,fixed,13,4.798676,77978,103500,75.341063,stroke29/mixed/results.json
+Tiny 混合前缀,20,fixed,14,4.831179,78057,103500,75.417391,stroke29/mixed/results.json
+Tiny 混合前缀,20,fixed,15,4.855304,78110,103500,75.468599,stroke29/mixed/results.json
+Tiny 混合前缀,20,fixed,full,4.943014,78239,103500,75.593237,stroke29/mixed/results.json
+Tiny 混合前缀,20,confidence,2,1.860309,48068,103500,46.442512,stroke29/mixed/results.json
+Tiny 混合前缀,20,confidence,3,2.562551,62743,103500,60.621256,stroke29/mixed/results.json
+Tiny 混合前缀,20,confidence,4,3.124164,70125,103500,67.753623,stroke29/mixed/results.json
+Tiny 混合前缀,20,confidence,5,3.567758,74148,103500,71.640580,stroke29/mixed/results.json
+Tiny 混合前缀,20,confidence,7,4.164367,77318,103500,74.703382,stroke29/mixed/results.json
+Tiny 混合前缀,20,margin,2,1.861739,47924,103500,46.303382,stroke29/mixed/results.json
+Tiny 混合前缀,20,margin,3,2.571749,62721,103500,60.600000,stroke29/mixed/results.json
+Tiny 混合前缀,20,margin,4,3.122773,70008,103500,67.640580,stroke29/mixed/results.json
+Tiny 混合前缀,20,margin,5,3.564580,74076,103500,71.571014,stroke29/mixed/results.json
+Tiny 混合前缀,20,margin,7,4.160831,77291,103500,74.677295,stroke29/mixed/results.json
+坐标 · 续训对照,66,fixed,1,1.000000,26335,103500,25.444444,aug29/base/results.json
+坐标 · 续训对照,66,fixed,2,1.856415,52577,103500,50.799034,aug29/base/results.json
+坐标 · 续训对照,66,fixed,3,2.566184,65179,103500,62.974879,aug29/base/results.json
+坐标 · 续训对照,66,fixed,4,3.133507,71827,103500,69.398068,aug29/base/results.json
+坐标 · 续训对照,66,fixed,5,3.578696,75647,103500,73.088889,aug29/base/results.json
+坐标 · 续训对照,66,fixed,6,3.919643,77989,103500,75.351691,aug29/base/results.json
+坐标 · 续训对照,66,fixed,7,4.176870,79540,103500,76.850242,aug29/base/results.json
+坐标 · 续训对照,66,fixed,8,4.368889,80391,103500,77.672464,aug29/base/results.json
+坐标 · 续训对照,66,fixed,9,4.510947,81012,103500,78.272464,aug29/base/results.json
+坐标 · 续训对照,66,fixed,10,4.617082,81424,103500,78.670531,aug29/base/results.json
+坐标 · 续训对照,66,fixed,11,4.696135,81717,103500,78.953623,aug29/base/results.json
+坐标 · 续训对照,66,fixed,12,4.755169,81916,103500,79.145894,aug29/base/results.json
+坐标 · 续训对照,66,fixed,13,4.798676,82020,103500,79.246377,aug29/base/results.json
+坐标 · 续训对照,66,fixed,14,4.831179,82109,103500,79.332367,aug29/base/results.json
+坐标 · 续训对照,66,fixed,15,4.855304,82181,103500,79.401932,aug29/base/results.json
+坐标 · 续训对照,66,fixed,full,4.943014,82332,103500,79.547826,aug29/base/results.json
+坐标 · 续训对照,66,confidence,2,1.854077,50222,103500,48.523671,aug29/base/results.json
+坐标 · 续训对照,66,confidence,3,2.555768,65613,103500,63.394203,aug29/base/results.json
+坐标 · 续训对照,66,confidence,4,3.120957,73354,103500,70.873430,aug29/base/results.json
+坐标 · 续训对照,66,confidence,5,3.564473,77667,103500,75.040580,aug29/base/results.json
+坐标 · 续训对照,66,confidence,7,4.165121,81174,103500,78.428986,aug29/base/results.json
+坐标 · 续训对照,66,margin,2,1.859324,50070,103500,48.376812,aug29/base/results.json
+坐标 · 续训对照,66,margin,3,2.562531,65174,103500,62.970048,aug29/base/results.json
+坐标 · 续训对照,66,margin,4,3.124541,73370,103500,70.888889,aug29/base/results.json
+坐标 · 续训对照,66,margin,5,3.564444,77610,103500,74.985507,aug29/base/results.json
+坐标 · 续训对照,66,margin,7,4.164918,81149,103500,78.404831,aug29/base/results.json
+坐标 · 几何与抽点,66,fixed,1,1.000000,25515,103500,24.652174,aug29/geometry/results.json
+坐标 · 几何与抽点,66,fixed,2,1.856415,51945,103500,50.188406,aug29/geometry/results.json
+坐标 · 几何与抽点,66,fixed,3,2.566184,64813,103500,62.621256,aug29/geometry/results.json
+坐标 · 几何与抽点,66,fixed,4,3.133507,71721,103500,69.295652,aug29/geometry/results.json
+坐标 · 几何与抽点,66,fixed,5,3.578696,75631,103500,73.073430,aug29/geometry/results.json
+坐标 · 几何与抽点,66,fixed,6,3.919643,78072,103500,75.431884,aug29/geometry/results.json
+坐标 · 几何与抽点,66,fixed,7,4.176870,79628,103500,76.935266,aug29/geometry/results.json
+坐标 · 几何与抽点,66,fixed,8,4.368889,80563,103500,77.838647,aug29/geometry/results.json
+坐标 · 几何与抽点,66,fixed,9,4.510947,81182,103500,78.436715,aug29/geometry/results.json
+坐标 · 几何与抽点,66,fixed,10,4.617082,81574,103500,78.815459,aug29/geometry/results.json
+坐标 · 几何与抽点,66,fixed,11,4.696135,81846,103500,79.078261,aug29/geometry/results.json
+坐标 · 几何与抽点,66,fixed,12,4.755169,82072,103500,79.296618,aug29/geometry/results.json
+坐标 · 几何与抽点,66,fixed,13,4.798676,82197,103500,79.417391,aug29/geometry/results.json
+坐标 · 几何与抽点,66,fixed,14,4.831179,82286,103500,79.503382,aug29/geometry/results.json
+坐标 · 几何与抽点,66,fixed,15,4.855304,82352,103500,79.567150,aug29/geometry/results.json
+坐标 · 几何与抽点,66,fixed,full,4.943014,82510,103500,79.719807,aug29/geometry/results.json
+坐标 · 几何与抽点,66,confidence,2,1.855391,49292,103500,47.625121,aug29/geometry/results.json
+坐标 · 几何与抽点,66,confidence,3,2.564696,65150,103500,62.946860,aug29/geometry/results.json
+坐标 · 几何与抽点,66,confidence,4,3.130957,73090,103500,70.618357,aug29/geometry/results.json
+坐标 · 几何与抽点,66,confidence,5,3.564821,77379,103500,74.762319,aug29/geometry/results.json
+坐标 · 几何与抽点,66,confidence,7,4.160734,81158,103500,78.413527,aug29/geometry/results.json
+坐标 · 几何与抽点,66,margin,2,1.856019,49101,103500,47.440580,aug29/geometry/results.json
+坐标 · 几何与抽点,66,margin,3,2.562957,64491,103500,62.310145,aug29/geometry/results.json
+坐标 · 几何与抽点,66,margin,4,3.127111,72899,103500,70.433816,aug29/geometry/results.json
+坐标 · 几何与抽点,66,margin,5,3.563710,77259,103500,74.646377,aug29/geometry/results.json
+坐标 · 几何与抽点,66,margin,7,4.161990,81136,103500,78.392271,aug29/geometry/results.json
+坐标 · 加局部扰动,66,fixed,1,1.000000,25101,103500,24.252174,aug29/ink/results.json
+坐标 · 加局部扰动,66,fixed,2,1.856415,51522,103500,49.779710,aug29/ink/results.json
+坐标 · 加局部扰动,66,fixed,3,2.566184,64602,103500,62.417391,aug29/ink/results.json
+坐标 · 加局部扰动,66,fixed,4,3.133507,71541,103500,69.121739,aug29/ink/results.json
+坐标 · 加局部扰动,66,fixed,5,3.578696,75556,103500,73.000966,aug29/ink/results.json
+坐标 · 加局部扰动,66,fixed,6,3.919643,77985,103500,75.347826,aug29/ink/results.json
+坐标 · 加局部扰动,66,fixed,7,4.176870,79589,103500,76.897585,aug29/ink/results.json
+坐标 · 加局部扰动,66,fixed,8,4.368889,80523,103500,77.800000,aug29/ink/results.json
+坐标 · 加局部扰动,66,fixed,9,4.510947,81140,103500,78.396135,aug29/ink/results.json
+坐标 · 加局部扰动,66,fixed,10,4.617082,81529,103500,78.771981,aug29/ink/results.json
+坐标 · 加局部扰动,66,fixed,11,4.696135,81805,103500,79.038647,aug29/ink/results.json
+坐标 · 加局部扰动,66,fixed,12,4.755169,82028,103500,79.254106,aug29/ink/results.json
+坐标 · 加局部扰动,66,fixed,13,4.798676,82166,103500,79.387440,aug29/ink/results.json
+坐标 · 加局部扰动,66,fixed,14,4.831179,82255,103500,79.473430,aug29/ink/results.json
+坐标 · 加局部扰动,66,fixed,15,4.855304,82338,103500,79.553623,aug29/ink/results.json
+坐标 · 加局部扰动,66,fixed,full,4.943014,82488,103500,79.698551,aug29/ink/results.json
+坐标 · 加局部扰动,66,confidence,2,1.854860,48777,103500,47.127536,aug29/ink/results.json
+坐标 · 加局部扰动,66,confidence,3,2.565546,64942,103500,62.745894,aug29/ink/results.json
+坐标 · 加局部扰动,66,confidence,4,3.123604,72866,103500,70.401932,aug29/ink/results.json
+坐标 · 加局部扰动,66,confidence,5,3.561333,77237,103500,74.625121,aug29/ink/results.json
+坐标 · 加局部扰动,66,confidence,7,4.161043,81082,103500,78.340097,aug29/ink/results.json
+坐标 · 加局部扰动,66,margin,2,1.859382,48775,103500,47.125604,aug29/ink/results.json
+坐标 · 加局部扰动,66,margin,3,2.564889,64345,103500,62.169082,aug29/ink/results.json
+坐标 · 加局部扰动,66,margin,4,3.121739,72661,103500,70.203865,aug29/ink/results.json
+坐标 · 加局部扰动,66,margin,5,3.561411,77151,103500,74.542029,aug29/ink/results.json
+坐标 · 加局部扰动,66,margin,7,4.161807,81028,103500,78.287923,aug29/ink/results.json
+融合 · 续训对照,66,fixed,1,1.000000,26950,103500,26.038647,aug29_fusion/base/results.json
+融合 · 续训对照,66,fixed,2,1.856415,54319,103500,52.482126,aug29_fusion/base/results.json
+融合 · 续训对照,66,fixed,3,2.566184,67544,103500,65.259903,aug29_fusion/base/results.json
+融合 · 续训对照,66,fixed,4,3.133507,74414,103500,71.897585,aug29_fusion/base/results.json
+融合 · 续训对照,66,fixed,5,3.578696,78338,103500,75.688889,aug29_fusion/base/results.json
+融合 · 续训对照,66,fixed,6,3.919643,80756,103500,78.025121,aug29_fusion/base/results.json
+融合 · 续训对照,66,fixed,7,4.176870,82239,103500,79.457971,aug29_fusion/base/results.json
+融合 · 续训对照,66,fixed,8,4.368889,83166,103500,80.353623,aug29_fusion/base/results.json
+融合 · 续训对照,66,fixed,9,4.510947,83857,103500,81.021256,aug29_fusion/base/results.json
+融合 · 续训对照,66,fixed,10,4.617082,84247,103500,81.398068,aug29_fusion/base/results.json
+融合 · 续训对照,66,fixed,11,4.696135,84488,103500,81.630918,aug29_fusion/base/results.json
+融合 · 续训对照,66,fixed,12,4.755169,84689,103500,81.825121,aug29_fusion/base/results.json
+融合 · 续训对照,66,fixed,13,4.798676,84799,103500,81.931401,aug29_fusion/base/results.json
+融合 · 续训对照,66,fixed,14,4.831179,84892,103500,82.021256,aug29_fusion/base/results.json
+融合 · 续训对照,66,fixed,15,4.855304,84955,103500,82.082126,aug29_fusion/base/results.json
+融合 · 续训对照,66,fixed,full,4.943014,85101,103500,82.223188,aug29_fusion/base/results.json
+融合 · 续训对照,66,confidence,2,1.855024,51918,103500,50.162319,aug29_fusion/base/results.json
+融合 · 续训对照,66,confidence,3,2.555237,67928,103500,65.630918,aug29_fusion/base/results.json
+融合 · 续训对照,66,confidence,4,3.116928,76082,103500,73.509179,aug29_fusion/base/results.json
+融合 · 续训对照,66,confidence,5,3.562444,80274,103500,77.559420,aug29_fusion/base/results.json
+融合 · 续训对照,66,confidence,7,4.161787,83917,103500,81.079227,aug29_fusion/base/results.json
+融合 · 几何与抽点,66,fixed,1,1.000000,26590,103500,25.690821,aug29_fusion/geometry/results.json
+融合 · 几何与抽点,66,fixed,2,1.856415,53968,103500,52.142995,aug29_fusion/geometry/results.json
+融合 · 几何与抽点,66,fixed,3,2.566184,67307,103500,65.030918,aug29_fusion/geometry/results.json
+融合 · 几何与抽点,66,fixed,4,3.133507,74325,103500,71.811594,aug29_fusion/geometry/results.json
+融合 · 几何与抽点,66,fixed,5,3.578696,78259,103500,75.612560,aug29_fusion/geometry/results.json
+融合 · 几何与抽点,66,fixed,6,3.919643,80721,103500,77.991304,aug29_fusion/geometry/results.json
+融合 · 几何与抽点,66,fixed,7,4.176870,82236,103500,79.455072,aug29_fusion/geometry/results.json
+融合 · 几何与抽点,66,fixed,8,4.368889,83190,103500,80.376812,aug29_fusion/geometry/results.json
+融合 · 几何与抽点,66,fixed,9,4.510947,83873,103500,81.036715,aug29_fusion/geometry/results.json
+融合 · 几何与抽点,66,fixed,10,4.617082,84263,103500,81.413527,aug29_fusion/geometry/results.json
+融合 · 几何与抽点,66,fixed,11,4.696135,84502,103500,81.644444,aug29_fusion/geometry/results.json
+融合 · 几何与抽点,66,fixed,12,4.755169,84716,103500,81.851208,aug29_fusion/geometry/results.json
+融合 · 几何与抽点,66,fixed,13,4.798676,84812,103500,81.943961,aug29_fusion/geometry/results.json
+融合 · 几何与抽点,66,fixed,14,4.831179,84901,103500,82.029952,aug29_fusion/geometry/results.json
+融合 · 几何与抽点,66,fixed,15,4.855304,84964,103500,82.090821,aug29_fusion/geometry/results.json
+融合 · 几何与抽点,66,fixed,full,4.943014,85119,103500,82.240580,aug29_fusion/geometry/results.json
+融合 · 几何与抽点,66,confidence,2,1.855575,51371,103500,49.633816,aug29_fusion/geometry/results.json
+融合 · 几何与抽点,66,confidence,3,2.558444,67617,103500,65.330435,aug29_fusion/geometry/results.json
+融合 · 几何与抽点,66,confidence,4,3.115739,75787,103500,73.224155,aug29_fusion/geometry/results.json
+融合 · 几何与抽点,66,confidence,5,3.558734,80083,103500,77.374879,aug29_fusion/geometry/results.json
+融合 · 几何与抽点,66,confidence,7,4.161527,83866,103500,81.029952,aug29_fusion/geometry/results.json
+融合 · 加局部扰动,66,fixed,1,1.000000,26412,103500,25.518841,aug29_fusion/ink/results.json
+融合 · 加局部扰动,66,fixed,2,1.856415,53842,103500,52.021256,aug29_fusion/ink/results.json
+融合 · 加局部扰动,66,fixed,3,2.566184,67265,103500,64.990338,aug29_fusion/ink/results.json
+融合 · 加局部扰动,66,fixed,4,3.133507,74292,103500,71.779710,aug29_fusion/ink/results.json
+融合 · 加局部扰动,66,fixed,5,3.578696,78224,103500,75.578744,aug29_fusion/ink/results.json
+融合 · 加局部扰动,66,fixed,6,3.919643,80685,103500,77.956522,aug29_fusion/ink/results.json
+融合 · 加局部扰动,66,fixed,7,4.176870,82200,103500,79.420290,aug29_fusion/ink/results.json
+融合 · 加局部扰动,66,fixed,8,4.368889,83166,103500,80.353623,aug29_fusion/ink/results.json
+融合 · 加局部扰动,66,fixed,9,4.510947,83851,103500,81.015459,aug29_fusion/ink/results.json
+融合 · 加局部扰动,66,fixed,10,4.617082,84252,103500,81.402899,aug29_fusion/ink/results.json
+融合 · 加局部扰动,66,fixed,11,4.696135,84498,103500,81.640580,aug29_fusion/ink/results.json
+融合 · 加局部扰动,66,fixed,12,4.755169,84695,103500,81.830918,aug29_fusion/ink/results.json
+融合 · 加局部扰动,66,fixed,13,4.798676,84811,103500,81.942995,aug29_fusion/ink/results.json
+融合 · 加局部扰动,66,fixed,14,4.831179,84896,103500,82.025121,aug29_fusion/ink/results.json
+融合 · 加局部扰动,66,fixed,15,4.855304,84965,103500,82.091787,aug29_fusion/ink/results.json
+融合 · 加局部扰动,66,fixed,full,4.943014,85115,103500,82.236715,aug29_fusion/ink/results.json
+融合 · 加局部扰动,66,confidence,2,1.854754,51201,103500,49.469565,aug29_fusion/ink/results.json
+融合 · 加局部扰动,66,confidence,3,2.559372,67523,103500,65.239614,aug29_fusion/ink/results.json
+融合 · 加局部扰动,66,confidence,4,3.117256,75765,103500,73.202899,aug29_fusion/ink/results.json
+融合 · 加局部扰动,66,confidence,5,3.557768,80049,103500,77.342029,aug29_fusion/ink/results.json
+融合 · 加局部扰动,66,confidence,7,4.160773,83847,103500,81.011594,aug29_fusion/ink/results.json

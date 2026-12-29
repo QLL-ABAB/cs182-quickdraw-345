@@ -1,0 +1,9 @@
+test_labels (test_bonus_followup.Bonus.test_labels) ... ok
+test_no_future_or_previous_drawing (test_bonus_followup.Bonus.test_no_future_or_previous_drawing) ... ok
+test_policy_replay (test_bonus_followup.Bonus.test_policy_replay) ... ok
+test_query_order (test_bonus_followup.Bonus.test_query_order) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.009s
+
+OK

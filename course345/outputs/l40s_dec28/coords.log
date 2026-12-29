@@ -1,0 +1,11 @@
+2026-12-28T14:24:37+08:00
+train transformer to 1
+complete transformer 1
+2026-12-28T14:25:00+08:00
+train gru to 16
+complete gru 16
+2026-12-28T14:34:15+08:00
+train transformer to 16
+complete transformer 16
+2026-12-28T14:39:05+08:00
+lane finished coords

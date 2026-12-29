@@ -1,0 +1,10 @@
+group,total,id,label,policy,tau,prediction,confidence,g,forced
+"Same answer, less ink",748,5042384909893632,airplane,Confidence,3,airplane,0.9978598,-0.0018227631094544815,False
+"Same answer, less ink",748,5042384909893632,airplane,Value,2,airplane,0.8445691,-0.0018443223912471237,False
+"Same answer, less ink",748,5042384909893632,airplane,Full,4,airplane,0.9999176,-0.002189139362463838,True
+Wait and correct,74,5095915788435456,airplane,Confidence,2,dog,0.9301296,0.07238358751419625,False
+Wait and correct,74,5095915788435456,airplane,Value,4,airplane,0.9413928,-0.002322275799774093,False
+Wait and correct,74,5095915788435456,airplane,Full,5,airplane,0.99447906,-0.002189139362463838,True
+Stop too early,42,4808093722476544,fish,Confidence,10,fish,0.88784254,-0.0024515462111452026,True
+Stop too early,42,4808093722476544,fish,Value,8,dog,0.8349872,0.007830489428197227,False
+Stop too early,42,4808093722476544,fish,Full,10,fish,0.88784254,-0.0024515462111452026,True

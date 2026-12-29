@@ -1,0 +1,40 @@
+2026-12-18T04:09:51+08:00 smoke
+epoch 2 loss 2.30920 val_prefix 0.04880 seconds 2.0
+DONE gray42 2.057292938232422
+2026-12-18T04:09:55+08:00 gray42
+epoch 16 loss 0.25891 val_prefix 0.75804 seconds 46.2
+DONE gray42 46.68583607673645
+2026-12-18T04:10:43+08:00 order42
+epoch 16 loss 0.25567 val_prefix 0.76455 seconds 37.5
+DONE order42 37.97219491004944
+2026-12-18T04:11:23+08:00 aug42
+epoch 16 loss 0.27897 val_prefix 0.72717 seconds 46.9
+DONE aug42 47.37780547142029
+2026-12-18T04:12:12+08:00 gray42_fold0
+epoch 16 loss 0.25395 val_prefix 0.73731 seconds 28.0
+DONE gray42_fold0 28.37669539451599
+2026-12-18T04:12:42+08:00 gray42_fold1
+epoch 16 loss 0.26202 val_prefix 0.73335 seconds 27.8
+DONE gray42_fold1 28.16744828224182
+2026-12-18T04:13:12+08:00 gray42_fold2
+epoch 16 loss 0.25746 val_prefix 0.74820 seconds 27.7
+DONE gray42_fold2 28.11179232597351
+2026-12-18T04:13:42+08:00 gray43
+epoch 16 loss 0.25807 val_prefix 0.76304 seconds 38.9
+DONE gray43 39.437599182128906
+2026-12-18T04:14:23+08:00 order43
+epoch 16 loss 0.25372 val_prefix 0.76859 seconds 37.5
+DONE order43 37.9759156703949
+2026-12-18T04:15:03+08:00 aug43
+epoch 16 loss 0.27299 val_prefix 0.74419 seconds 39.0
+DONE aug43 39.53649830818176
+2026-12-18T04:15:44+08:00 gray44
+epoch 16 loss 0.25841 val_prefix 0.76538 seconds 38.8
+DONE gray44 39.35041284561157
+2026-12-18T04:16:25+08:00 order44
+epoch 16 loss 0.25397 val_prefix 0.78194 seconds 37.4
+DONE order44 37.86822295188904
+2026-12-18T04:17:05+08:00 aug44
+epoch 16 loss 0.27403 val_prefix 0.73864 seconds 39.0
+DONE aug44 39.491066455841064
+QUEUE_DONE

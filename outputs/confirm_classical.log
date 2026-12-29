@@ -1,0 +1,13 @@
+Feature dimensions (30000, 27) (30000, 900)
+{'n_per_class': 140, 'feature': 'geometry', 'kernel': 'linear', 'alpha': 1.0, 'gamma': 0.0, 'train_acc': 0.5128571428571429, 'val_acc': 0.4846666666666667, 'accuracy': np.float64(0.49766666666666665)}
+{'n_per_class': 140, 'feature': 'geometry', 'kernel': 'rbf', 'alpha': 0.01, 'gamma': 0.018518518518518517, 'train_acc': 0.8538095238095238, 'val_acc': 0.6493333333333333, 'accuracy': np.float64(0.6433333333333333)}
+{'n_per_class': 140, 'feature': 'hog', 'kernel': 'linear', 'alpha': 1000.0, 'gamma': 0.0, 'train_acc': 0.8557142857142858, 'val_acc': 0.7202222222222222, 'accuracy': np.float64(0.7185555555555555)}
+{'n_per_class': 140, 'feature': 'hog', 'kernel': 'rbf', 'alpha': 0.01, 'gamma': 0.0005555555555555556, 'train_acc': 0.8871428571428571, 'val_acc': 0.7675555555555555, 'accuracy': np.float64(0.7685555555555555)}
+{'n_per_class': 420, 'feature': 'geometry', 'kernel': 'linear', 'alpha': 100.0, 'gamma': 0.0, 'train_acc': 0.49238095238095236, 'val_acc': 0.4948888888888889, 'accuracy': np.float64(0.5013333333333333)}
+{'n_per_class': 420, 'feature': 'geometry', 'kernel': 'rbf', 'alpha': 0.01, 'gamma': 0.018518518518518517, 'train_acc': 0.7533333333333333, 'val_acc': 0.6866666666666666, 'accuracy': np.float64(0.6886666666666666)}
+{'n_per_class': 420, 'feature': 'hog', 'kernel': 'linear', 'alpha': 100.0, 'gamma': 0.0, 'train_acc': 0.8525396825396825, 'val_acc': 0.7468888888888889, 'accuracy': np.float64(0.7453333333333333)}
+{'n_per_class': 420, 'feature': 'hog', 'kernel': 'rbf', 'alpha': 0.01, 'gamma': 0.0005555555555555556, 'train_acc': 0.8423809523809523, 'val_acc': 0.8044444444444444, 'accuracy': np.float64(0.7996666666666666)}
+{'n_per_class': 1400, 'feature': 'geometry', 'kernel': 'linear', 'alpha': 1.0, 'gamma': 0.0, 'train_acc': 0.49542857142857144, 'val_acc': 0.48533333333333334, 'accuracy': np.float64(0.4968888888888889)}
+{'n_per_class': 1400, 'feature': 'geometry', 'kernel': 'rbf', 'alpha': 0.01, 'gamma': 0.018518518518518517, 'train_acc': 0.7188095238095238, 'val_acc': 0.702, 'accuracy': np.float64(0.7034444444444444)}
+{'n_per_class': 1400, 'feature': 'hog', 'kernel': 'linear', 'alpha': 1.0, 'gamma': 0.0, 'train_acc': 0.7982380952380952, 'val_acc': 0.7657777777777778, 'accuracy': np.float64(0.7582222222222222)}
+{'n_per_class': 1400, 'feature': 'hog', 'kernel': 'rbf', 'alpha': 0.01, 'gamma': 0.0005555555555555556, 'train_acc': 0.8246666666666667, 'val_acc': 0.8122222222222222, 'accuracy': np.float64(0.8115555555555556)}

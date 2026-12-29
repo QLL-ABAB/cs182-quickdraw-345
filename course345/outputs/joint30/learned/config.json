@@ -1,0 +1,20 @@
+{
+  "source": [
+    {
+      "checkpoint": "runs/aug29/base/model.pt",
+      "sha256": "23c38ab41d0d66938fd531416384652a93ae31f18925df1d7d81944d453e914e"
+    },
+    {
+      "checkpoint": "long50/runs/resnet18/model.pt",
+      "sha256": "ccfbe08317b41b4acd48be4f352b2219405eaded27ca138932b1c89368bc3f0a"
+    }
+  ],
+  "seed": 3030,
+  "epochs": 6,
+  "batch": 2048,
+  "lr": 0.001,
+  "wd": 0.045,
+  "smoothing": 0.015,
+  "select": "mean of val k3 and val full",
+  "trainable": 639578
+}

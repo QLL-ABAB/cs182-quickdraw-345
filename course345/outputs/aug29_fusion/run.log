@@ -1,0 +1,34 @@
+2026-12-29 07:03:28 queue: waiting for vision preparation
+2026-12-29 07:04:17 queue: waiting for vision preparation
+2026-12-29 07:12:32 vision complete
+2026-12-29 07:15:28 processing base
+2026-12-29 07:15:28 base val 0 top1 changed 0 peak MiB 64
+2026-12-29 07:15:32 base val 400 top1 changed 0 peak MiB 104
+2026-12-29 07:15:35 base val 800 top1 changed 0 peak MiB 118
+2026-12-29 07:15:38 base val 1200 top1 changed 0 peak MiB 136
+2026-12-29 07:15:40 base test 0 top1 changed 0 peak MiB 138
+2026-12-29 07:15:43 base test 400 top1 changed 0 peak MiB 138
+2026-12-29 07:15:45 base test 800 top1 changed 0 peak MiB 138
+2026-12-29 07:15:48 base test 1200 top1 changed 0 peak MiB 138
+2026-12-29 07:15:49 base finished {'k': 3, 'acc': 0.6525990338164251, 'top5': 0.8785314009661835, 'mean': 2.566183574879227, 'correct': 67544, 'total': 103500} {'k': 'full', 'acc': 0.822231884057971, 'top5': 0.9673623188405797, 'mean': 4.9430144927536235, 'correct': 85101, 'total': 103500} {'k': 3, 'rule': 'confidence', 'q': 0.4226568341255188, 'acc': 0.6563091787439613, 'top5': 0.8962801932367149, 'mean': 2.5552367149758455, 'correct': 67928, 'total': 103500}
+2026-12-29 07:15:50 processing geometry
+2026-12-29 07:15:50 geometry val 0 top1 changed 0 peak MiB 138
+2026-12-29 07:15:53 geometry val 400 top1 changed 0 peak MiB 138
+2026-12-29 07:15:56 geometry val 800 top1 changed 0 peak MiB 138
+2026-12-29 07:15:59 geometry val 1200 top1 changed 0 peak MiB 138
+2026-12-29 07:16:00 geometry test 0 top1 changed 0 peak MiB 138
+2026-12-29 07:16:03 geometry test 400 top1 changed 0 peak MiB 138
+2026-12-29 07:16:06 geometry test 800 top1 changed 0 peak MiB 138
+2026-12-29 07:16:09 geometry test 1200 top1 changed 0 peak MiB 138
+2026-12-29 07:16:10 geometry finished {'k': 3, 'acc': 0.6503091787439613, 'top5': 0.8765314009661835, 'mean': 2.566183574879227, 'correct': 67307, 'total': 103500} {'k': 'full', 'acc': 0.8224057971014492, 'top5': 0.9675748792270531, 'mean': 4.9430144927536235, 'correct': 85119, 'total': 103500} {'k': 3, 'rule': 'confidence', 'q': 0.42933666706085205, 'acc': 0.6533043478260869, 'top5': 0.8939613526570048, 'mean': 2.5584444444444445, 'correct': 67617, 'total': 103500}
+2026-12-29 07:16:11 processing ink
+2026-12-29 07:16:11 ink val 0 top1 changed 0 peak MiB 138
+2026-12-29 07:16:14 ink val 400 top1 changed 0 peak MiB 138
+2026-12-29 07:16:17 ink val 800 top1 changed 0 peak MiB 138
+2026-12-29 07:16:19 ink val 1200 top1 changed 0 peak MiB 138
+2026-12-29 07:16:21 ink test 0 top1 changed 0 peak MiB 138
+2026-12-29 07:16:24 ink test 400 top1 changed 0 peak MiB 138
+2026-12-29 07:16:27 ink test 800 top1 changed 0 peak MiB 138
+2026-12-29 07:16:30 ink test 1200 top1 changed 0 peak MiB 138
+2026-12-29 07:16:31 ink finished {'k': 3, 'acc': 0.649903381642512, 'top5': 0.8761352657004831, 'mean': 2.566183574879227, 'correct': 67265, 'total': 103500} {'k': 'full', 'acc': 0.8223671497584542, 'top5': 0.9676231884057971, 'mean': 4.9430144927536235, 'correct': 85115, 'total': 103500} {'k': 3, 'rule': 'confidence', 'q': 0.42797166109085083, 'acc': 0.6523961352657005, 'top5': 0.8936038647342995, 'mean': 2.5593719806763287, 'correct': 67523, 'total': 103500}
+2026-12-29 07:16:32 complete ['base', 'geometry', 'ink']

@@ -1,0 +1,10 @@
+{
+  "parent_sha256": "79ae8d0fc840bdfd86205ce9deb5b704e073bb6662c96964cab3966c1e42f8e1",
+  "seed": 42,
+  "first": 51,
+  "full_until": 58,
+  "end": 66,
+  "batch": 384,
+  "control": "runs/aug29/geometry",
+  "schedule": "aug29 geometry"
+}

@@ -1,0 +1,6 @@
+passed packed relative steps and pen-up
+passed batch, prefix, gradients none
+passed batch, prefix, gradients location
+passed batch, prefix, gradients shape
+passed batch, prefix, gradients order
+passed wait features isolated from future and other drawings

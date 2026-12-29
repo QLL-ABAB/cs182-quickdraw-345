@@ -1,0 +1,26 @@
+2026-12-28T15:57:50+08:00
+runs/resnet18_64 side=64 end=17
+complete runs/resnet18_64 17
+2026-12-28T15:59:05+08:00
+runs/convnext_64 side=64 end=17
+complete runs/convnext_64 17
+2026-12-28T16:00:02+08:00
+runs/vit_64 side=64 end=17
+complete runs/vit_64 17
+2026-12-28T16:01:15+08:00
+runs/densenet_64 side=64 end=17
+complete runs/densenet_64 17
+2026-12-28T16:04:36+08:00
+runs/resnet18_64 side=64 end=20
+complete runs/resnet18_64 20
+2026-12-28T16:08:38+08:00
+runs/convnext_64 side=64 end=20
+complete runs/convnext_64 20
+2026-12-28T16:11:39+08:00
+runs/vit_64 side=64 end=20
+complete runs/vit_64 20
+2026-12-28T16:15:40+08:00
+runs/densenet_64 side=64 end=20
+complete runs/densenet_64 20
+2026-12-28T16:26:32+08:00
+finished control

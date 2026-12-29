@@ -1,0 +1,7 @@
+Looking in indexes: https://download.pytorch.org/whl/cu128
+Collecting torch==2.8.0+cu128
+  Downloading https://download-r2.pytorch.org/whl/cu128/torch-2.8.0%2Bcu128-cp313-cp313-win_amd64.whl.metadata (29 kB)
+Downloading https://download-r2.pytorch.org/whl/cu128/torch-2.8.0%2Bcu128-cp313-cp313-win_amd64.whl (3461.4 MB)
+   ---------------------------------------- 3.5/3.5 GB 16.0 MB/s  0:06:12
+Installing collected packages: torch
+Successfully installed torch-2.8.0+cu128

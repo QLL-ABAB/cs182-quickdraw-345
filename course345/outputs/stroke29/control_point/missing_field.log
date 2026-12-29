@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "~/cs182_work/study/wait29_controls.py", line 107, in <module>
+    main(sys.argv[1])
+  File "~/cs182_work/study/wait29_controls.py", line 66, in main
+    tr=cut(val,order[:,:200].ravel()); cal=cut(val,order[:,200:].ravel())
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/cs182_work/study/wait29_controls.py", line 30, in cut
+    return ids[rows],Replay(n,r.y[rows],r.top[j],r.prob[j]),x[j],k
+                                                 ^^^^^^
+AttributeError: 'Replay' object has no attribute 'prob'

@@ -1,0 +1,11 @@
+{
+  "kind": "ink",
+  "seed": 42,
+  "batch": 384,
+  "from_epoch": 50,
+  "until": 66,
+  "parent_sha256": "79ae8d0fc840bdfd86205ce9deb5b704e073bb6662c96964cab3966c1e42f8e1",
+  "optimizer_start_sha256": "28de79b68a81c1c67aee03f116266d57952ada2f04c6e5195fc5cc55b39afcee",
+  "lr_max": 0.00025,
+  "lr_min": 2e-05
+}

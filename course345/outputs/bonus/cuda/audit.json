@@ -1,0 +1,31 @@
+{
+ "confidence": {
+  "t": 7,
+  "pred": 4
+ },
+ "value": {
+  "t": 8,
+  "pred": 8
+ },
+ "fixed": {
+  "t": 0,
+  "pred": 5
+ },
+ "unseen": {
+  "critical_8_confidence": {
+   "n": 1039,
+   "different_stop_or_class": 0,
+   "max_prob_diff": 0.0005047321319580078
+  },
+  "critical_8_value": {
+   "n": 1127,
+   "different_stop_or_class": 0,
+   "max_prob_diff": 0.0005047321319580078
+  },
+  "critical_8_fixed": {
+   "n": 1296,
+   "different_stop_or_class": 0,
+   "max_prob_diff": 0.0005047321319580078
+  }
+ }
+}

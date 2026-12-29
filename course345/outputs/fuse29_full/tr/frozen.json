@@ -1,0 +1,40 @@
+{
+  "models": [
+    "transformer",
+    "resnet18",
+    "vit"
+  ],
+  "weights": [
+    0.5,
+    0.5,
+    0.0
+  ],
+  "thresholds": [
+    {
+      "rule": "confidence",
+      "k": 2,
+      "q": 0.2513427734375
+    },
+    {
+      "rule": "confidence",
+      "k": 3,
+      "q": 0.4289703369140625
+    },
+    {
+      "rule": "confidence",
+      "k": 4,
+      "q": 0.5750264525413513
+    },
+    {
+      "rule": "confidence",
+      "k": 5,
+      "q": 0.7031949162483215
+    },
+    {
+      "rule": "confidence",
+      "k": 7,
+      "q": 0.87237548828125
+    }
+  ],
+  "batch": 384
+}

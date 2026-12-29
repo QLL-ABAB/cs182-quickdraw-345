@@ -1,0 +1,64 @@
+46 verified rows
+2026-12-28 16:13:51 中国标准时间 {'resnet18': 17, 'resnet18_64': 20, 'densenet': 16, 'densenet_64': 17, 'convnext': 17, 'convnext_64': 20, 'vit': 17, 'vit_64': 18, 'gru': 21, 'transformer': 32}
+46 verified rows
+2026-12-28 16:15:32 中国标准时间 {'resnet18': 17, 'resnet18_64': 20, 'densenet': 16, 'densenet_64': 17, 'convnext': 17, 'convnext_64': 20, 'vit': 17, 'vit_64': 19, 'gru': 22, 'transformer': 32}
+48 verified rows
+2026-12-28 16:17:12 中国标准时间 {'resnet18': 17, 'resnet18_64': 20, 'densenet': 16, 'densenet_64': 17, 'convnext': 17, 'convnext_64': 20, 'vit': 17, 'vit_64': 20, 'gru': 24, 'transformer': 32}
+48 verified rows
+2026-12-28 16:18:53 中国标准时间 {'resnet18': 17, 'resnet18_64': 20, 'densenet': 16, 'densenet_64': 17, 'convnext': 17, 'convnext_64': 20, 'vit': 17, 'vit_64': 20, 'gru': 25, 'transformer': 32}
+48 verified rows
+2026-12-28 16:20:35 中国标准时间 {'resnet18': 17, 'resnet18_64': 20, 'densenet': 16, 'densenet_64': 18, 'convnext': 17, 'convnext_64': 20, 'vit': 17, 'vit_64': 20, 'gru': 26, 'transformer': 32}
+48 verified rows
+2026-12-28 16:22:16 中国标准时间 {'resnet18': 17, 'resnet18_64': 20, 'densenet': 16, 'densenet_64': 18, 'convnext': 17, 'convnext_64': 20, 'vit': 17, 'vit_64': 20, 'gru': 28, 'transformer': 32}
+48 verified rows
+2026-12-28 16:23:57 中国标准时间 {'resnet18': 17, 'resnet18_64': 20, 'densenet': 16, 'densenet_64': 19, 'convnext': 17, 'convnext_64': 20, 'vit': 17, 'vit_64': 20, 'gru': 29, 'transformer': 32}
+48 verified rows
+2026-12-28 16:25:38 中国标准时间 {'resnet18': 17, 'resnet18_64': 20, 'densenet': 16, 'densenet_64': 19, 'convnext': 17, 'convnext_64': 20, 'vit': 17, 'vit_64': 20, 'gru': 30, 'transformer': 32}
+48 verified rows
+2026-12-28 16:27:19 中国标准时间 {'resnet18': 17, 'resnet18_64': 20, 'densenet': 17, 'densenet_64': 20, 'convnext': 17, 'convnext_64': 20, 'vit': 17, 'vit_64': 20, 'gru': 32, 'transformer': 32}
+48 verified rows
+2026-12-28 16:29:01 中国标准时间 {'resnet18': 17, 'resnet18_64': 20, 'densenet': 17, 'densenet_64': 20, 'convnext': 17, 'convnext_64': 20, 'vit': 17, 'vit_64': 20, 'gru': 32, 'transformer': 34}
+56 verified rows
+2026-12-28 16:30:42 中国标准时间 {'resnet18': 17, 'resnet18_64': 20, 'densenet': 17, 'densenet_64': 20, 'convnext': 17, 'convnext_64': 20, 'vit': 17, 'vit_64': 20, 'gru': 32, 'transformer': 37}
+56 verified rows
+2026-12-28 16:32:23 中国标准时间 {'resnet18': 18, 'resnet18_64': 20, 'densenet': 17, 'densenet_64': 20, 'convnext': 17, 'convnext_64': 20, 'vit': 17, 'vit_64': 20, 'gru': 32, 'transformer': 40}
+56 verified rows
+2026-12-28 16:34:04 中国标准时间 {'resnet18': 18, 'resnet18_64': 20, 'densenet': 17, 'densenet_64': 20, 'convnext': 17, 'convnext_64': 20, 'vit': 17, 'vit_64': 20, 'gru': 32, 'transformer': 43}
+56 verified rows
+2026-12-28 16:35:45 中国标准时间 {'resnet18': 18, 'resnet18_64': 20, 'densenet': 17, 'densenet_64': 20, 'convnext': 17, 'convnext_64': 20, 'vit': 17, 'vit_64': 20, 'gru': 32, 'transformer': 46}
+56 verified rows
+2026-12-28 16:37:27 中国标准时间 {'resnet18': 19, 'resnet18_64': 20, 'densenet': 17, 'densenet_64': 20, 'convnext': 17, 'convnext_64': 20, 'vit': 17, 'vit_64': 20, 'gru': 32, 'transformer': 49}
+56 verified rows
+2026-12-28 16:39:08 中国标准时间 {'resnet18': 19, 'resnet18_64': 20, 'densenet': 17, 'densenet_64': 20, 'convnext': 17, 'convnext_64': 20, 'vit': 17, 'vit_64': 20, 'gru': 32, 'transformer': 50}
+60 verified rows
+2026-12-28 16:41:42 中国标准时间 {'resnet18': 20, 'resnet18_64': 20, 'densenet': 17, 'densenet_64': 20, 'convnext': 17, 'convnext_64': 20, 'vit': 17, 'vit_64': 20, 'gru': 35, 'transformer': 50}
+60 verified rows
+2026-12-28 16:43:23 中国标准时间 {'resnet18': 20, 'resnet18_64': 20, 'densenet': 17, 'densenet_64': 20, 'convnext': 18, 'convnext_64': 20, 'vit': 17, 'vit_64': 20, 'gru': 36, 'transformer': 50}
+60 verified rows
+2026-12-28 16:45:04 中国标准时间 {'resnet18': 20, 'resnet18_64': 20, 'densenet': 17, 'densenet_64': 20, 'convnext': 18, 'convnext_64': 20, 'vit': 17, 'vit_64': 20, 'gru': 38, 'transformer': 50}
+60 verified rows
+2026-12-28 16:46:45 中国标准时间 {'resnet18': 20, 'resnet18_64': 20, 'densenet': 17, 'densenet_64': 20, 'convnext': 19, 'convnext_64': 20, 'vit': 17, 'vit_64': 20, 'gru': 40, 'transformer': 50}
+60 verified rows
+2026-12-28 16:48:26 中国标准时间 {'resnet18': 20, 'resnet18_64': 20, 'densenet': 17, 'densenet_64': 20, 'convnext': 19, 'convnext_64': 20, 'vit': 17, 'vit_64': 20, 'gru': 42, 'transformer': 50}
+64 verified rows
+2026-12-28 16:50:08 中国标准时间 {'resnet18': 20, 'resnet18_64': 20, 'densenet': 17, 'densenet_64': 20, 'convnext': 20, 'convnext_64': 20, 'vit': 17, 'vit_64': 20, 'gru': 43, 'transformer': 50}
+64 verified rows
+2026-12-28 16:51:49 中国标准时间 {'resnet18': 20, 'resnet18_64': 20, 'densenet': 17, 'densenet_64': 20, 'convnext': 20, 'convnext_64': 20, 'vit': 17, 'vit_64': 20, 'gru': 45, 'transformer': 50}
+64 verified rows
+2026-12-28 16:53:58 中国标准时间 {'resnet18': 20, 'resnet18_64': 20, 'densenet': 17, 'densenet_64': 20, 'convnext': 20, 'convnext_64': 20, 'vit': 18, 'vit_64': 20, 'gru': 47, 'transformer': 50}
+64 verified rows
+2026-12-28 16:55:39 中国标准时间 {'resnet18': 20, 'resnet18_64': 20, 'densenet': 17, 'densenet_64': 20, 'convnext': 20, 'convnext_64': 20, 'vit': 18, 'vit_64': 20, 'gru': 49, 'transformer': 50}
+64 verified rows
+2026-12-28 16:57:20 中国标准时间 {'resnet18': 20, 'resnet18_64': 20, 'densenet': 17, 'densenet_64': 20, 'convnext': 20, 'convnext_64': 20, 'vit': 18, 'vit_64': 20, 'gru': 50, 'transformer': 50}
+64 verified rows
+2026-12-28 16:59:02 中国标准时间 {'resnet18': 20, 'resnet18_64': 20, 'densenet': 17, 'densenet_64': 20, 'convnext': 20, 'convnext_64': 20, 'vit': 19, 'vit_64': 20, 'gru': 50, 'transformer': 50}
+64 verified rows
+2026-12-28 17:00:43 中国标准时间 {'resnet18': 20, 'resnet18_64': 20, 'densenet': 17, 'densenet_64': 20, 'convnext': 20, 'convnext_64': 20, 'vit': 19, 'vit_64': 20, 'gru': 50, 'transformer': 50}
+68 verified rows
+2026-12-28 17:02:25 中国标准时间 {'resnet18': 20, 'resnet18_64': 20, 'densenet': 17, 'densenet_64': 20, 'convnext': 20, 'convnext_64': 20, 'vit': 20, 'vit_64': 20, 'gru': 50, 'transformer': 50}
+68 verified rows
+2026-12-28 17:04:06 中国标准时间 {'resnet18': 20, 'resnet18_64': 20, 'densenet': 17, 'densenet_64': 20, 'convnext': 20, 'convnext_64': 20, 'vit': 20, 'vit_64': 20, 'gru': 50, 'transformer': 50}
+68 verified rows
+2026-12-28 17:05:47 中国标准时间 {'resnet18': 20, 'resnet18_64': 20, 'densenet': 17, 'densenet_64': 20, 'convnext': 20, 'convnext_64': 20, 'vit': 20, 'vit_64': 20, 'gru': 50, 'transformer': 50}
+68 verified rows
+2026-12-28 17:07:28 中国标准时间 {'resnet18': 20, 'resnet18_64': 20, 'densenet': 17, 'densenet_64': 20, 'convnext': 20, 'convnext_64': 20, 'vit': 20, 'vit_64': 20, 'gru': 50, 'transformer': 50}

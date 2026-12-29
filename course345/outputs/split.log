@@ -1,0 +1,5 @@
+Checking course ZIP and preparing split_ids.json ...
+train: 483,000
+val: 103,500
+test: 103,500
+Split SHA-256: 83a427df719da19293d8aecc36e5098ac53e8bc44d6fee2e3996670dfb992b41

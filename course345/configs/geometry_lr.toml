@@ -1,0 +1,10 @@
+# 几何特征 + 多分类逻辑回归。命令行参数可覆盖下列默认值。
+samples_per_class = 1000   # 每类从正式训练集抽取 1–1400 张完整草图
+seed = 42                 # 训练抽样与求解器随机种子，正式划分种子保持不变
+coordinate_mode = "prefix" # prefix 按可见范围居中缩放，fixed 将坐标除以 255
+
+C = 1.0                   # L2 正则化强度的倒数，越小约束越强
+solver = "lbfgs"          # lbfgs、newton-cg、sag、saga
+max_iter = 500            # 最大迭代次数
+tol = 1e-4                # 收敛容差，越小要求越严格
+threads = 4               # CPU 数值计算线程上限

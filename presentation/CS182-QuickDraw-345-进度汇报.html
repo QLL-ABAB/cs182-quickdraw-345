@@ -1,0 +1,881 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CS182 · Quick, Draw! 345 类进度汇报</title>
+<style>
+:root{
+  --paper:#F7F4EE;--card:#FFFFFF;--ink:#181B1B;--ink2:#373B3B;--muted:#6D6962;--line:#E3DDD2;--line2:#CAC3B6;
+  --teal:#567E7E;--teal-dark:#2B5353;--teal-soft:#DCEAEA;
+  --rust:#A34936;--rust-soft:#F6E6E0;
+  --indigo:#3A4F8D;--indigo-soft:#E3E8F6;
+  --sand:#C7A87A;--sand-dark:#86673A;--sand-soft:#F5EFE1;
+  --pebble:#8F8D84;
+  --accent:var(--teal-dark);--soft:var(--teal-soft);
+  --sans:"Inter","Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+  --serif:"Noto Serif SC","Source Han Serif SC","Songti SC","SimSun",Georgia,serif;
+  --mono:"JetBrains Mono","Cascadia Code",Consolas,ui-monospace,monospace;
+}
+[data-part="0"],[data-part="1"]{--accent:var(--rust);--soft:var(--rust-soft)}
+[data-part="2"],[data-part="3"]{--accent:var(--teal-dark);--soft:var(--teal-soft)}
+[data-part="4"],[data-part="5"]{--accent:var(--indigo);--soft:var(--indigo-soft)}
+
+*{box-sizing:border-box}
+body{margin:0;height:100vh;overflow:hidden;background:#22211E;color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased}
+h1,h2{font-family:var(--serif);font-weight:700;letter-spacing:-.015em;margin:0 0 12px}
+h1{font-size:48px;line-height:1.18}
+h2{font-size:36px;line-height:1.22}
+h3{font-size:21px;line-height:1.3;margin:0 0 8px;color:var(--ink)}
+p{margin:0 0 10px;font-size:18px;line-height:1.5;color:var(--ink2)}
+button{font:inherit;cursor:pointer;color:inherit}
+button:disabled{cursor:default;opacity:.35}
+code{font-family:var(--mono);font-size:0.9em;background:#F1EDE5;padding:2px 6px;border-radius:5px;color:var(--ink)}
+
+/* 严格 1600×900 横向分页画布 */
+.deck{position:absolute;left:50%;top:50%;width:1600px;height:900px;transform:translate(-50%,-50%) scale(var(--s,1));background:var(--paper);box-shadow:0 30px 80px #0007;overflow:hidden}
+.chrome{position:absolute;left:0;right:0;top:0;height:58px;padding:0 54px;background:var(--paper);border-bottom:1px solid var(--line);display:flex;align-items:center;gap:14px;z-index:20}
+.brand{font:700 13.5px var(--mono);letter-spacing:.08em;white-space:nowrap;color:var(--muted);text-decoration:none}
+.parts{display:flex;justify-content:center;gap:8px;flex:1}
+.parts a{text-decoration:none;font-size:15px;font-weight:600;white-space:nowrap;padding:6px 16px;border-radius:999px;color:var(--muted);transition:all .15s}
+.parts a.on{color:#fff;background:var(--accent)}
+.parts a:hover:not(.on){background:var(--soft);color:var(--accent)}
+.print-btn{border:1px solid var(--line2);background:#fff;border-radius:999px;padding:6px 15px;font-size:14px;font-weight:600;white-space:nowrap}
+.print-btn:hover{border-color:var(--accent);color:var(--accent)}
+
+.slide{position:absolute;inset:0;padding:82px 64px 66px;display:none;flex-direction:column;justify-content:flex-start}
+.slide.active{display:flex}
+.slide.active.cover{justify-content:space-between;padding-top:86px;padding-bottom:68px}
+
+.kicker,.label{font:700 13px/1.3 var(--mono);letter-spacing:.09em;text-transform:uppercase;color:var(--accent)}
+.kicker{margin-bottom:8px}.label{display:block;margin-bottom:6px}
+.lead{padding:13px 22px;background:var(--soft);border-left:5px solid var(--accent);border-radius:0 12px 12px 0;font-size:20px;line-height:1.42;color:var(--ink)}
+.lead strong{color:var(--accent)}
+
+.g2,.g3{display:grid;gap:22px}
+.g2{grid-template-columns:1fr 1fr}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2-w{display:grid;grid-template-columns:1.22fr 0.78fr;gap:24px}
+.g2-n{display:grid;grid-template-columns:0.86fr 1.14fr;gap:24px}
+.mt{margin-top:20px}.mt-sm{margin-top:14px}
+
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 24px}
+.card.top{border-top:4px solid var(--accent)}
+.card.tint{background:var(--soft);border-color:transparent}
+.card.sand{background:var(--sand-soft);border-color:#DFD0B5}
+.foot{font-size:14.5px;line-height:1.45;color:var(--muted);border-top:1px solid var(--line);padding-top:10px;margin-top:auto}
+
+/* 第1页封面 */
+.bar-top{width:64px;height:5px;background:var(--rust);margin-bottom:14px}
+.hero-grid{display:grid;grid-template-columns:1.12fr 0.88fr;gap:24px;align-items:stretch;margin-top:18px}
+.kpi-2x2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.kpi{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 20px;display:flex;flex-direction:column;justify-content:center}
+.kpi .num{font-family:var(--serif);font-size:38px;font-weight:700;line-height:1.1;color:var(--teal-dark);margin:5px 0 6px}
+.kpi .num.rust{color:var(--rust)}.kpi .num.indigo{color:var(--indigo)}
+.kpi .desc{font-size:15px;color:var(--muted);line-height:1.38}
+
+.agenda{display:grid;grid-template-columns:repeat(5,1fr);border-top:1px solid var(--line)}
+.agenda a{display:block;text-decoration:none;padding:14px 14px 4px;border-top:4px solid var(--accent);transition:background .15s}
+.agenda a:first-child{padding-left:0}.agenda a+a{border-left:1px solid var(--line)}
+.agenda a:hover{background:var(--soft)}
+.agenda h3{font-family:var(--serif);font-size:19.5px;margin-bottom:4px}
+.agenda p{font-size:14.5px;margin:0;color:var(--muted);line-height:1.36}
+
+/* 第2页：公式与4表征卡 */
+.eq-card{background:#FAF8F3;border:1px solid var(--line);border-left:5px solid var(--rust);border-radius:0 12px 12px 0;padding:14px 20px;margin:10px 0}
+.eq-main{font-family:var(--serif);font-size:24px;font-weight:700;color:var(--ink);letter-spacing:.01em}
+.eq-sub{font-size:15.5px;color:var(--ink2);margin-top:5px}
+
+.split-bar{display:flex;height:34px;border-radius:9px;overflow:hidden;border:1px solid var(--line2);margin:10px 0 8px;font:700 14.5px var(--mono)}
+.split-bar .s-tr{width:70%;background:var(--teal-dark);color:#fff;display:flex;align-items:center;justify-content:center}
+.split-bar .s-va{width:15%;background:var(--sand);color:var(--ink);display:flex;align-items:center;justify-content:center}
+.split-bar .s-te{width:15%;background:var(--rust);color:#fff;display:flex;align-items:center;justify-content:center}
+
+.rep-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}
+.rep-card{background:#FAF8F3;border:1px solid var(--line);border-radius:11px;padding:13px 15px}
+.rep-card h4{font-size:17px;margin:0 0 5px;color:var(--ink);display:flex;align-items:center;gap:8px}
+.rep-card .badge{font:700 12px var(--mono);padding:2px 8px;border-radius:999px;background:var(--soft);color:var(--accent)}
+.rep-card p{font-size:15px;line-height:1.42;color:var(--ink2);margin:0}
+
+/* 柱状图与分段切换 */
+.seg{display:inline-flex;background:#ECE7DC;padding:4px;border-radius:999px;gap:4px}
+.seg button{border:0;background:transparent;padding:6px 16px;border-radius:999px;font-size:14.5px;font-weight:700;color:var(--muted);transition:all .15s}
+.seg button[aria-pressed="true"]{background:var(--teal-dark);color:#fff}
+
+.bars{display:flex;flex-direction:column;gap:8px;margin-top:10px}
+.brow{display:grid;grid-template-columns:288px 1fr 78px;align-items:center;gap:10px}
+.bname{font-size:15px;font-weight:700;color:var(--ink);white-space:nowrap}
+.bname small{font-weight:500;color:var(--muted);font-size:12px;margin-left:5px}
+.btrack{height:22px;background:#EFECE4;border-radius:6px;overflow:hidden}
+.bfill{height:100%;border-radius:6px;display:flex;align-items:center;padding-left:10px;font:700 12.5px var(--sans);color:#fff;white-space:nowrap;transition:width .25s ease}
+.bfill.classic{background:var(--pebble)}
+.bfill.cnn,.bfill.sand{background:var(--sand);color:var(--ink)}
+.bfill.vision{background:#668D8D}
+.bfill.seq{background:var(--teal)}
+.bfill.best{background:var(--teal-dark)}
+.bfill.warn{background:var(--rust)}
+.bfill.indigo{background:var(--indigo)}
+.bval{font:700 16.5px var(--mono);color:var(--ink);text-align:right;white-space:nowrap}
+.bval.good{color:var(--teal-dark)}.bval.warn{color:var(--rust)}.bval.indigo{color:var(--indigo)}
+
+/* 消融条 */
+.ab-row{display:flex;align-items:center;justify-content:space-between;padding:9px 12px;border-radius:9px;background:#FAF8F3;margin-top:8px;font-size:16px}
+.ab-row.bad{background:#FAF0EC}
+.ab-row.good{background:var(--teal-soft)}
+.ab-delta{font:700 17px var(--mono)}
+.ab-delta.bad{color:var(--rust)}.ab-delta.good{color:var(--teal-dark)}
+
+/* 第4页：3步大流 + 伪代码 */
+.flow3{display:grid;grid-template-columns:1fr 34px 1fr 34px 1fr;align-items:stretch;margin-top:16px}
+.fbox{background:#fff;border:1.5px solid var(--line2);border-top:4px solid var(--teal);border-radius:13px;padding:14px 18px;display:flex;flex-direction:column;justify-content:space-between}
+.fbox.hi{border-color:var(--teal-dark);border-top-width:5px;background:#F2F8F8}
+.fbox h3{font-size:19px;margin:2px 0 6px}
+.fbox p{font-size:15.5px;line-height:1.42;margin:0}
+.farr{display:flex;justify-content:center;align-items:center;font-size:26px;font-weight:700;color:var(--muted)}
+
+.code{background:#1F2424;color:#EAE6DC;border-radius:12px;padding:15px 18px;font-family:var(--mono);font-size:14.5px;line-height:1.62;white-space:pre;margin:8px 0 0}
+.code .cm{color:#9AA8A6}.code .kw{color:#8AD2CC;font-weight:700}.code .fn{color:#F2C58A}
+
+/* 第5页：3栏大字调优卡 */
+.stat-line{display:flex;align-items:baseline;justify-content:space-between;padding:9px 0;border-bottom:1px solid var(--line);font-size:16px}
+.stat-line:last-child{border-bottom:0}
+.stat-line b{color:var(--ink)}
+.stat-num{font:700 17px var(--mono);white-space:nowrap}
+.stat-num.good{color:var(--teal-dark)}.stat-num.bad{color:var(--rust)}.stat-num.indigo{color:var(--indigo)}
+
+.trade-box{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:12px 0}
+.t-cell{border-radius:11px;padding:14px 14px;text-align:center}
+.t-cell.cost{background:#FAF0EC;border:1px solid #E8CFC6}
+.t-cell.gain{background:var(--teal-soft);border:1px solid #BCD7D7}
+.t-cell .t-big{font-family:var(--serif);font-size:32px;font-weight:700;line-height:1.1;margin:4px 0}
+.t-cell.cost .t-big{color:var(--rust)}.t-cell.gain .t-big{color:var(--teal-dark)}
+.t-cell .t-lbl{font-size:13.5px;font-weight:700;color:var(--ink)}
+.t-cell .t-sub{font-size:13px;color:var(--muted)}
+
+/* 第6页：纪律卡 */
+.rule-card{background:#fff;border:1px solid var(--line);border-left:5px solid var(--indigo);border-radius:0 12px 12px 0;padding:15px 18px}
+.rule-card h3{font-size:19px;margin:0 0 6px;color:var(--ink)}
+.rule-card p{font-size:16px;line-height:1.46;margin:0;color:var(--ink2)}
+.pill-num{display:inline-block;padding:2px 10px;border-radius:999px;font:700 14px var(--mono);background:var(--indigo-soft);color:var(--indigo)}
+.bonus-badge{display:inline-flex;align-items:center;padding:3px 12px;border-radius:999px;background:var(--rust);color:#fff;font:700 12.5px var(--mono);letter-spacing:.05em;margin-right:10px;vertical-align:1px}
+
+/* 底部翻页栏与打印 */
+.nav{display:flex;position:absolute;bottom:16px;right:50px;gap:10px;z-index:20;align-items:center}
+.nav button{border:1px solid var(--line2);background:#fff;border-radius:999px;padding:6px 16px;font-size:15px;font-weight:600}
+.nav button:hover:not(:disabled){background:var(--soft);border-color:var(--accent);color:var(--accent)}
+.pageno{font:700 14px var(--mono);color:var(--muted);margin-right:4px}
+.progress{position:absolute;left:0;bottom:0;height:4px;background:var(--accent);transition:width .2s}
+
+@media print{
+  @page{size:A4 landscape;margin:8mm}
+  body{height:auto;overflow:visible;background:#fff}
+  .deck{position:static;width:auto;height:auto;transform:none;box-shadow:none;background:#fff}
+  .chrome,.nav,.progress{display:none!important}
+  .slide,.slide.active{position:static;display:flex!important;padding:10mm 8mm;break-after:page}
+  .slide:last-of-type{break-after:auto}
+}
+</style>
+</head>
+<body data-mode="deck">
+<div class="deck" id="deck" data-part="0">
+  <header class="chrome">
+    <a class="brand" href="#cover">CS182 · QUICK, DRAW! 345 类汇报</a>
+    <nav class="parts" aria-label="分页导航">
+      <a href="#cover" data-slide="0">01 总览</a>
+      <a href="#data" data-slide="1">02 数据处理</a>
+      <a href="#cls" data-slide="2">03 基本实验</a>
+      <a href="#bonus1" data-slide="3">04 Bonus 1</a>
+      <a href="#bonus2" data-slide="4">05 Bonus 2</a>
+      <a href="#ablation" data-slide="5">06 消融实验</a>
+    </nav>
+    <button class="print-btn" id="printBtn" type="button">打印 / 存PDF</button>
+  </header>
+
+  <main>
+    <!-- ==================== 01 封面总览 ==================== -->
+    <section class="slide cover active" id="cover" data-part="0">
+      <div>
+        <div class="bar-top"></div>
+        <div class="kicker">SHANGHAITECH CS182 FALL 2026 · PROBLEM #1 阶段汇报</div>
+        <h1>Quick, Draw! 早期笔画识别与自适应停止</h1>
+        <div class="lead">围绕<strong>「在线数据增强 ｜ 13 具名主干基本实验 ｜ Bonus 1 跨视角等待 ｜ Bonus 2 等幅扰动 ｜ 单变量消融」</strong>展开。</div>
+
+        <div class="hero-grid">
+          <!-- 左：极简三块核心结构图（基本实验 + 并列 Bonus 1 / Bonus 2） -->
+          <div class="card" style="padding:18px 22px;display:flex;align-items:center">
+            <svg viewBox="0 0 650 280" role="img" aria-label="核心工作结构：基本实验与并列的 Bonus 1、Bonus 2">
+              <rect x="0" y="0" width="650" height="280" rx="12" fill="#FAF8F3" stroke="#E3DDD2" stroke-width="1.3"/>
+              <text x="26" y="34" font-size="14" font-weight="700" fill="#6D6962" letter-spacing="1">核心工作主线</text>
+
+              <!-- 上层通栏：基本实验 -->
+              <rect x="26" y="50" width="598" height="86" rx="12" fill="#DCEAEA" stroke="#2B5353" stroke-width="2"/>
+              <text x="50" y="79" font-size="13" font-weight="700" fill="#2B5353" letter-spacing="0.6">基本实验 · 认得准（分类主干）</text>
+              <text x="600" y="79" text-anchor="end" font-size="13" font-weight="700" fill="#567E7E">Coord Trans. / ResNet-18 / ViT 等</text>
+              <text x="50" y="114" font-size="21" font-weight="700" fill="#181B1B">13 具名主干对比 + 多模态全概率融合</text>
+
+              <!-- 下层并列：Bonus 1 & Bonus 2 严格对称 -->
+              <rect x="26" y="152" width="290" height="106" rx="13" fill="#A34936"/>
+              <text x="50" y="182" font-size="13" font-weight="700" fill="#F6E6E0" letter-spacing="0.8">BONUS 1 · 停得准</text>
+              <text x="50" y="213" font-size="20" font-weight="700" fill="#FFFFFF">跨视角解耦等待网络</text>
+              <text x="50" y="240" font-size="13.5" fill="#F6E6E0">2-Layer Wait-MLP + 双视角类别一致</text>
+
+              <rect x="334" y="152" width="290" height="106" rx="13" fill="#3A4F8D"/>
+              <text x="358" y="182" font-size="13" font-weight="700" fill="#E3E8F6" letter-spacing="0.8">BONUS 2 · 抗得住</text>
+              <text x="358" y="213" font-size="20" font-weight="700" fill="#FFFFFF">等幅扰动与防提前误判</text>
+              <text x="358" y="240" font-size="13.5" fill="#E3E8F6">首笔 ±8 随机/定向扰动 + 局部扰动训练</text>
+            </svg>
+          </div>
+
+          <!-- 右：4块与后5页一一对应的核心成果砖 -->
+          <div class="kpi-2x2">
+            <div class="kpi">
+              <span class="label">基本实验 · 完整图 Top-1</span>
+              <div class="num">82.14%</div>
+              <div class="desc">Transformer+ResNet18+ViT (4∶4∶2)<br>单模冠军 Coord Transformer 79.42%</div>
+            </div>
+            <div class="kpi">
+              <span class="label" style="color:var(--rust)">BONUS 1 · 跨视角早停</span>
+              <div class="num">68.22%</div>
+              <div class="desc">2-Layer Wait-MLP（平均 2.56 笔）<br>同成本比固定三笔（65.10%）<strong>+3.12 pp</strong></div>
+            </div>
+            <div class="kpi">
+              <span class="label" style="color:var(--indigo)">BONUS 2 · 提前误判率</span>
+              <div class="num indigo">15.8% → 7.9%</div>
+              <div class="desc">首笔 ±8 定向扰动腰斩过早误判<br>扰动后准确率 44.2% → <strong>54.3%</strong></div>
+            </div>
+            <div class="kpi">
+              <span class="label" style="color:var(--sand-dark)">增强 &amp; 消融核心收益</span>
+              <div class="num rust">+10.0 / +5.5</div>
+              <div class="desc">混合前缀三笔 <strong>+10.0 pp</strong>；局部扰动抗扰 <strong>+5.45 pp</strong>；ViT 升 128px +2.87 pp</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="agenda" aria-label="汇报路线">
+        <a href="#data" data-part="1"><span class="label">02 · 数据处理</span><h3>在线增强与比例</h3><p>40/60 前缀、保角抽点、50×→66×。</p></a>
+        <a href="#cls" data-part="2"><span class="label">03 · 基本实验</span><h3>13 主干与结构消融</h3><p>ResNet/ViT/Coord 与 SketchXAI。</p></a>
+        <a href="#bonus1" data-part="3"><span class="label" style="color:var(--rust)">04 · BONUS 1</span><h3>跨视角等待网络</h3><p>Wait-MLP 解耦早停，达 68.22%。</p></a>
+        <a href="#bonus2" data-part="4"><span class="label" style="color:var(--rust)">05 · BONUS 2</span><h3>等幅扰动与误判</h3><p>首笔 ±8 扰动，提前误判率腰斩。</p></a>
+        <a href="#ablation" data-part="5"><span class="label">06 · 消融实验</span><h3>分辨率、轮数与增强</h3><p>单变量对照、适应轨迹与反例。</p></a>
+      </div>
+    </section>
+
+    <!-- ==================== 02 数据处理（只聚焦数据增强方法） ==================== -->
+    <section class="slide" id="data" data-part="1">
+      <div class="kicker">一 · 数据处理：在线数据增强方法与相对原数据比例</div>
+      <h2>不增加新原画，靠四层贴合草图特性的在线增强提升早猜与抗扰</h2>
+      <div class="lead">全部采用<strong>按轮在线动态生成</strong>（原画始终 48.3 万张）：主训 50 轮累计生成 <strong>50× 原画（2,415 万）</strong>在线视图，增强续训 16 轮再增 <strong>+16×（+32%）</strong>。</div>
+
+      <div class="g2-n mt-sm" style="flex:1">
+        <!-- 左栏：进度增强 + 图像分支增强 -->
+        <div style="display:flex;flex-direction:column;gap:14px;justify-content:space-between">
+          <div class="card top" style="flex:1;display:flex;flex-direction:column;justify-content:space-between;padding:18px 22px">
+            <div>
+              <span class="label">1. 进度增强 · 混合前缀采样（全模型通用）</span>
+              <div style="font-family:var(--serif);font-size:28px;font-weight:700;color:var(--rust);margin:4px 0 6px">40% 完整图 + 60% 随机前缀</div>
+              <p style="font-size:15.8px;margin-bottom:8px">每轮对每张原画抽取 1 个可见进度：40% 固定留全图，60% 在第 1 笔到末笔间均匀截断，所有进度同用原画类别监督。</p>
+            </div>
+            <div style="background:var(--rust-soft);border-radius:10px;padding:9px 14px;font-size:14.5px;color:var(--rust);font-weight:700">
+              专治“只看全图不会早猜”（SketchXAI 三笔直接 +10.0 pp）
+            </div>
+          </div>
+
+          <div class="card top" style="padding:18px 22px">
+            <span class="label">2. 图像分支 · 随机仿射 &amp; 8-Layer CNN 预生成扰动</span>
+            <h3 style="margin-bottom:5px;font-size:19.5px">100% 在线仿射 · 局部扰动 1∶1（50% 替换）</h3>
+            <p style="font-size:15.5px;margin:0">光栅图每轮 100% 施加缩放 ±11%、旋转错切与平移 ±8.5%；<strong>8-Layer CNN (32px)</strong> 增强分支另配 <strong>1∶1</strong> 预生成局部扰动副本（训练时 50% 概率替换原图）。</p>
+          </div>
+        </div>
+
+        <!-- 右栏：坐标分支三层递进增强 + 直观 SVG 图解 + 相对原数据比例条 -->
+        <div class="card top" style="display:flex;flex-direction:column;justify-content:space-between;padding:18px 22px">
+          <div>
+            <span class="label">3. 坐标分支 · 三层递进在线增强（50 → 66 轮各新增 16× 原画视图）</span>
+            <svg viewBox="0 0 740 206" role="img" aria-label="坐标分支三层在线数据增强直观示意图" style="margin-top:6px">
+              <rect x="0" y="0" width="740" height="206" rx="12" fill="#FAF8F3" stroke="#E3DDD2"/>
+
+              <!-- 盒1：基础旋转 -->
+              <rect x="16" y="14" width="218" height="178" rx="10" fill="#FFFFFF" stroke="#CAC3B6"/>
+              <text x="125" y="37" text-anchor="middle" font-size="14.5" font-weight="700" fill="#6D6962">① 仅基础旋转</text>
+              <path d="M 54 126 L 106 68 L 166 72 L 194 120" fill="none" stroke="#CBC4B7" stroke-width="2.5" stroke-dasharray="5 4"/>
+              <path d="M 58 132 L 102 62 L 162 60 L 196 108" fill="none" stroke="#2B5353" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+              <text x="125" y="158" text-anchor="middle" font-size="13.5" font-weight="700" fill="#181B1B">100% 触发 · 随机旋转 ±8°</text>
+              <text x="125" y="178" text-anchor="middle" font-size="12.5" fill="#6D6962">16 轮新增 16× 原画（772.8 万）</text>
+
+              <path d="M 239 103 L 257 103" stroke="#8F8D84" stroke-width="2.4" marker-end="url(#m2)"/>
+
+              <!-- 盒2：几何 + 保拐角抽点 -->
+              <rect x="261" y="14" width="218" height="178" rx="10" fill="#FFFFFF" stroke="#2B5353" stroke-width="1.6"/>
+              <text x="370" y="37" text-anchor="middle" font-size="14.5" font-weight="700" fill="#2B5353">② 几何 + 保拐角抽点</text>
+              <path d="M 290 124 L 348 64 L 422 66 L 452 118" fill="none" stroke="#2B5353" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="290" cy="124" r="5" fill="#2B5353"/>
+              <circle cx="348" cy="64" r="5.5" fill="#2B5353"/>
+              <circle cx="422" cy="66" r="5.5" fill="#2B5353"/>
+              <circle cx="452" cy="118" r="5" fill="#2B5353"/>
+              <circle cx="319" cy="94" r="4.5" fill="#FAF8F3" stroke="#A34936" stroke-width="2"/>
+              <circle cx="385" cy="65" r="4.5" fill="#FAF8F3" stroke="#A34936" stroke-width="2"/>
+              <text x="370" y="158" text-anchor="middle" font-size="13.5" font-weight="700" fill="#181B1B">75% 缩放/斜切 · 留 25% 原比例</text>
+              <text x="370" y="178" text-anchor="middle" font-size="12.5" fill="#2B5353">16 轮 ≈ 12× 形变 · 抽 7.28% 点</text>
+
+              <path d="M 484 103 L 502 103" stroke="#8F8D84" stroke-width="2.4" marker-end="url(#m2)"/>
+
+              <!-- 盒3：局部笔迹扰动 -->
+              <rect x="506" y="14" width="218" height="178" rx="10" fill="#FAF2EE" stroke="#A34936" stroke-width="1.8"/>
+              <text x="615" y="37" text-anchor="middle" font-size="14.5" font-weight="700" fill="#A34936">③ 再加局部笔迹扰动</text>
+              <path d="M 534 124 L 584 68 L 664 70 L 694 118" fill="none" stroke="#CBC4B7" stroke-width="2.4" stroke-dasharray="5 4"/>
+              <path d="M 534 124 L 578 76 L 594 59 L 614 78 L 634 62 L 664 70 L 694 118" fill="none" stroke="#A34936" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+              <rect x="572" y="50" width="70" height="36" rx="6" fill="none" stroke="#A34936" stroke-width="1.5" stroke-dasharray="3 2"/>
+              <text x="615" y="158" text-anchor="middle" font-size="13.5" font-weight="700" fill="#A34936">40% 扰动单笔 ≤8 点（±4/±8）</text>
+              <text x="615" y="178" text-anchor="middle" font-size="12.5" fill="#6D6962">16 轮 ≈ 6.4× 扰动（约 309 万）</text>
+
+              <defs>
+                <marker id="m2" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#8F8D84"/>
+                </marker>
+              </defs>
+            </svg>
+          </div>
+
+          <!-- 底部：增强数据相对原数据比例速览（3列紧凑大数砖） -->
+          <div class="g3" style="gap:12px;margin-top:12px">
+            <div style="background:var(--sand-soft);border-radius:10px;padding:11px 14px">
+              <div style="font-size:12.5px;font-weight:700;color:var(--sand-dark)">总增强视图 / 原数据</div>
+              <div style="font-family:var(--serif);font-size:23px;font-weight:700;color:var(--ink);margin:2px 0">50× → 66×</div>
+              <div style="font-size:13px;color:var(--ink2)">2,415 万 → 3,188 万次（+32%）</div>
+            </div>
+            <div style="background:#FAF8F3;border:1px solid var(--line);border-radius:10px;padding:11px 14px">
+              <div style="font-size:12.5px;font-weight:700;color:var(--teal-dark)">单轮几何 / 抽点占比</div>
+              <div style="font-family:var(--serif);font-size:23px;font-weight:700;color:var(--teal-dark);margin:2px 0">75% / 7.3%</div>
+              <div style="font-size:13px;color:var(--ink2)">余弦 &gt; 0.90 才删点，死保拐角</div>
+            </div>
+            <div style="background:#FAF2EE;border:1px solid #E8CFC6;border-radius:10px;padding:11px 14px">
+              <div style="font-size:12.5px;font-weight:700;color:var(--rust)">局部扰动比例</div>
+              <div style="font-family:var(--serif);font-size:23px;font-weight:700;color:var(--rust);margin:2px 0">40%（6.4×）</div>
+              <div style="font-size:13px;color:var(--ink2)">不翻转画布、不打乱真实笔序</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 03 算法（上）：基本实验 ==================== -->
+    <section class="slide" id="cls" data-part="2">
+      <div class="kicker">二 · 学习算法（上）：基本实验（分类器谱系与结构消融）</div>
+      <h2>从经典基线到多模态融合：跨模态全概率融合达 82.14%</h2>
+      <div class="lead">全部模型在 345 类数据上<strong>从零独立实现与训练</strong>；点右侧按钮可一键切换「完整图」与「最多三笔」实测榜。</div>
+
+      <div class="g2-w mt" style="flex:1">
+        <!-- 左：清爽 8 行核心阶梯柱状图 -->
+        <div class="card top" style="display:flex;flex-direction:column;justify-content:space-between">
+          <div>
+            <div style="display:flex;align-items:center;justify-content:space-between">
+              <div>
+                <span class="label" style="margin-bottom:2px">103,500 张冻结测试集 · Top-1 准确率</span>
+                <div id="barSub" style="font-size:14.5px;color:var(--muted)">完整图（平均 4.94 笔）· 越长越好</div>
+              </div>
+              <div class="seg" role="group" aria-label="切换完整图与最多三笔">
+                <button type="button" id="bFull" aria-pressed="true">完整图</button>
+                <button type="button" id="bK3" aria-pressed="false">最多三笔 (2.57笔)</button>
+              </div>
+            </div>
+            <div class="bars" id="bars"></div>
+          </div>
+          <div class="foot">注：8-Layer CNN（4 阶段 32/64/128/224 通道，1.31M）中，笔序双通道相对灰度在 3 种子完整图显著 +1.10 pp；Coord Transformer 仅 0.80M 参数。</div>
+        </div>
+
+        <!-- 右：结构消融聚焦卡 -->
+        <div class="card top" style="display:flex;flex-direction:column;justify-content:space-between;padding:18px 22px">
+          <div>
+            <span class="label">结构消融 · 笔画级编码器（独立复现 SketchXAI Tiny，20 轮）</span>
+            <h3 style="margin:4px 0 8px;font-size:20px">受控消融回答两个科学问题</h3>
+            <div style="background:#FAF8F3;border:1px solid var(--line);border-left:4px solid var(--teal-dark);border-radius:0 9px 9px 0;padding:8px 12px;margin-bottom:10px;font-size:14.2px;line-height:1.45;color:var(--ink2)">
+              <div><strong style="color:var(--teal-dark)">Q1：</strong>认草图到底靠“形状”“位置”还是“笔序”？</div>
+              <div style="margin-top:3px"><strong style="color:var(--teal-dark)">Q2：</strong>“仅完整图训练” vs “混合前缀训练”对早猜差多少？</div>
+            </div>
+            <p style="font-size:13.5px;color:var(--muted);margin:0 0 10px;line-height:1.4">注：下方三路均为 <strong>SketchXAI Tiny（StrokeTiny）</strong>输入端模块——<code>2-Layer BiLSTM</code>（笔内形状）+ <code>Linear</code>（起点位置）+ <code>Embedding</code>（笔序嵌入），相加进 12 层 Transformer（仅全图基准 74.26% / 三笔 50.22%）。</p>
+            <div class="ab-row bad" style="padding:9px 13px;margin-top:7px;font-size:15.2px"><span>去掉<strong>笔内形状</strong>（仅留起点 + 笔序）</span><span class="ab-delta bad">−52.1 pp</span></div>
+            <div class="ab-row bad" style="padding:9px 13px;margin-top:7px;font-size:15.2px"><span>去掉<strong>起点位置</strong>（仅留形状 + 笔序）</span><span class="ab-delta bad">−7.5 pp</span></div>
+            <div class="ab-row" style="padding:9px 13px;margin-top:7px;font-size:15.2px"><span>去掉<strong>笔序嵌入</strong>（仅留形状 + 位置）</span><span class="ab-delta">−0.5 pp</span></div>
+            <div class="ab-row good" style="padding:9px 13px;margin-top:10px;font-size:15.2px"><span>改为<strong>混合前缀训练</strong>（最多三笔）</span><span class="ab-delta good">+10.0 pp</span></div>
+          </div>
+          <div class="foot" style="padding-top:8px">结论：笔内形状占绝对主导；训练混入未完成前缀后，三笔从 50.22% 跃至 <strong>60.20%</strong>（完整图亦升至 <strong>75.59%</strong>）。</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 04 Bonus 1：解耦跨视角等待 ==================== -->
+    <section class="slide" id="bonus1" data-part="3">
+      <div class="kicker"><span class="bonus-badge">BONUS 1</span>二 · 学习算法（下）：Bonus 1（解耦跨视角等待策略）</div>
+      <h2>Bonus 1：把“答什么”与“何时答”解耦，跨视角一致将早猜推至 68.22%</h2>
+      <div class="lead"><strong>Bonus 1 核心方法贡献：</strong>用 <strong>2-Layer Wait-MLP (64→32→3)</strong> 预测多等一笔的净纠错收益，并引入 <strong>Coord Transformer 与 ResNet-18 的跨视角类别一致性</strong>，同成本大幅跑赢置信度阈值。</div>
+
+      <!-- 顶部极简 3 步机制流 -->
+      <div class="flow3">
+        <div class="fbox">
+          <div>
+            <span class="label">STEP 1 · 单步净收益目标</span>
+            <h3>给每个未完成时刻打标</h3>
+            <p>下一笔由错变对记 <strong>+1</strong>、由对变错记 <strong>−1</strong>、不变记 <strong>0</strong>（69k 验证图离线构造，未来真值绝不入特征）。</p>
+          </div>
+        </div>
+        <div class="farr">→</div>
+        <div class="fbox hi">
+          <div>
+            <span class="label">STEP 2 · 跨视角一致信号</span>
+            <h3>不止看自信，还看两视角是否一致</h3>
+            <p>输入笔数、主模型分数与步间变化，叠加 ResNet-18 分数及<strong>双方 Top-1 是否相同、是否互相支持</strong>。</p>
+          </div>
+        </div>
+        <div class="farr">→</div>
+        <div class="fbox">
+          <div>
+            <span class="label">STEP 3 · 2-Layer Wait-MLP 解耦早停</span>
+            <h3>预期不值就立刻锁定主答案</h3>
+            <p>使用 2 层 MLP（<code>64→32→3</code>）输出停止紧迫度 <i>P</i>(变错)−<i>P</i>(纠正)，达冻结阈值即停，分类器始终固定。</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="g2-n mt-sm" style="flex:1">
+        <!-- 左：直观双视角决策示意 SVG + 树模型前置验证 -->
+        <div class="card" style="display:flex;flex-direction:column;justify-content:space-between;padding:18px 20px">
+          <div>
+            <span class="label">核心直觉：双视角“碰头一致”才放心早停</span>
+            <svg viewBox="0 0 560 226" role="img" aria-label="双视角一致早停与分歧继续等待示意图" style="margin-top:8px">
+              <rect x="0" y="0" width="560" height="226" rx="11" fill="#FAF8F3" stroke="#E3DDD2"/>
+
+              <!-- 情景 A：一致早停 -->
+              <rect x="14" y="14" width="532" height="92" rx="9" fill="#F0F7F7" stroke="#2B5353" stroke-width="1.6"/>
+              <text x="28" y="37" font-size="13.5" font-weight="700" fill="#2B5353">情景 A · 两视角意见一致</text>
+              <rect x="28" y="48" width="150" height="44" rx="7" fill="#FFFFFF" stroke="#BBD6D6"/>
+              <text x="103" y="67" text-anchor="middle" font-size="12.5" fill="#6D6962">坐标模型</text>
+              <text x="103" y="84" text-anchor="middle" font-size="14" font-weight="700" fill="#181B1B">猜：A 类</text>
+              <text x="194" y="76" text-anchor="middle" font-size="18" font-weight="700" fill="#2B5353">=</text>
+              <rect x="210" y="48" width="150" height="44" rx="7" fill="#FFFFFF" stroke="#BBD6D6"/>
+              <text x="285" y="67" text-anchor="middle" font-size="12.5" fill="#6D6962">图像辅视角</text>
+              <text x="285" y="84" text-anchor="middle" font-size="14" font-weight="700" fill="#181B1B">猜：A 类</text>
+              <path d="M 368 70 L 392 70" stroke="#2B5353" stroke-width="2.4" marker-end="url(#m4g)"/>
+              <rect x="398" y="48" width="134" height="44" rx="22" fill="#2B5353"/>
+              <text x="465" y="75" text-anchor="middle" font-size="14.5" font-weight="700" fill="#FFFFFF">放心立即早停</text>
+
+              <!-- 情景 B：分歧继续等 -->
+              <rect x="14" y="118" width="532" height="94" rx="9" fill="#FAF2EE" stroke="#A34936" stroke-width="1.6"/>
+              <text x="28" y="141" font-size="13.5" font-weight="700" fill="#A34936">情景 B · 单模型盲目自信，但两视角打架</text>
+              <rect x="28" y="152" width="150" height="44" rx="7" fill="#FFFFFF" stroke="#E5C8BF"/>
+              <text x="103" y="171" text-anchor="middle" font-size="12.5" fill="#6D6962">坐标模型</text>
+              <text x="103" y="188" text-anchor="middle" font-size="14" font-weight="700" fill="#181B1B">猜：棒球（高分）</text>
+              <text x="194" y="180" text-anchor="middle" font-size="18" font-weight="700" fill="#A34936">≠</text>
+              <rect x="210" y="152" width="150" height="44" rx="7" fill="#FFFFFF" stroke="#E5C8BF"/>
+              <text x="285" y="171" text-anchor="middle" font-size="12.5" fill="#6D6962">图像辅视角</text>
+              <text x="285" y="188" text-anchor="middle" font-size="14" font-weight="700" fill="#181B1B">猜：篮球</text>
+              <path d="M 368 174 L 392 174" stroke="#A34936" stroke-width="2.4" marker-end="url(#m4r)"/>
+              <rect x="398" y="152" width="134" height="44" rx="22" fill="#A34936"/>
+              <text x="465" y="179" text-anchor="middle" font-size="14.5" font-weight="700" fill="#FFFFFF">多等下一笔</text>
+
+              <defs>
+                <marker id="m4g" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M 0 1 L 10 5 L 0 9 z" fill="#2B5353"/></marker>
+                <marker id="m4r" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M 0 1 L 10 5 L 0 9 z" fill="#A34936"/></marker>
+              </defs>
+            </svg>
+          </div>
+          <div style="background:var(--sand-soft);border-radius:10px;padding:11px 15px;font-size:14.8px;color:var(--ink)">
+            <strong>第一版树模型（HistGBDT）前置验证：</strong>8-Layer CNN (灰度) 上三笔参照从置信度 59.07% → <strong>61.32%</strong>（+2.25 pp）；7 分箱实测净改善严格单调（−0.35% → +35.05%）。
+          </div>
+        </div>
+
+        <!-- 右：直观阶梯柱状图（取代密集大表） -->
+        <div class="card top" style="display:flex;flex-direction:column;justify-content:space-between;padding:18px 22px">
+          <div>
+            <span class="label">同宽度严格控变实测（103,500 测试图 · 均值 ≈ 2.56 笔 · 3 种子）</span>
+            <div class="bars" style="gap:10px;margin-top:12px">
+              <div class="brow" style="grid-template-columns:235px 1fr 78px">
+                <div class="bname">坐标 · 固定最多 3 笔</div>
+                <div class="btrack" style="height:26px"><div class="bfill classic" style="width:74%">基准 · 2.566 笔</div></div>
+                <div class="bval">62.48%</div>
+              </div>
+              <div class="brow" style="grid-template-columns:235px 1fr 78px">
+                <div class="bname">坐标 · 置信度阈值</div>
+                <div class="btrack" style="height:26px"><div class="bfill sand" style="width:76%">+0.60 pp</div></div>
+                <div class="bval">63.08%</div>
+              </div>
+              <div class="brow" style="grid-template-columns:235px 1fr 78px">
+                <div class="bname">坐标 · 单视角等待网</div>
+                <div class="btrack" style="height:26px"><div class="bfill vision" style="width:82%">+2.69 pp</div></div>
+                <div class="bval">65.17%</div>
+              </div>
+              <div class="brow" style="grid-template-columns:235px 1fr 78px">
+                <div class="bname">坐标 · + 图像模型分数</div>
+                <div class="btrack" style="height:26px"><div class="bfill vision" style="width:83%">仅 +0.10 pp</div></div>
+                <div class="bval">65.27%</div>
+              </div>
+              <div class="brow" style="grid-template-columns:235px 1fr 78px">
+                <div class="bname">坐标 · + 跨视角类别一致</div>
+                <div class="btrack" style="height:26px"><div class="bfill seq" style="width:89%">再跳 +1.08 pp（共 +3.87）</div></div>
+                <div class="bval good">66.35%</div>
+              </div>
+              <div style="border-top:1px dashed var(--line2);margin:3px 0"></div>
+              <div class="brow" style="grid-template-columns:235px 1fr 78px">
+                <div class="bname">三融合 · 固定最多 3 笔</div>
+                <div class="btrack" style="height:26px"><div class="bfill classic" style="width:81%">完整图 82.14%</div></div>
+                <div class="bval">65.10%</div>
+              </div>
+              <div class="brow" style="grid-template-columns:235px 1fr 78px">
+                <div class="bname">三融合 · 跨视角等待网</div>
+                <div class="btrack" style="height:26px"><div class="bfill best" style="width:96%">+3.12 pp · 2.559 笔</div></div>
+                <div class="bval good">68.22%</div>
+              </div>
+            </div>
+          </div>
+          <div class="foot">注：3 次重训仅针对等待网；双视角带来额外图像计算，实验对齐的是<strong>笔画观察成本</strong>；二步目标未见显著增益（+0.05 pp）。</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 05 Bonus 2：等幅扰动与防提前误判 ==================== -->
+    <section class="slide" id="bonus2" data-part="4">
+      <div class="kicker"><span class="bonus-badge">BONUS 2</span>二 · 学习算法（下）：Bonus 2（等幅笔画扰动与防提前误判研究）</div>
+      <h2>Bonus 2：等幅首笔扰动下，双视角等待 + 局部扰动训练将提前误判腰斩</h2>
+      <div class="lead"><strong>Bonus 2 核心发现：</strong>在相同坐标扰动幅度（第一笔连续 ≤8 点，每轴 ±8）下对比干净、随机与定向扰动，<strong>跨视角等待 + 局部扰动增强</strong>联合把提前误判率从 15.84% 压降至 <strong>7.91%</strong>。</div>
+
+      <div class="g2-n mt" style="flex:1">
+        <!-- 左栏：等幅扰动示意 SVG + 随机/定向准度对比 -->
+        <div class="card top" style="display:flex;flex-direction:column;justify-content:space-between;padding:16px 20px">
+          <div>
+            <span class="label">1. 等幅首笔扰动示意与三笔准度对比（10,350 张测试画）</span>
+            <!-- 扰动三格直观对比 SVG -->
+            <svg viewBox="0 0 560 144" role="img" aria-label="干净原图、等幅随机扰动与等幅定向最难扰动三格对比示意图" style="margin:6px 0 8px">
+              <rect x="0" y="0" width="560" height="144" rx="10" fill="#FAF8F3" stroke="#E3DDD2"/>
+
+              <!-- 格1：干净原图 -->
+              <rect x="12" y="10" width="170" height="124" rx="8" fill="#FFFFFF" stroke="#CAC3B6"/>
+              <text x="97" y="29" text-anchor="middle" font-size="12.5" font-weight="700" fill="#373B3B">干净原图</text>
+              <!-- 草图：简单杯子/屋顶+轮廓，第1笔深色、第2-3笔浅灰 -->
+              <path d="M 46 86 Q 97 38 148 86" fill="none" stroke="#2B5353" stroke-width="3.6" stroke-linecap="round"/>
+              <path d="M 56 86 L 56 106 L 138 106 L 138 86" fill="none" stroke="#B7B3AA" stroke-width="2.4" stroke-linejoin="round"/>
+              <text x="97" y="125" text-anchor="middle" font-size="11.5" font-weight="700" fill="#2B5353">第1笔平滑 · 正常答对</text>
+
+              <!-- 格2：等幅随机扰动 -->
+              <rect x="195" y="10" width="170" height="124" rx="8" fill="#FFFFFF" stroke="#C7A87A" stroke-width="1.5"/>
+              <text x="280" y="29" text-anchor="middle" font-size="12.5" font-weight="700" fill="#86673A">随机扰动（±8）</text>
+              <path d="M 229 86 Q 280 38 331 86" fill="none" stroke="#D7D2C7" stroke-width="2" stroke-dasharray="4 3"/>
+              <path d="M 229 86 L 247 68 L 263 59 L 274 52 L 288 61 L 301 55 L 315 71 L 331 86" fill="none" stroke="#C7A87A" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M 239 86 L 239 106 L 321 106 L 321 86" fill="none" stroke="#B7B3AA" stroke-width="2.4" stroke-linejoin="round"/>
+              <rect x="255" y="45" width="54" height="24" rx="5" fill="none" stroke="#C7A87A" stroke-width="1.3" stroke-dasharray="3 2"/>
+              <text x="280" y="125" text-anchor="middle" font-size="11.5" font-weight="700" fill="#86673A">仅抖第1笔≤8点（手抖）</text>
+
+              <!-- 格3：等幅定向最难 -->
+              <rect x="378" y="10" width="170" height="124" rx="8" fill="#FAF2EE" stroke="#A34936" stroke-width="1.7"/>
+              <text x="463" y="29" text-anchor="middle" font-size="12.5" font-weight="700" fill="#A34936">定向最难（同 ±8）</text>
+              <path d="M 412 86 Q 463 38 514 86" fill="none" stroke="#D7D2C7" stroke-width="2" stroke-dasharray="4 3"/>
+              <path d="M 412 86 L 430 74 L 444 50 L 458 66 L 472 46 L 486 67 L 500 72 L 514 86" fill="none" stroke="#A34936" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M 422 86 L 422 106 L 504 106 L 504 86" fill="none" stroke="#B7B3AA" stroke-width="2.4" stroke-linejoin="round"/>
+              <rect x="438" y="42" width="54" height="30" rx="5" fill="none" stroke="#A34936" stroke-width="1.4" stroke-dasharray="3 2"/>
+              <text x="463" y="125" text-anchor="middle" font-size="11.5" font-weight="700" fill="#A34936">8候选中专挑最易骗错</text>
+            </svg>
+
+            <div class="bars" style="gap:8px;margin-top:6px">
+              <div class="brow" style="grid-template-columns:198px 1fr 70px">
+                <div class="bname">干净原图 <small>基准</small></div>
+                <div class="btrack" style="height:23px"><div class="bfill classic" style="width:94%">无扰动训练 62.53% / 有 62.31%</div></div>
+                <div class="bval">62.5%</div>
+              </div>
+              <div class="brow" style="grid-template-columns:198px 1fr 70px">
+                <div class="bname">随机扰动 <small>无增强</small></div>
+                <div class="btrack" style="height:23px"><div class="bfill sand" style="width:86%">第 1 候选（自然手抖）</div></div>
+                <div class="bval">57.87%</div>
+              </div>
+              <div class="brow" style="grid-template-columns:198px 1fr 70px">
+                <div class="bname">随机扰动 <small>+局部扰动</small></div>
+                <div class="btrack" style="height:23px"><div class="bfill vision" style="width:89%">+1.96 pp</div></div>
+                <div class="bval good">59.84%</div>
+              </div>
+              <div style="border-top:1px dashed var(--line2);margin:1px 0"></div>
+              <div class="brow" style="grid-template-columns:198px 1fr 70px">
+                <div class="bname">定向最难 <small>无增强</small></div>
+                <div class="btrack" style="height:23px"><div class="bfill warn" style="width:63%">8 候选挑最难</div></div>
+                <div class="bval warn">42.08%</div>
+              </div>
+              <div class="brow" style="grid-template-columns:198px 1fr 70px">
+                <div class="bname">定向最难 <small>+局部扰动</small></div>
+                <div class="btrack" style="height:23px"><div class="bfill indigo" style="width:72%">+5.45 pp（共同输入 50.41%）</div></div>
+                <div class="bval indigo">47.53%</div>
+              </div>
+            </div>
+          </div>
+
+          <div style="background:var(--sand-soft);border-radius:10px;padding:10px 14px;font-size:14.2px;color:var(--ink)">
+            <strong>为什么专测“提前误判”？</strong>对早停系统最危险的是微扰诱骗模型<strong>盲目自信、更早抢答并猜错</strong>。随机扰动下提前误判率同样从 <strong>9.14% 降至 4.66%</strong>。
+          </div>
+        </div>
+
+        <!-- 右栏：大号提前误判率对比图 -->
+        <div class="card top" style="display:flex;flex-direction:column;justify-content:space-between;padding:16px 22px">
+          <div>
+            <span class="label" style="color:var(--rust)">2. 自主停止核心指标：定向扰动下的「提前误判率」（越短越好）</span>
+            <p style="font-size:14.5px;color:var(--muted);margin-bottom:8px">提前误判率 = 原图答对、受扰后反而<strong>更早停止且答错</strong>的比例（同由 Coord Transformer 报答案，冻结干净门槛）</p>
+
+            <!-- 两种停止策略的一句话简明说明 -->
+            <div class="g2" style="gap:10px;margin-bottom:10px">
+              <div style="background:#FAF2EE;border:1px solid #E8CFC6;border-radius:8px;padding:7px 11px;font-size:13.2px;line-height:1.38;color:var(--ink2)">
+                <strong style="color:var(--rust)">置信度（基线）：</strong>仅看主模型最高概率过阈值即停，单模型易被微扰骗着抢答。
+              </div>
+              <div style="background:#F0F7F7;border:1px solid #BCD7D7;border-radius:8px;padding:7px 11px;font-size:13.2px;line-height:1.38;color:var(--ink2)">
+                <strong style="color:var(--teal-dark)">双视角等待（Bonus 1）：</strong>Wait-MLP 结合 ResNet-18 一致性决策，有分歧就多等一笔。
+              </div>
+            </div>
+
+            <div class="bars" style="gap:11px;margin-top:8px">
+              <div class="brow" style="grid-template-columns:235px 1fr 82px">
+                <div class="bname">置信度 · 无局部扰动</div>
+                <div class="btrack" style="height:31px"><div class="bfill warn" style="width:92%">1,038 / 6,552</div></div>
+                <div class="bval warn">15.84%</div>
+              </div>
+              <div class="brow" style="grid-template-columns:235px 1fr 82px">
+                <div class="bname">置信度 · +局部扰动增强</div>
+                <div class="btrack" style="height:31px"><div class="bfill sand" style="width:74%">836 / 6,556（−3.09 pp）</div></div>
+                <div class="bval">12.75%</div>
+              </div>
+              <div class="brow" style="grid-template-columns:235px 1fr 82px">
+                <div class="bname">双视角等待 · 无局部扰动</div>
+                <div class="btrack" style="height:31px"><div class="bfill indigo" style="width:56%">658 / 6,861</div></div>
+                <div class="bval indigo">9.59%</div>
+              </div>
+              <div class="brow" style="grid-template-columns:235px 1fr 82px">
+                <div class="bname">双视角等待 · +局部扰动</div>
+                <div class="btrack" style="height:31px"><div class="bfill best" style="width:46%">542 / 6,849（−1.68 pp）</div></div>
+                <div class="bval good">7.91%</div>
+              </div>
+            </div>
+
+            <div class="g2 mt-sm" style="gap:14px">
+              <div class="card tint" style="padding:12px 16px">
+                <span class="label">定向扰动后实际准确率</span>
+                <div style="font-family:var(--serif);font-size:29px;font-weight:700;color:var(--indigo)">44.16% → 54.28%</div>
+                <div style="font-size:13.8px;color:var(--muted)">置信度无增强 → 双视角等待 + 局部扰动（+10.12 pp）</div>
+              </div>
+              <div class="card tint" style="padding:12px 16px">
+                <span class="label">8 候选至少一次提前误判</span>
+                <div style="font-family:var(--serif);font-size:29px;font-weight:700;color:var(--teal-dark)">31.17% → 15.71%</div>
+                <div style="font-size:13.8px;color:var(--muted)">共同答对子集同步腰斩（15.17% → 7.53%）</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="foot">注：在 2 / 3 / 4 / 5 / 7 笔全部五档预算参照下，局部扰动增强 + 双视角等待均稳定压低提前误判率（5 笔档可压至 2.04%）。</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 06 消融实验（分辨率、训练轮数与在线增强） ==================== -->
+    <section class="slide" id="ablation" data-part="5">
+      <div class="kicker">三 · 消融实验记录：输入分辨率 · 训练轮数与收敛轨迹 · 在线增强</div>
+      <h2>单变量消融记录：定位分辨率、轮数与数据增强的真实边界</h2>
+      <div class="lead">围绕<strong>输入分辨率、训练步数与在线增强</strong>三组核心变量做受控消融，清晰记录有效收益、收敛平台与负结果反例。</div>
+
+      <div class="g3 mt" style="flex:1">
+        <!-- 消融 1：输入分辨率 -->
+        <div class="card top" style="display:flex;flex-direction:column;justify-content:space-between">
+          <div>
+            <span class="label">1. 输入分辨率消融（64/32px → 128px）</span>
+            <h3>深视觉升 128px 涨点，8-Layer CNN 掉点</h3>
+            <p style="font-size:14.5px;color:var(--muted);margin-bottom:8px">第 17–50 轮切 128px 续训（103,500 测试图，相对 16 轮原尺寸）：</p>
+            <div class="stat-line" style="font-size:15px"><b>ViT (64→128px)</b><span class="stat-num good" style="font-size:15.5px">+2.87 pp（三笔 +2.60）</span></div>
+            <div class="stat-line" style="font-size:15px"><b>ConvNeXt (64→128px)</b><span class="stat-num good" style="font-size:15.5px">+2.30 pp（三笔 +1.11）</span></div>
+            <div class="stat-line" style="font-size:15px"><b>DenseNet-BC (64→128)</b><span class="stat-num good" style="font-size:15.5px">+1.20 pp（三笔 +0.55）</span></div>
+            <div class="stat-line" style="font-size:15px"><b>ResNet-18 (64→128)</b><span class="stat-num good" style="font-size:15.5px">+0.90 pp（三笔 +0.34）</span></div>
+            <div class="stat-line" style="font-size:15px;background:#FAF0EC;padding:9px 10px;border-radius:8px;margin-top:8px;border:0"><b>反例 · 8-Layer CNN (32→128)</b><span class="stat-num bad" style="font-size:15.5px">−6.23 pp</span></div>
+          </div>
+          <div class="foot">结论：128px 细轮廓显著帮到深视觉主干；但原 32px 8-Layer CNN 感受野太窄，强切 128px 从 74.63% 跌至 68.40%。</div>
+        </div>
+
+        <!-- 消融 2：训练轮数与收敛轨迹 -->
+        <div class="card top" style="display:flex;flex-direction:column;justify-content:space-between">
+          <div>
+            <span class="label">2. 训练轮数消融（16 → 20 → 32 → 50 → 66 轮）</span>
+            <h3>同尺度 16 轮近饱和，升分辨率需长尾适应</h3>
+            <div class="stat-line" style="font-size:15px"><b>8-Layer CNN (16→20→50)</b><span class="stat-num" style="font-size:15px">74.6→74.7→74.6%</span></div>
+            <div class="stat-line" style="font-size:15px"><b>ResNet / ViT (64px, 16→20)</b><span class="stat-num" style="font-size:15px">−0.07 / +0.11 pp</span></div>
+            <div class="stat-line" style="font-size:15px"><b>Coord 全图 (16→50→66)</b><span class="stat-num indigo" style="font-size:15px">79.2→79.4→79.6%</span></div>
+            <div class="stat-line" style="font-size:15px"><b>Coord 三笔 (16→50→66)</b><span class="stat-num good" style="font-size:15px">62.2→62.5→63.0%</span></div>
+            <div style="background:var(--indigo-soft);border-radius:9px;padding:10px 12px;margin-top:10px;font-size:14.2px;line-height:1.45;color:var(--ink)">
+              <strong style="color:var(--indigo)">切 128px 适应轨迹（17 → 32 → 50 轮）：</strong><br>
+              CNN 类刚切 128px 第 17 轮先骤降（ConvNeXt −15.6 pp），至 32 轮翻正、50 轮反超；<strong>ViT 位置插值后第 17 轮即 +1.64 pp</strong>。
+            </div>
+          </div>
+          <div class="foot">同分辨率下续训收益极小，证实视觉主干 50 轮大涨来自 128px 分辨率而非单纯多训轮数。</div>
+        </div>
+
+        <!-- 消融 3：同起跑线在线增强消融 -->
+        <div class="card top" style="display:flex;flex-direction:column;justify-content:space-between">
+          <div>
+            <span class="label">3. 在线增强三分支消融（Coord · 50 → 66 轮）</span>
+            <h3>剥离轮数效应，拆解几何抽点与局部扰动</h3>
+            <p style="font-size:14px;color:var(--muted);margin-bottom:8px">同份第 50 轮权重与优化器分 3 路各续训 16 轮，同测干净图与首笔 ±8 定向扰动：</p>
+            <table style="width:100%;border-collapse:collapse;font-size:13.8px;line-height:1.35">
+              <thead>
+                <tr style="border-bottom:1.5px solid var(--line2);color:var(--indigo)">
+                  <th style="text-align:left;padding:5px 4px;font-weight:700">增强分支</th>
+                  <th style="text-align:right;padding:5px 4px;font-weight:700">干净全图</th>
+                  <th style="text-align:right;padding:5px 4px;font-weight:700">干净3笔</th>
+                  <th style="text-align:right;padding:5px 4px;font-weight:700">定向3笔</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr style="border-bottom:1px solid var(--line)">
+                  <td style="padding:7px 4px;font-weight:700">① 仅基础旋转</td>
+                  <td style="text-align:right;padding:7px 4px;font-family:var(--mono)">79.55%</td>
+                  <td style="text-align:right;padding:7px 4px;font-family:var(--mono)">62.97%</td>
+                  <td style="text-align:right;padding:7px 4px;font-family:var(--mono)">41.81%</td>
+                </tr>
+                <tr style="border-bottom:1px solid var(--line)">
+                  <td style="padding:7px 4px;font-weight:700">② +几何抽点</td>
+                  <td style="text-align:right;padding:7px 4px;font-family:var(--mono);color:var(--indigo);font-weight:700">79.72%</td>
+                  <td style="text-align:right;padding:7px 4px;font-family:var(--mono);font-weight:700">62.62%</td>
+                  <td style="text-align:right;padding:7px 4px;font-family:var(--mono);font-weight:700">42.08%</td>
+                </tr>
+                <tr style="background:#F3F8F8">
+                  <td style="padding:7px 4px;font-weight:700">③ +局部扰动</td>
+                  <td style="text-align:right;padding:7px 4px;font-family:var(--mono)">79.70%</td>
+                  <td style="text-align:right;padding:7px 4px;font-family:var(--mono);color:var(--rust);font-weight:700">62.42%</td>
+                  <td style="text-align:right;padding:7px 4px;font-family:var(--mono);color:var(--teal-dark);font-weight:700">47.53%</td>
+                </tr>
+              </tbody>
+            </table>
+
+            <div class="trade-box" style="margin:12px 0 0">
+              <div class="t-cell cost" style="padding:10px">
+                <div class="t-lbl">③ 减 ② · 干净 3 笔</div>
+                <div class="t-big" style="font-size:28px">−0.20 pp</div>
+                <div class="t-sub">62.62% → 62.42%</div>
+              </div>
+              <div class="t-cell gain" style="padding:10px">
+                <div class="t-lbl">③ 减 ② · 定向 3 笔</div>
+                <div class="t-big" style="font-size:28px">+5.45 pp</div>
+                <div class="t-sub">42.08% → 47.53%</div>
+              </div>
+            </div>
+          </div>
+          <div class="foot">另附验证集定权（4∶4∶2）与温度校准（<i>T</i>=1.087，ECE 3.76% → 2.14%）；融合 66 轮全图达 <strong>82.24%</strong>。</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="nav" aria-label="翻页控制">
+    <span class="pageno" id="pageno">01 / 06</span>
+    <button type="button" id="prev">← 上一页</button>
+    <button type="button" id="next">下一页 →</button>
+  </div>
+  <div class="progress" id="progress"></div>
+</div>
+
+<script>
+(() => {
+  'use strict';
+  const deck = document.getElementById('deck');
+  const slides = [...document.querySelectorAll('.slide')];
+  const tabs = [...document.querySelectorAll('.parts a[data-slide]')];
+  let current = 0;
+
+  /* 第3页全量具名主干模型对比（103,500 冻结测试集） */
+  const data = [
+    { name: 'HOG + Ridge', sub: '传统', full: 30.10, k3: null, cls: 'classic' },
+    { name: '52D Geometry + LR', sub: '传统', full: 42.42, k3: null, cls: 'classic' },
+    { name: '8-Layer CNN (灰度)', sub: '32px', full: 74.63, k3: 58.56, cls: 'cnn' },
+    { name: 'SketchXAI Tiny (混合)', sub: '20轮·笔画', full: 75.59, k3: 60.20, cls: 'cnn' },
+    { name: '8-Layer CNN (笔序)', sub: '32px', full: 75.77, k3: 59.57, cls: 'cnn' },
+    { name: 'Sketch-R2CNN', sub: 'GRU+CNN', full: 75.99, k3: 60.46, cls: 'cnn' },
+    { name: 'ConvNeXt', sub: '128px', full: 76.33, k3: 59.49, cls: 'vision' },
+    { name: '2-Layer GRU', sub: '坐标序列', full: 77.15, k3: 60.23, cls: 'seq' },
+    { name: 'ViT (6-Layer)', sub: '128px', full: 77.47, k3: 60.55, cls: 'vision' },
+    { name: 'DenseNet-BC', sub: '128px', full: 78.04, k3: 60.41, cls: 'vision' },
+    { name: 'ResNet-18', sub: '128px', full: 78.84, k3: 62.15, cls: 'vision' },
+    { name: 'Coord Transformer', sub: '4层4头', full: 79.42, k3: 62.48, cls: 'seq' },
+    { name: 'Transformer+ResNet18+ViT', sub: '4∶4∶2', full: 82.14, k3: 65.10, cls: 'best' }
+  ];
+
+  const barsEl = document.getElementById('bars');
+  const barSub = document.getElementById('barSub');
+  const bFull = document.getElementById('bFull');
+  const bK3 = document.getElementById('bK3');
+
+  function render(mode){
+    const isFull = mode === 'full';
+    const cap = isFull ? 86 : 69;
+    barSub.textContent = isFull
+      ? '完整图 Top-1（平均 4.94 笔）· 越长越好'
+      : '固定最多三笔 Top-1（实均 2.57 笔，短图按终笔）· 越长越好';
+    bFull.setAttribute('aria-pressed', String(isFull));
+    bK3.setAttribute('aria-pressed', String(!isFull));
+    barsEl.innerHTML = data.filter(d => isFull || d.k3 !== null).map(d => {
+      const v = isFull ? d.full : d.k3;
+      const w = Math.max(10, Math.min(100, (v / cap) * 100)).toFixed(1);
+      const tag = d.cls === 'best' ? (isFull ? 'Top-5 96.71%' : 'Top-5 87.76%') : '';
+      return `<div class="brow">
+        <div class="bname">${d.name}<small>${d.sub}</small></div>
+        <div class="btrack"><div class="bfill ${d.cls}" style="width:${w}%">${tag}</div></div>
+        <div class="bval ${d.cls === 'best' ? 'good' : ''}">${v.toFixed(2)}%</div>
+      </div>`;
+    }).join('');
+  }
+  bFull.addEventListener('click', () => render('full'));
+  bK3.addEventListener('click', () => render('k3'));
+  render('full');
+
+  function fit(){
+    deck.style.setProperty('--s', Math.max(0.25, Math.min(innerWidth / 1600, innerHeight / 900)));
+  }
+  function update(){
+    deck.dataset.part = slides[current].dataset.part;
+    slides.forEach((s, i) => {
+      const hidden = i !== current;
+      s.classList.toggle('active', !hidden);
+      s.inert = hidden;
+      s.setAttribute('aria-hidden', String(hidden));
+    });
+    tabs.forEach(a => {
+      const on = Number(a.dataset.slide) === current;
+      a.classList.toggle('on', on);
+      if(on) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
+    });
+    document.getElementById('pageno').textContent = `${String(current + 1).padStart(2,'0')} / ${String(slides.length).padStart(2,'0')}`;
+    document.getElementById('prev').disabled = current === 0;
+    document.getElementById('next').disabled = current === slides.length - 1;
+    document.getElementById('progress').style.width = `${(current + 1) / slides.length * 100}%`;
+  }
+  function show(idx, pushHash = true){
+    current = Math.max(0, Math.min(slides.length - 1, idx));
+    update();
+    if(pushHash){ try{ history.replaceState(null, '', `#${slides[current].id}`); }catch{} }
+  }
+  function fromHash(){
+    const t = document.getElementById(location.hash.slice(1));
+    const s = t?.closest('.slide');
+    return s ? slides.indexOf(s) : 0;
+  }
+  current = fromHash(); fit(); update();
+
+  document.getElementById('prev').addEventListener('click', () => show(current - 1));
+  document.getElementById('next').addEventListener('click', () => show(current + 1));
+  document.getElementById('printBtn').addEventListener('click', () => window.print());
+  document.querySelectorAll('a[href^="#"]').forEach(a => a.addEventListener('click', e => {
+    const s = document.getElementById(a.getAttribute('href').slice(1))?.closest('.slide');
+    if(!s) return; e.preventDefault(); show(slides.indexOf(s));
+  }));
+  addEventListener('keydown', e => {
+    if(e.ctrlKey || e.altKey || e.metaKey || e.shiftKey) return;
+    if(['BUTTON','INPUT','TEXTAREA','SELECT'].includes(document.activeElement?.tagName) && e.key === ' ') return;
+    if(['ArrowRight','PageDown',' '].includes(e.key)){ e.preventDefault(); show(current + 1); }
+    else if(['ArrowLeft','PageUp'].includes(e.key)){ e.preventDefault(); show(current - 1); }
+    else if(e.key === 'Home'){ e.preventDefault(); show(0); }
+    else if(e.key === 'End'){ e.preventDefault(); show(slides.length - 1); }
+  });
+  addEventListener('hashchange', () => show(fromHash(), false));
+  addEventListener('resize', fit);
+  addEventListener('beforeprint', () => slides.forEach(s => { s.inert = false; s.setAttribute('aria-hidden', 'false'); }));
+  addEventListener('afterprint', update);
+})();
+</script>
+</body>
+</html>

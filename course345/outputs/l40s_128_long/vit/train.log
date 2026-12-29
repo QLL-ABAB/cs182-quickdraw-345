@@ -1,0 +1,22 @@
+{"epoch": 48, "step": 300, "steps": 1258, "seen": 115200, "loss": 1.4854, "seconds": 21.16, "peakMB": 4760}
+{"epoch": 48, "step": 600, "steps": 1258, "seen": 230400, "loss": 1.48549, "seconds": 42.31, "peakMB": 4760}
+{"epoch": 48, "step": 900, "steps": 1258, "seen": 345600, "loss": 1.48574, "seconds": 63.46, "peakMB": 4760}
+{"epoch": 48, "step": 1200, "steps": 1258, "seen": 460800, "loss": 1.48864, "seconds": 84.61, "peakMB": 4760}
+{"epoch": 48, "step": 1258, "steps": 1258, "seen": 483000, "loss": 1.49016, "seconds": 88.68, "peakMB": 4760}
+{"epoch": 48, "train_n": 483000, "loss": 1.4901623964803312, "seconds": 89.82554841041565, "val_n": 10350, "lr": 3e-05, "k3": 0.6046376811594203, "full": 0.7732367149758455}
+{"epoch": 49, "step": 1, "steps": 1258, "seen": 384, "loss": 1.4964, "seconds": 0.08, "peakMB": 4760}
+{"epoch": 49, "step": 50, "steps": 1258, "seen": 19200, "loss": 1.48766, "seconds": 3.53, "peakMB": 4760}
+{"epoch": 49, "step": 300, "steps": 1258, "seen": 115200, "loss": 1.47944, "seconds": 21.16, "peakMB": 4760}
+{"epoch": 49, "step": 600, "steps": 1258, "seen": 230400, "loss": 1.48263, "seconds": 42.31, "peakMB": 4760}
+{"epoch": 49, "step": 900, "steps": 1258, "seen": 345600, "loss": 1.48651, "seconds": 63.46, "peakMB": 4760}
+{"epoch": 49, "step": 1200, "steps": 1258, "seen": 460800, "loss": 1.48536, "seconds": 84.61, "peakMB": 4760}
+{"epoch": 49, "step": 1258, "steps": 1258, "seen": 483000, "loss": 1.4861, "seconds": 88.69, "peakMB": 4760}
+{"epoch": 49, "train_n": 483000, "loss": 1.4860996376811595, "seconds": 89.83039212226868, "val_n": 10350, "lr": 3e-05, "k3": 0.6039613526570048, "full": 0.7726570048309179}
+{"epoch": 50, "step": 1, "steps": 1258, "seen": 384, "loss": 1.55322, "seconds": 0.08, "peakMB": 4760}
+{"epoch": 50, "step": 50, "steps": 1258, "seen": 19200, "loss": 1.4751, "seconds": 3.53, "peakMB": 4760}
+{"epoch": 50, "step": 300, "steps": 1258, "seen": 115200, "loss": 1.48532, "seconds": 21.16, "peakMB": 4760}
+{"epoch": 50, "step": 600, "steps": 1258, "seen": 230400, "loss": 1.4854, "seconds": 42.31, "peakMB": 4760}
+{"epoch": 50, "step": 900, "steps": 1258, "seen": 345600, "loss": 1.48816, "seconds": 63.46, "peakMB": 4760}
+{"epoch": 50, "step": 1200, "steps": 1258, "seen": 460800, "loss": 1.48856, "seconds": 84.61, "peakMB": 4760}
+{"epoch": 50, "step": 1258, "steps": 1258, "seen": 483000, "loss": 1.48862, "seconds": 88.69, "peakMB": 4760}
+{"epoch": 50, "train_n": 483000, "loss": 1.4886193064182194, "seconds": 89.8322525024414, "val_n": 10350, "lr": 3e-05, "k3": 0.6078260869565217, "full": 0.773719806763285}

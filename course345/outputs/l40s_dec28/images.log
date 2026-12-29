@@ -1,0 +1,20 @@
+2026-12-28T14:25:52+08:00
+train convnext to 1
+complete convnext 1
+2026-12-28T14:26:31+08:00
+train vit to 1
+complete vit 1
+2026-12-28T14:27:16+08:00
+train resnet18 to 16
+complete resnet18 16
+2026-12-28T14:37:11+08:00
+train densenet to 16
+complete densenet 16
+2026-12-28T14:52:52+08:00
+train convnext to 16
+complete convnext 16
+2026-12-28T14:57:14+08:00
+train vit to 16
+complete vit 16
+2026-12-28T15:02:06+08:00
+lane finished images

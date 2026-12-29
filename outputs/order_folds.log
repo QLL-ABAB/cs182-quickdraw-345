@@ -1,0 +1,28 @@
+2026-12-18T04:24:07+08:00 order42_fold0
+epoch 16 loss 0.25347 val_prefix 0.75324 seconds 26.8
+DONE order42_fold0 27.20466685295105
+2026-12-18T04:24:36+08:00 order42_fold1
+epoch 16 loss 0.25949 val_prefix 0.76893 seconds 26.7
+DONE order42_fold1 27.07189679145813
+2026-12-18T04:25:05+08:00 order42_fold2
+epoch 16 loss 0.26594 val_prefix 0.76834 seconds 26.8
+DONE order42_fold2 27.17231798171997
+2026-12-18T04:25:34+08:00 order43_fold0
+epoch 16 loss 0.25239 val_prefix 0.76400 seconds 26.9
+DONE order43_fold0 27.314966678619385
+2026-12-18T04:26:03+08:00 order43_fold1
+epoch 16 loss 0.25497 val_prefix 0.76638 seconds 26.9
+DONE order43_fold1 27.280889749526978
+2026-12-18T04:26:32+08:00 order43_fold2
+epoch 16 loss 0.25795 val_prefix 0.76613 seconds 26.8
+DONE order43_fold2 27.168609619140625
+2026-12-18T04:27:01+08:00 order44_fold0
+epoch 16 loss 0.25283 val_prefix 0.75854 seconds 26.9
+DONE order44_fold0 27.301894664764404
+2026-12-18T04:27:30+08:00 order44_fold1
+epoch 16 loss 0.25640 val_prefix 0.76576 seconds 26.7
+DONE order44_fold1 27.121498584747314
+2026-12-18T04:27:59+08:00 order44_fold2
+epoch 16 loss 0.26580 val_prefix 0.76359 seconds 26.8
+DONE order44_fold2 27.184088706970215
+FOLDS_DONE

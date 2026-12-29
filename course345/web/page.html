@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Quick, Draw! · 345 类逐笔识别实验｜CS182</title>
+<style>@@CSS@@</style></head>
+<body>
+<header><nav aria-label="章节">
+<a class="brand" href="#replay">CS182 / 01</a>
+<a href="#replay">逐笔回放</a><a href="#method">数据与模型</a><a href="#curve">预算曲线</a>
+<a href="#order">笔序与校准</a><a href="#classes">类别差异</a>
+<a href="#value">Bonus A</a><a href="#attack">Bonus C+</a><a href="#source">核验</a>
+</nav><div id="progress"></div></header>
+<main>
+<section id="replay">
+<div class="tag">01　/　QUICK, DRAW!　·　345 类课程实验</div>
+<h1>多等一笔，<em>值得吗？</em></h1>
+<p class="lead" id="answer"></p>
+<div class="meta"><span>ePan 课程数据</span>345 类 × 2,000 张　/　测试 103,500 张　/　整图分层划分</div>
+<div class="route"><a href="#curve">固定看几笔 ↘</a><a href="#order">笔序怎样监督 ↘</a><a href="#value">何时值得等 ↘</a><a href="#attack">改一笔有多大影响 ↘</a></div>
+<div class="toolbar"><div class="seg" id="examples" role="group" aria-label="画作"></div><small id="uid"></small></div>
+<div class="box demo">
+<div id="frames" role="group" aria-label="选择第几笔"></div>
+<div class="controls">
+<div class="seg" id="mode" role="group" aria-label="停止方式"></div>
+<div id="qLabel"><label>阈值 <input id="q" type="range" min="0" max="1" step=".00001"> <output id="qOut" for="q"></output></label> <button id="qReset">复位</button></div>
+<strong id="verdict"></strong>
+</div></div>
+<p class="note">灰度 CNN，种子 42。点击画面查看每笔预测。浅灰帧是停止后的回放。调阈值只影响样例，案例类型取自原阈值。</p>
+<p id="stepInfo" class="call" aria-live="polite"></p>
+</section>
+
+<section id="method" class="teal">
+<div class="tag">02　/　DATA &amp; MODELS</div>
+<h2>先划分完整草图，再逐笔揭示</h2>
+<p class="lead">输入只有当前可见的笔画。每画完一笔，模型给出 345 个类别的概率。策略可以立即作答，也可以等下一笔。画到最后一笔必须回答。</p>
+<div class="flow">
+<div>69 万张原图<small>每类 2,000 张</small></div><i>→</i>
+<div>48.3 万张训练<small>每类 1,400 张</small></div><i>＋</i>
+<div>10.35 万张验证<small>每类 300 张，选阈值</small></div><i>＋</i>
+<div>10.35 万张测试<small>每类 300 张，冻结后评测</small></div>
+</div>
+<p class="call"><b>这次换了数据。</b> 原先的 15 类实验自行抽样自 Google Quick Draw。本页只使用课程压缩包中的 345 类，旧准确率、阈值和结论均未沿用。</p>
+<h3 class="sub">同一批原图，模型分别学到了什么？</h3>
+<div class="box">
+<div class="toolbar top"><strong>选择模型，查看输入、训练目标和结果</strong><div class="seg" id="arch" role="group" aria-label="模型"></div></div>
+<div id="modelInfo" class="duo"></div>
+<p class="rule">传统模型只在完整图上训练，CNN 同时学习局部和完整草图。它们的差距同时包含表征、算法和训练方式的影响。下方笔序对照固定了网络结构与训练方式。</p>
+</div>
+<details><summary>哪些信息会泄漏未来？</summary>
+<p>按原图 ID 在每类内划分，完全相同的坐标和笔画边界即使跨类也归入同一组。同一幅画的所有前缀只出现在一个集合。每步只按已见点的外接框等比缩放，不把总笔数、剩余笔数、后续坐标或真实类别交给策略。</p>
+<p>课程包保留了原游戏成功识别的草图，原始坐标在上游曾按完整图简化和缩放。这里的实验反映该数据分布下的逐笔表现，不能直接推断真实游戏中的成功率。</p></details>
+<details><summary>训练时如何选择前缀？</summary>
+<p>CNN 每轮按原图打乱，40% 的概率取完整图，其余 60% 在第 1 笔到最后一笔间均匀抽取结束位置，抽样仍可能得到完整图。输入经过小幅仿射变换，训练标签始终是这幅图的类别。使用 345 类交叉熵、AdamW、单周期学习率调度和 768 张的批次。</p>
+<p>网络有四组卷积，每组两层 3 × 3 卷积、批归一化、SiLU 激活和一次 2 × 2 最大池化。各组通道数依次为 32、64、128、224，末端将 896 个特征映射到 345 类。</p></details>
+<div id="matched" hidden>
+<h3 class="sub">只看三笔训练，区分特征和分类器的作用</h3>
+<p>把训练和测试输入都限制为前三笔，短图保留原样。每档使用同一批原图，交叉比较两种特征和两种岭回归。不同训练规模的样本嵌套，较大规模包含较小规模的全部训练图。</p>
+<div class="box">
+<div class="toolbar top"><strong>训练集规模</strong><div id="size" class="seg" role="group" aria-label="训练集规模"></div></div>
+<div class="duo"><div id="matchedBars"></div><div id="matchText"></div></div>
+<p class="rule">线性岭回归直接使用标准化特征。核岭回归用训练集选出的 512 个基点近似高斯核，帮助学习非线性关系。图中比较的是 103,500 张测试图的 Top-1 准确率。</p>
+</div></div>
+</section>
+
+<section id="curve" class="teal">
+<div class="tag">03　/　STROKE BUDGET</div>
+<h2>最多看三笔，平均实际看几笔？</h2>
+<p class="lead" id="budgetIntro"></p>
+<div class="box" id="chartBox">
+<div class="toolbar top"><div class="seg" id="metric" role="group" aria-label="分类指标"></div><label class="range">笔数上限 <input id="k" type="range" min="1" max="16" step="1" value="3"> <output id="ks" for="k"></output></label></div>
+<div class="split"><div id="chart"></div><div id="curveRows"></div></div>
+<p class="rule" id="curveInfo"></p></div>
+<p class="note">拖动滑块或点选图上的预算。Top-1 要求最可能的类别正确，Top-5 只要求真类进入前五。横轴最后一列单独表示所有草图都画完，15 笔仍会截断更长的图。CNN 曲线使用种子 42。</p>
+</section>
+
+<section id="order" class="teal">
+<div class="tag">04　/　STROKE ORDER &amp; CALIBRATION</div>
+<h2>笔序是输入，监督信号来自类别</h2>
+<p class="lead">第 <i>t</i> 笔时，把第 <i>j</i> 笔的亮度设为 255 × <i>j</i> / <i>t</i>。越晚画的笔越亮。模型只学习预测物体类别，没有额外的笔序标签。</p>
+<div class="box" id="inputBox">
+<div class="toolbar top"><strong id="inkName"></strong><label class="range">已见笔数 <input type="range" id="inkK" min="1" value="3"> <output id="inkOut" for="inkK"></output></label></div>
+<div class="inkGrid">
+<div><img id="inkA" alt="当前可见草图的灰度图"><strong>通道一 · 墨迹</strong><small>各笔等亮</small></div>
+<div><img id="inkB" alt="当前可见草图的相对笔序亮度图"><strong>通道二 · 笔序</strong><small id="levels"></small></div>
+<div class="inkDesc"><small>两张 32 × 32 图输入 CNN</small><strong id="inkTruth"></strong><small>唯一的监督标签</small></div></div>
+<p class="rule">上图来自同一个真实前缀。灰度对照把第一通道复制两次，笔序模型用第二通道表达相对顺序。两个模型使用同样的参数量。</p>
+</div>
+<h3 class="sub">多给一个通道，会提高准确率吗？</h3>
+<p id="orderFinding"></p>
+<div class="box" id="pairedBox">
+<div class="toolbar top"><strong>笔序 CNN 减去灰度 CNN</strong><div class="seg" id="chanK" role="group" aria-label="笔序对照预算"></div></div>
+<div class="duo"><div id="forest"></div><div id="ciNote"></div></div>
+<p class="note">横轴单位为百分点。每幅测试图先对 3 个训练种子的正确性差值求均值，再按原图配对计算正态近似 95% 区间。区间只反映给定这三个种子时测试样本的差异。</p>
+<div id="intervention" class="rule"></div>
+</div>
+<h3 class="sub">说自己有把握，和真的答对相符吗？</h3>
+<div class="box">
+<div class="duo"><div class="tablewrap" id="calib"></div><div id="calibText"></div></div>
+<p class="rule">灰度 CNN，最多看三笔。温度缩放将各类原始分数除以同一个正数，再转换成概率。类别排名不变，概率会改变。ECE 衡量置信度与正确率的差距，NLL 衡量真类的负对数概率，Brier 衡量整组概率的平方误差。三项都是越小越好。</p></div>
+</section>
+
+<section id="classes">
+<div class="tag">05　/　CLASS EXPLORER</div>
+<h2>哪些类别要画到后面才容易认？</h2>
+<p class="lead">每个点是一类，共 345 类。横轴是早期准确率，纵轴是完整图准确率。点越高于对角线，继续看完整幅画带来的准确率增幅越大。</p>
+<div class="box">
+<div class="toolbar top"><div class="seg" id="classK" role="group" aria-label="早期笔数"></div><label>类别 <select id="className"></select></label></div>
+<div class="duo"><div id="cloud"></div><div id="classInfo"></div></div>
+<div id="classPicks" class="rule"></div>
+</div>
+<p class="note">灰度 CNN，每类 300 张测试图。可点选散点或从英文类名选择。三笔混淆统计只计算最多看三笔时被误判成某一类别的张数，分母仍为该类全部 300 张。</p>
+</section>
+
+<section id="value" class="blue">
+<div class="tag">06　/　BONUS A　·　等待价值</div>
+<h2>下一笔可能纠错，也可能改错</h2>
+<p class="lead">用训练图里相邻两步的预测结果，学习再等一笔的净收益。当预计纠错收益足够小，策略就停下来回答。</p>
+<div class="flow">
+<div>错 → 对<small>收益 +1</small></div><i>／</i>
+<div>对 → 错<small>收益 −1</small></div><i>／</i>
+<div>对错不变<small>收益 0</small></div><i>→</i>
+<div>回归器<small>预测平均净收益</small></div>
+</div>
+<p>把训练集按完整轨迹分三折。每次用其中两折训练灰度 CNN，在剩下的一折逐笔预测。把三次折外结果合并，使回归器看到的每个例子都来自没学过这张图的分类器。真实标签只参与构造训练目标。</p>
+<p class="call" id="aConclusion"></p>
+<p id="ensembleFinding"></p>
+<details><summary>回归器如何估计收益？</summary>
+<p>只在非终笔构造相邻步标签。直方图梯度提升树使用 9 个特征，包括已看笔数、最大概率、前两名分差、熵、与上次类别是否相同、连续相同的次数，以及概率、分差和熵相对上一步的变化。训练 90 轮，每棵树最多 24 个叶节点。</p>
+<p>各策略在验证集上用二分搜索匹配固定预算的平均耗笔，冻结阈值后再看测试集。不同分类器共用灰度模型训练出的价值回归器，但阈值各自选择。</p></details>
+<h3 class="sub">控制平均耗笔，比较停止策略</h3>
+<div class="box" id="policyBox">
+<div class="toolbar top"><div class="seg" id="policyModel" role="group" aria-label="策略所用模型"></div><div class="seg" id="policyK" role="group" aria-label="目标预算"></div></div>
+<div class="duo"><div id="trade"></div><div id="strategy"></div></div>
+<div id="policyTable" class="tablewrap rule"></div>
+<p class="note">平均笔数和准确率都来自测试集。验证均值用于核查阈值匹配。短图提前结束，无法完全对齐时保留实际差距。节省率按总观察笔数相对全部笔数计算。</p>
+<p class="call" id="cap"></p></div>
+<details><summary>这些策略看到了哪些信息？</summary>
+<p>固定预算走到指定笔数或终笔。置信度看最大概率。连续一致要求前后两次预测的类别相同，且当前置信度足够高。概率间隔比较前两名分差，熵衡量整个类别分布的不确定性。等待价值法根据当前可见信息估计再等一笔的净收益。</p>
+<p>置信度、连续一致和概率间隔在达到或超过阈值时停止，熵和等待价值在低于或等于阈值时停止。终笔一律强制作答。优化一步收益不保证多步决策最优。</p></details>
+</section>
+
+<section id="attack">
+<div class="tag">07　/　BONUS C+　·　微扰实验</div>
+<h2>同样改动一笔，何时更容易答错？</h2>
+<p class="lead" id="robustIntro"></p>
+<p>同一幅画在首笔、末笔和关键笔上修改相同数量的点，每个坐标独立加减指定幅度，不裁剪。关键笔取灰度模型相邻两步概率分布绝对差之和最大的一步，第一步与均匀分布比较。这个位置用完整轨迹事后选出。</p>
+<p id="overlap" class="note"></p>
+<div class="box" id="robustBox">
+<div class="toolbar top"><div class="seg" id="robTag" role="group" aria-label="微扰模型"></div><div class="seg" id="robMethod" role="group" aria-label="微扰策略"></div><div class="seg" id="eps" role="group" aria-label="扰动幅度"></div></div>
+<div class="toolbar"><strong>相对干净图的准确率变化</strong><small>单位为百分点，选择位置查看细节</small></div>
+<div id="locations" role="group" aria-label="扰动位置"></div>
+<div class="tablewrap rule" id="robTable"></div>
+<p id="robChanges" class="call"></p>
+<p id="exposure"></p>
+<details><summary>扰动增强和连续一致，能降低多少风险？</summary><div id="defense"></div></details>
+<details><summary>增加搜索次数和转移同一改动，会怎样？</summary><div id="searchSweep"></div></details>
+</div>
+<p class="note">“提前答错率”以干净时答对的图为分母，要求改动后更早作答且预测错误。“已见”表示干净策略停止时已画出被修改的那笔。各位置的已见子集构成不同。搜索会用到真类和模型输出，不能当作自然噪声下的错误率。</p>
+<p id="defenseFinding" class="call"></p>
+<h3 class="sub">回看一幅被改动的真实草图</h3>
+<div class="box" id="robCase">
+<div class="toolbar top"><label>案例 <select id="robSelect"></select></label><small id="caseId"></small></div>
+<div class="inkGrid" id="perturbed"></div>
+<p id="caseNote" class="rule"></p>
+</div>
+</section>
+
+<section id="source" class="blue">
+<div class="tag">08　/　AUDIT</div>
+<h2>核验这次实验</h2>
+<p>本页是静态实验记录。所有图表都在浏览器内读取同一份测试结果。可直接离线查看，或导出对应记录复算。</p>
+<div class="sources"><div><h3>数据与口径</h3>
+<p>课程包 <code>01-quickdraw-345.zip</code>。保留 <code>categories.txt</code> 的类别顺序。划分种子 42，训练和调参分开，最终测试只用于冻结后的评估。</p>
+<div class="seg"><button id="getD">主实验 JSON ↓</button><button id="getR">扰动实验 JSON ↓</button><button id="getM" hidden>三笔对照 JSON ↓</button></div></div>
+<div><h3>复查路径</h3>
+<p>在课程代码包 <code>course345</code> 下核对 <code>src/data/split.py</code> 的划分、<code>study/render.py</code> 的前缀输入、<code>study/train.py</code> 的训练和 <code>study/infer.py</code> 的推理。扰动过程见 <code>study/robust.py</code>。</p>
+<p>保留 <code>outputs/results.json</code> 和 <code>outputs/robust.json</code><span id="matchSrc"></span>，运行 <code>python web/build.py</code> 可重建本页。</p></div></div>
+<details><summary>原始文件的 SHA-256 校验值</summary><div id="hashes"></div><p>导出的 JSON 保留字段和数值，文本格式可能与原文件不同。校验值对应生成网页时读取的原文件。</p></details>
+<footer><span>CS182 · Quick, Draw!　/　345 类</span><a href="#replay">返回逐笔回放 ↑</a></footer>
+</section></main>
+<script type="application/json" id="dataset">@@DATA@@</script>
+<script>@@JS@@</script>
+</body></html>

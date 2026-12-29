@@ -1,0 +1,19 @@
+order44 16 proxy 2.8.0+cu128 NVIDIA GeForce RTX 4090
+train 108679 validation 23975 seconds 1.1782793998718262
+epoch 1 loss 1.25473 val_prefix 0.71291 seconds 4.0
+epoch 2 loss 0.71146 val_prefix 0.76405 seconds 6.2
+epoch 3 loss 0.59223 val_prefix 0.75942 seconds 8.4
+epoch 4 loss 0.53012 val_prefix 0.74745 seconds 10.7
+epoch 5 loss 0.47936 val_prefix 0.74131 seconds 12.9
+epoch 6 loss 0.44131 val_prefix 0.77172 seconds 15.1
+epoch 7 loss 0.40560 val_prefix 0.74961 seconds 17.3
+epoch 8 loss 0.38139 val_prefix 0.77556 seconds 19.6
+epoch 9 loss 0.35654 val_prefix 0.77739 seconds 21.8
+epoch 10 loss 0.33446 val_prefix 0.77848 seconds 24.0
+epoch 11 loss 0.31414 val_prefix 0.77718 seconds 26.2
+epoch 12 loss 0.29482 val_prefix 0.77777 seconds 28.5
+epoch 13 loss 0.28023 val_prefix 0.78282 seconds 30.7
+epoch 14 loss 0.26950 val_prefix 0.77869 seconds 32.9
+epoch 15 loss 0.26209 val_prefix 0.77831 seconds 35.1
+epoch 16 loss 0.25397 val_prefix 0.78194 seconds 37.4
+DONE order44 37.86822295188904

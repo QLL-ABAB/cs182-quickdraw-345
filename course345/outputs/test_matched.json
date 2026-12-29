@@ -1,0 +1,74 @@
+[
+ {
+  "feature": "geo",
+  "mode": "ridge",
+  "perClass": 140,
+  "acc": 0.1552657004830918
+ },
+ {
+  "feature": "geo",
+  "mode": "nystrom",
+  "perClass": 140,
+  "acc": 0.23922705314009662
+ },
+ {
+  "feature": "geo",
+  "mode": "ridge",
+  "perClass": 420,
+  "acc": 0.1599710144927536
+ },
+ {
+  "feature": "geo",
+  "mode": "nystrom",
+  "perClass": 420,
+  "acc": 0.2508502415458937
+ },
+ {
+  "feature": "geo",
+  "mode": "ridge",
+  "perClass": 1400,
+  "acc": 0.16031884057971013
+ },
+ {
+  "feature": "geo",
+  "mode": "nystrom",
+  "perClass": 1400,
+  "acc": 0.25764251207729466
+ },
+ {
+  "feature": "hog",
+  "mode": "ridge",
+  "perClass": 140,
+  "acc": 0.22653140096618357
+ },
+ {
+  "feature": "hog",
+  "mode": "nystrom",
+  "perClass": 140,
+  "acc": 0.2603961352657005
+ },
+ {
+  "feature": "hog",
+  "mode": "ridge",
+  "perClass": 420,
+  "acc": 0.2388888888888889
+ },
+ {
+  "feature": "hog",
+  "mode": "nystrom",
+  "perClass": 420,
+  "acc": 0.27018357487922706
+ },
+ {
+  "feature": "hog",
+  "mode": "ridge",
+  "perClass": 1400,
+  "acc": 0.24023188405797102
+ },
+ {
+  "feature": "hog",
+  "mode": "nystrom",
+  "perClass": 1400,
+  "acc": 0.27716908212560387
+ }
+]

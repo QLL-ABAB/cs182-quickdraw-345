@@ -1,0 +1,6 @@
+30 verified rows
+2026-12-28 16:08:54 中国标准时间 {'resnet18': 17, 'resnet18_64': 20, 'densenet': 16, 'densenet_64': 17, 'convnext': 17, 'convnext_64': 17, 'vit': 16, 'vit_64': 17, 'gru': 20, 'transformer': 27}
+38 verified rows
+2026-12-28 16:11:05 中国标准时间 {'resnet18': 17, 'resnet18_64': 20, 'densenet': 16, 'densenet_64': 17, 'convnext': 17, 'convnext_64': 19, 'vit': 17, 'vit_64': 17, 'gru': 20, 'transformer': 30}
+46 verified rows
+2026-12-28 16:12:55 中国标准时间 {'resnet18': 17, 'resnet18_64': 20, 'densenet': 16, 'densenet_64': 17, 'convnext': 17, 'convnext_64': 20, 'vit': 17, 'vit_64': 17, 'gru': 20, 'transformer': 32}

@@ -1,0 +1,3 @@
+2026-12-28 15:59:14 中国标准时间 {'resnet18': 16, 'resnet18_64': 17, 'densenet': 16, 'densenet_64': 16, 'convnext': 16, 'convnext_64': 16, 'vit': 16, 'vit_64': 16, 'gru': 16, 'transformer': 17}
+2026-12-28 16:00:55 中国标准时间 {'resnet18': 16, 'resnet18_64': 17, 'densenet': 16, 'densenet_64': 16, 'convnext': 16, 'convnext_64': 17, 'vit': 16, 'vit_64': 16, 'gru': 17, 'transformer': 19}
+2026-12-28 16:02:36 中国标准时间 {'resnet18': 17, 'resnet18_64': 17, 'densenet': 16, 'densenet_64': 16, 'convnext': 16, 'convnext_64': 17, 'vit': 16, 'vit_64': 17, 'gru': 18, 'transformer': 20}

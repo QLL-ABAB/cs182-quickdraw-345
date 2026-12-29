@@ -1,0 +1,58 @@
+test_cache_replay_changes_policy_without_inference (test_benchmark.BenchmarkTests.test_cache_replay_changes_policy_without_inference) ... ok
+test_changed_archive_is_rejected_before_evaluation (test_benchmark.BenchmarkTests.test_changed_archive_is_rejected_before_evaluation) ... ok
+test_default_runs_only_confidence_and_stops_inference (test_benchmark.BenchmarkTests.test_default_runs_only_confidence_and_stops_inference) ... ok
+test_fixed_policy_requires_positive_explicit_budgets (test_benchmark.BenchmarkTests.test_fixed_policy_requires_positive_explicit_budgets) ... ok
+test_legacy_saved_run_and_policy_only_replay (test_benchmark.BenchmarkTests.test_legacy_saved_run_and_policy_only_replay) ... ok
+test_old_cli_with_explicit_policy_only_runs_that_policy (test_benchmark.BenchmarkTests.test_old_cli_with_explicit_policy_only_runs_that_policy) ... ok
+test_plot_data_and_case_selection (test_benchmark.BenchmarkTests.test_plot_data_and_case_selection) ... ok
+test_progress_refreshes_one_line_and_logs_each_batch (test_benchmark.BenchmarkTests.test_progress_refreshes_one_line_and_logs_each_batch) ... ok
+test_replay_infers_policy_from_legacy_single_mode (test_benchmark.BenchmarkTests.test_replay_infers_policy_from_legacy_single_mode) ... ok
+test_replay_preserves_checkpoint_path_from_another_machine (test_benchmark.BenchmarkTests.test_replay_preserves_checkpoint_path_from_another_machine) ... ok
+test_resume_after_partial_batch_and_reject_mismatch (test_benchmark.BenchmarkTests.test_resume_after_partial_batch_and_reject_mismatch) ... ok
+test_sampling_nested_balanced_and_frozen (test_benchmark.BenchmarkTests.test_sampling_nested_balanced_and_frozen) ... ok
+test_strict_threshold_and_old_saved_experiments (test_benchmark.BenchmarkTests.test_strict_threshold_and_old_saved_experiments) ... ok
+test_wait_and_confidence_with_cached_predictions (test_benchmark.BenchmarkTests.test_wait_and_confidence_with_cached_predictions) ... ok
+test_weight_hash_and_cache_integrity (test_benchmark.BenchmarkTests.test_weight_hash_and_cache_integrity) ... ok
+test_labels (test_bonus_followup.Bonus.test_labels) ... ok
+test_no_future_or_previous_drawing (test_bonus_followup.Bonus.test_no_future_or_previous_drawing) ... ok
+test_policy_replay (test_bonus_followup.Bonus.test_policy_replay) ... ok
+test_query_order (test_bonus_followup.Bonus.test_query_order) ... ok
+test_duplicate_groups_and_reverse_order (test_data.DataTests.test_duplicate_groups_and_reverse_order) ... ok
+test_prefix_transforms_ignore_suffix_and_preserve_inputs (test_data.DataTests.test_prefix_transforms_ignore_suffix_and_preserve_inputs) ... ok
+test_prepare_checks_inputs_and_preserves_existing_index (test_data.DataTests.test_prepare_checks_inputs_and_preserves_existing_index) ... ok
+test_all_modes_share_predictions_and_are_reproducible (test_evaluation.EvaluationTests.test_all_modes_share_predictions_and_are_reproducible) ... ok
+test_full_and_fixed_share_one_stream_but_not_a_cap (test_evaluation.EvaluationTests.test_full_and_fixed_share_one_stream_but_not_a_cap) ... ok
+test_identical_prefixes_hide_different_labels_and_suffixes (test_evaluation.EvaluationTests.test_identical_prefixes_hide_different_labels_and_suffixes) ... ok
+test_invalid_inputs (test_evaluation.EvaluationTests.test_invalid_inputs) ... ok
+test_metrics_and_unfinished_denominator (test_evaluation.EvaluationTests.test_metrics_and_unfinished_denominator) ... ok
+test_policy_isolation_history_and_forced_last_stroke (test_evaluation.EvaluationTests.test_policy_isolation_history_and_forced_last_stroke) ... ok
+test_scheduled_policies_share_only_requested_steps (test_evaluation.EvaluationTests.test_scheduled_policies_share_only_requested_steps) ... ok
+test_sparse_budgets_after_all_policies_stop (test_evaluation.EvaluationTests.test_sparse_budgets_after_all_policies_stop) ... ok
+test_split_protocol_with_synthetic_ids (test_evaluation.EvaluationTests.test_split_protocol_with_synthetic_ids) ... ok
+test_top_five_boundary_ties_and_small_class_count (test_evaluation.EvaluationTests.test_top_five_boundary_ties_and_small_class_count) ... ok
+test_boundaries_suffix_and_degenerate_strokes (test_geometry_lr.GeometryTests.test_boundaries_suffix_and_degenerate_strokes) ... ok
+test_checkpoint_scaling_and_category_order (test_geometry_lr.GeometryTests.test_checkpoint_scaling_and_category_order) ... ok
+test_fixed_canvas_keeps_location_and_scale_without_suffix (test_geometry_lr.GeometryTests.test_fixed_canvas_keeps_location_and_scale_without_suffix) ... ok
+test_invalid_training_settings_rejected_before_data_read (test_geometry_lr.GeometryTests.test_invalid_training_settings_rejected_before_data_read) ... ok
+test_training_config_and_cli_overrides_reach_checkpoint (test_geometry_lr.GeometryTests.test_training_config_and_cli_overrides_reach_checkpoint) ... ok
+test_training_membership_and_order (test_geometry_lr.GeometryTests.test_training_membership_and_order) ... ok
+test_all_drawings (test_study345.ArchiveAudit.test_all_drawings) ... ok
+test_interval_is_paired_at_drawing_level (test_study345.OutputAudit.test_interval_is_paired_at_drawing_level) ... ok
+test_tables_against_paired_decisions (test_study345.OutputAudit.test_tables_against_paired_decisions) ... ok
+test_augmented_points_budget_and_no_mutation (test_study345.PrefixAudit.test_augmented_points_budget_and_no_mutation) ... ok
+test_cache_builder_isolates_future (test_study345.PrefixAudit.test_cache_builder_isolates_future) ... ok
+test_order_color_without_extra_ink (test_study345.PrefixAudit.test_order_color_without_extra_ink) ... ok
+test_stable_ties_and_calibration_summaries (test_study345.PrefixAudit.test_stable_ties_and_calibration_summaries) ... ok
+test_features_invariant_to_label_history_and_future (test_study345.ReplayAudit.test_features_invariant_to_label_history_and_future) ... ok
+test_match_uses_cost_not_labels (test_study345.ReplayAudit.test_match_uses_cost_not_labels) ... ok
+test_next_step_target_excludes_last_and_cross_drawing_pairs (test_study345.ReplayAudit.test_next_step_target_excludes_last_and_cross_drawing_pairs) ... ok
+test_per_drawing_replay_matches_team_metrics (test_study345.ReplayAudit.test_per_drawing_replay_matches_team_metrics) ... ok
+test_perturbation_replay_and_denominators (test_study345.ReplayAudit.test_perturbation_replay_and_denominators) ... ok
+test_stable_can_exceed_target_and_hard_must_not (test_study345.ReplayAudit.test_stable_can_exceed_target_and_hard_must_not) ... ok
+
+----------------------------------------------------------------------
+Ran 51 tests in 99.142s
+
+OK
+Train-only fold support {0: 160927, 1: 160868, 2: 161205}
+value labels (array([-1.,  0.,  1.], dtype=float32), array([ 7, 34,  7]))

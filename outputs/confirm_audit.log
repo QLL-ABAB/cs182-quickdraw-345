@@ -1,0 +1,5 @@
+39,000 unique IDs and stored coordinate hashes, 9,000 recomputed
+Original thresholds identical. Maximum validation mismatch 0.1588888888888893
+81 sets of 9,000 stop indices and labels verified; one-stroke intervention identical
+Stop-time decomposition and 72 perturbation endpoints reproduced
+12 classical winners selected by validation accuracy; predictions verified

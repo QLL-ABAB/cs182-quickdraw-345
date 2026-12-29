@@ -1,0 +1,19 @@
+gray44_fold2 16 proxy 2.8.0+cu128 NVIDIA GeForce RTX 4090
+train 72255 validation 23975 seconds 1.2006266117095947
+epoch 1 loss 1.34286 val_prefix 0.61381 seconds 3.4
+epoch 2 loss 0.77381 val_prefix 0.73318 seconds 5.0
+epoch 3 loss 0.64248 val_prefix 0.74373 seconds 6.6
+epoch 4 loss 0.57211 val_prefix 0.75796 seconds 8.3
+epoch 5 loss 0.51673 val_prefix 0.72133 seconds 9.9
+epoch 6 loss 0.47212 val_prefix 0.74461 seconds 11.5
+epoch 7 loss 0.43616 val_prefix 0.75729 seconds 13.1
+epoch 8 loss 0.40576 val_prefix 0.74824 seconds 14.8
+epoch 9 loss 0.37635 val_prefix 0.77189 seconds 16.4
+epoch 10 loss 0.35437 val_prefix 0.74186 seconds 18.0
+epoch 11 loss 0.33059 val_prefix 0.76530 seconds 19.6
+epoch 12 loss 0.31024 val_prefix 0.75996 seconds 21.3
+epoch 13 loss 0.29271 val_prefix 0.76104 seconds 22.9
+epoch 14 loss 0.28046 val_prefix 0.76396 seconds 24.5
+epoch 15 loss 0.27177 val_prefix 0.76571 seconds 26.1
+epoch 16 loss 0.26215 val_prefix 0.76342 seconds 27.8
+DONE gray44_fold2 28.175593376159668

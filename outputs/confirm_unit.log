@@ -1,0 +1,15 @@
+test_calibration (test_confirmation.ConfirmationTest.test_calibration) ... ok
+test_first_and_only_visible_ink (test_confirmation.ConfirmationTest.test_first_and_only_visible_ink) ... ok
+test_margin_entropy (test_confirmation.ConfirmationTest.test_margin_entropy) ... ok
+test_mixture_when_scores_tie (test_confirmation.ConfirmationTest.test_mixture_when_scores_tie) ... ok
+test_restricted_horizon (test_confirmation.ConfirmationTest.test_restricted_horizon) ... ok
+test_stratification (test_confirmation.ConfirmationTest.test_stratification) ... ok
+test_budget (test_pipeline.TestPipeline.test_budget) ... ok
+test_prefix (test_pipeline.TestPipeline.test_prefix) ... ok
+test_schemas (test_pipeline.TestPipeline.test_schemas) ... ok
+test_terminal_and_resets (test_pipeline.TestPipeline.test_terminal_and_resets) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.070s
+
+OK

@@ -1,0 +1,26 @@
+2026-12-28T15:57:50+08:00
+runs/transformer side=64 end=17
+complete runs/transformer 17
+2026-12-28T15:58:18+08:00
+runs/gru side=64 end=17
+complete runs/gru 17
+2026-12-28T15:59:15+08:00
+runs/transformer side=64 end=20
+complete runs/transformer 20
+2026-12-28T16:00:55+08:00
+runs/gru side=64 end=20
+complete runs/gru 20
+2026-12-28T16:04:07+08:00
+runs/transformer side=64 end=32
+complete runs/transformer 32
+2026-12-28T16:11:43+08:00
+runs/gru side=64 end=32
+complete runs/gru 32
+2026-12-28T16:26:44+08:00
+runs/transformer side=64 end=50
+complete runs/transformer 50
+2026-12-28T16:38:27+08:00
+runs/gru side=64 end=50
+complete runs/gru 50
+2026-12-28T16:58:32+08:00
+finished seq

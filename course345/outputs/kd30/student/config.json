@@ -1,0 +1,15 @@
+{
+  "kind": "kd",
+  "seed": 42,
+  "batch": 384,
+  "from_epoch": 50,
+  "until": 66,
+  "parent_sha256": "79ae8d0fc840bdfd86205ce9deb5b704e073bb6662c96964cab3966c1e42f8e1",
+  "optimizer_start_sha256": "28de79b68a81c1c67aee03f116266d57952ada2f04c6e5195fc5cc55b39afcee",
+  "lr_max": 0.00025,
+  "lr_min": 2e-05,
+  "alpha": 0.45,
+  "temperature": 1.0,
+  "teacher": "dfaef811ec60fa11a4e8afd6ce7f4c92ed4e293075a17efb73bd3baa9d59d974",
+  "rule": "All sampled views receive (1-alpha)*smoothed one-hot + alpha*teacher(full input)"
+}

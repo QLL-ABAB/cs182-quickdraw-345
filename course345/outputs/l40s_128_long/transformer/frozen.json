@@ -1,0 +1,89 @@
+{
+  "args": {
+    "name": "transformer",
+    "work": "runs/transformer",
+    "extend_from": "base16/transformer",
+    "seed": 42,
+    "batch": 384,
+    "side": 64,
+    "epochs": 50,
+    "until": 50,
+    "lr": 0.002,
+    "order": false,
+    "fraction": 0.39,
+    "limit": 0
+  },
+  "sha256": "79ae8d0fc840bdfd86205ce9deb5b704e073bb6662c96964cab3966c1e42f8e1",
+  "thresholds": [
+    {
+      "rule": "confidence",
+      "k": 2,
+      "q": 0.27613621950149536,
+      "val_mean": 1.8549371980676328,
+      "target_mean": 1.8549371980676328
+    },
+    {
+      "rule": "margin",
+      "k": 2,
+      "q": 0.12583422660827637,
+      "val_mean": 1.8549371980676328,
+      "target_mean": 1.8549371980676328
+    },
+    {
+      "rule": "confidence",
+      "k": 3,
+      "q": 0.4833707809448242,
+      "val_mean": 2.567024154589372,
+      "target_mean": 2.5670338164251207
+    },
+    {
+      "rule": "margin",
+      "k": 3,
+      "q": 0.32117462158203125,
+      "val_mean": 2.567024154589372,
+      "target_mean": 2.5670338164251207
+    },
+    {
+      "rule": "confidence",
+      "k": 4,
+      "q": 0.6496231555938721,
+      "val_mean": 3.136280193236715,
+      "target_mean": 3.136270531400966
+    },
+    {
+      "rule": "margin",
+      "k": 4,
+      "q": 0.515871524810791,
+      "val_mean": 3.1362415458937196,
+      "target_mean": 3.136270531400966
+    },
+    {
+      "rule": "confidence",
+      "k": 5,
+      "q": 0.7740461230278015,
+      "val_mean": 3.581400966183575,
+      "target_mean": 3.581400966183575
+    },
+    {
+      "rule": "margin",
+      "k": 5,
+      "q": 0.681941032409668,
+      "val_mean": 3.581352657004831,
+      "target_mean": 3.581400966183575
+    },
+    {
+      "rule": "confidence",
+      "k": 7,
+      "q": 0.9135617017745972,
+      "val_mean": 4.181719806763285,
+      "target_mean": 4.181719806763285
+    },
+    {
+      "rule": "margin",
+      "k": 7,
+      "q": 0.8786197900772095,
+      "val_mean": 4.181719806763285,
+      "target_mean": 4.181719806763285
+    }
+  ]
+}

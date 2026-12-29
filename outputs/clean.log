@@ -1,0 +1,28 @@
+evaluating geometry
+evaluating gray42
+OOF wait transitions (-1,0,1) [ 2406 73778 11495]
+gray42 3 fixed 3 0.84711 2.6967
+gray42 3 confidence 0.881828 0.902 2.6498
+gray42 3 stable 0.53684 0.87889 2.6656
+gray42 3 value -0.009928 0.912 2.6622
+gray42 4 fixed 4 0.87822 3.2876
+gray42 4 confidence 0.979064 0.91556 3.2251
+gray42 4 stable 0.945238 0.91511 3.278
+gray42 4 value 0.000141 0.916 3.2169
+gray42 5 fixed 5 0.89756 3.7527
+gray42 5 confidence 0.996345 0.91422 3.7182
+gray42 5 stable 0.99295 0.91533 3.7022
+gray42 5 value 0.002197 0.91467 3.6884
+evaluating order42
+OOF wait transitions (-1,0,1) [ 1873 74083 11723]
+evaluating aug42
+evaluating gray43
+OOF wait transitions (-1,0,1) [ 2456 73907 11316]
+evaluating order43
+OOF wait transitions (-1,0,1) [ 1993 74266 11420]
+evaluating aug43
+evaluating gray44
+OOF wait transitions (-1,0,1) [ 2453 73807 11419]
+evaluating order44
+OOF wait transitions (-1,0,1) [ 1925 74319 11435]
+evaluating aug44

@@ -1,0 +1,5 @@
+IDs, splits, trajectories and offsets verified
+27 training logs and prediction masks verified
+6 perturbation grids and 64 pilot repetitions verified
+mean changed points 7.115555555555556 full length 5.251111111111111
+positions equal first-critical/last-critical/first-last [np.int64(2314), np.int64(766), np.int64(357)]

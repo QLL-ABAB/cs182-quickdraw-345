@@ -1,0 +1,148 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "~/cs182_work/study/hybrid29.py", line 194, in <module>
+    sanity(net)
+  File "~/cs182_work/study/hybrid29.py", line 97, in sanity
+    F.cross_entropy(logits, torch.tensor([0,1], device=x.device)).backward()
+  File "/root/miniconda3/envs/sim311/lib/python3.11/site-packages/torch/_tensor.py", line 648, in backward
+    torch.autograd.backward(
+  File "/root/miniconda3/envs/sim311/lib/python3.11/site-packages/torch/autograd/__init__.py", line 353, in backward
+    _engine_run_backward(
+  File "/root/miniconda3/envs/sim311/lib/python3.11/site-packages/torch/autograd/graph.py", line 824, in _engine_run_backward
+    return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: cudnn RNN backward can only be called in training mode
+{"sanity": "pass", "gru_grad": 2.928148603587033e-07, "parameters": 1338938}
+{"train": 483000, "val": 103500, "epochs": 16, "batch": 384, "seed": 42}
+{"epoch": 1, "step": 1, "steps": 1338, "seen": 384, "loss": 6.052049001057942, "elapsed": 0.22, "MB": 461}
+{"epoch": 1, "step": 50, "steps": 1338, "seen": 18176, "loss": 5.435764366472271, "elapsed": 0.54, "MB": 551}
+{"epoch": 1, "step": 300, "steps": 1338, "seen": 107968, "loss": 3.9474320516264076, "elapsed": 1.84, "MB": 551}
+{"epoch": 1, "step": 600, "steps": 1338, "seen": 217084, "loss": 3.4175126333585157, "elapsed": 3.48, "MB": 551}
+{"epoch": 1, "step": 900, "steps": 1338, "seen": 325800, "loss": 3.1657867173112337, "elapsed": 5.11, "MB": 551}
+{"epoch": 1, "step": 1200, "steps": 1338, "seen": 432636, "loss": 3.0003155077247388, "elapsed": 6.74, "MB": 551}
+{"epoch": 1, "step": 1338, "steps": 1338, "seen": 483000, "loss": 2.9301200828157348, "elapsed": 7.48, "MB": 551}
+{"epoch": 1, "train_n": 483000, "loss": 2.9301200828157348, "seconds": 7.730954170227051, "val_n": 10350, "k3": 0.4572946859903382, "full": 0.5917874396135265}
+{"epoch": 2, "step": 1, "steps": 1339, "seen": 384, "loss": 2.102039655049642, "elapsed": 0.05, "MB": 551}
+{"epoch": 2, "step": 50, "steps": 1339, "seen": 17856, "loss": 2.188499751484095, "elapsed": 0.3, "MB": 551}
+{"epoch": 2, "step": 300, "steps": 1339, "seen": 106811, "loss": 2.216448183005496, "elapsed": 1.66, "MB": 551}
+{"epoch": 2, "step": 600, "steps": 1339, "seen": 215504, "loss": 2.2169700156377607, "elapsed": 3.24, "MB": 551}
+{"epoch": 2, "step": 900, "steps": 1339, "seen": 324557, "loss": 2.2086985105851977, "elapsed": 4.84, "MB": 551}
+{"epoch": 2, "step": 1200, "steps": 1339, "seen": 432697, "loss": 2.174392242146352, "elapsed": 6.42, "MB": 551}
+{"epoch": 2, "step": 1339, "steps": 1339, "seen": 483000, "loss": 2.163506469979296, "elapsed": 7.16, "MB": 551}
+{"epoch": 2, "train_n": 483000, "loss": 2.163506469979296, "seconds": 7.295833587646484, "val_n": 10350, "k3": 0.4980676328502415, "full": 0.6380676328502416}
+{"epoch": 3, "step": 1, "steps": 1338, "seen": 183, "loss": 3.4155426859204234, "elapsed": 0.07, "MB": 551}
+{"epoch": 3, "step": 50, "steps": 1338, "seen": 17303, "loss": 2.0222513798185284, "elapsed": 0.32, "MB": 551}
+{"epoch": 3, "step": 300, "steps": 1338, "seen": 106849, "loss": 1.95000026322193, "elapsed": 1.66, "MB": 551}
+{"epoch": 3, "step": 600, "steps": 1338, "seen": 214475, "loss": 1.9947831915141625, "elapsed": 3.31, "MB": 551}
+{"epoch": 3, "step": 900, "steps": 1338, "seen": 323772, "loss": 1.9887026981950262, "elapsed": 5.04, "MB": 551}
+{"epoch": 3, "step": 1200, "steps": 1338, "seen": 433007, "loss": 1.9824754565168692, "elapsed": 17.85, "MB": 551}
+{"epoch": 3, "step": 1338, "steps": 1338, "seen": 483000, "loss": 1.9762373188405797, "elapsed": 24.02, "MB": 551}
+{"epoch": 3, "train_n": 483000, "loss": 1.9762373188405797, "seconds": 25.891257524490356, "val_n": 10350, "k3": 0.5332367149758455, "full": 0.6971014492753623}
+{"epoch": 4, "step": 1, "steps": 1338, "seen": 256, "loss": 1.386872410774231, "elapsed": 0.09, "MB": 551}
+{"epoch": 4, "step": 50, "steps": 1338, "seen": 18080, "loss": 1.9891216987002212, "elapsed": 2.26, "MB": 551}
+{"epoch": 4, "step": 300, "steps": 1338, "seen": 107740, "loss": 1.895810226007054, "elapsed": 13.39, "MB": 551}
+{"epoch": 4, "step": 600, "steps": 1338, "seen": 217812, "loss": 1.900443530429912, "elapsed": 26.75, "MB": 551}
+{"epoch": 4, "step": 900, "steps": 1338, "seen": 325440, "loss": 1.8763449099680434, "elapsed": 40.23, "MB": 551}
+{"epoch": 4, "step": 1200, "steps": 1338, "seen": 432600, "loss": 1.8823389100785946, "elapsed": 53.42, "MB": 551}
+{"epoch": 4, "step": 1338, "steps": 1338, "seen": 483000, "loss": 1.8843728002070392, "elapsed": 58.79, "MB": 551}
+{"epoch": 4, "train_n": 483000, "loss": 1.8843728002070392, "seconds": 60.52558469772339, "val_n": 10350, "k3": 0.5539130434782609, "full": 0.7152657004830918}
+{"epoch": 5, "step": 1, "steps": 1339, "seen": 384, "loss": 1.2058142026265461, "elapsed": 0.1, "MB": 551}
+{"epoch": 5, "step": 50, "steps": 1339, "seen": 17798, "loss": 1.7654899119634229, "elapsed": 2.28, "MB": 551}
+{"epoch": 5, "step": 300, "steps": 1339, "seen": 108445, "loss": 1.8181795783576928, "elapsed": 13.43, "MB": 551}
+{"epoch": 5, "step": 600, "steps": 1339, "seen": 217923, "loss": 1.848636760461264, "elapsed": 27.32, "MB": 551}
+{"epoch": 5, "step": 900, "steps": 1339, "seen": 325610, "loss": 1.8183121679309604, "elapsed": 42.97, "MB": 551}
+{"epoch": 5, "step": 1200, "steps": 1339, "seen": 432882, "loss": 1.804295396898, "elapsed": 58.96, "MB": 551}
+{"epoch": 5, "step": 1339, "steps": 1339, "seen": 483000, "loss": 1.813644798136646, "elapsed": 67.01, "MB": 551}
+{"epoch": 5, "train_n": 483000, "loss": 1.813644798136646, "seconds": 69.64101982116699, "val_n": 10350, "k3": 0.5571014492753623, "full": 0.7111111111111111}
+{"epoch": 6, "step": 1, "steps": 1338, "seen": 384, "loss": 1.7580947875976562, "elapsed": 0.12, "MB": 551}
+{"epoch": 6, "step": 50, "steps": 1338, "seen": 17368, "loss": 1.8881784208026255, "elapsed": 3.11, "MB": 551}
+{"epoch": 6, "step": 300, "steps": 1338, "seen": 108501, "loss": 1.7997970640823586, "elapsed": 17.93, "MB": 551}
+{"epoch": 6, "step": 600, "steps": 1338, "seen": 215984, "loss": 1.769164035298911, "elapsed": 36.26, "MB": 551}
+{"epoch": 6, "step": 900, "steps": 1338, "seen": 325695, "loss": 1.7524108061222923, "elapsed": 55.01, "MB": 551}
+{"epoch": 6, "step": 1200, "steps": 1338, "seen": 432312, "loss": 1.7591992299542922, "elapsed": 73.57, "MB": 551}
+{"epoch": 6, "step": 1338, "steps": 1338, "seen": 483000, "loss": 1.7598728002070394, "elapsed": 82.15, "MB": 551}
+{"epoch": 6, "train_n": 483000, "loss": 1.7598728002070394, "seconds": 84.67615604400635, "val_n": 10350, "k3": 0.57256038647343, "full": 0.7293719806763285}
+{"epoch": 7, "step": 1, "steps": 1339, "seen": 384, "loss": 1.3268897533416748, "elapsed": 0.11, "MB": 551}
+{"epoch": 7, "step": 50, "steps": 1339, "seen": 18432, "loss": 1.7284280988905165, "elapsed": 3.13, "MB": 551}
+{"epoch": 7, "step": 300, "steps": 1339, "seen": 108076, "loss": 1.6925158568969985, "elapsed": 18.72, "MB": 551}
+{"epoch": 7, "step": 600, "steps": 1339, "seen": 216665, "loss": 1.7065234636420281, "elapsed": 37.06, "MB": 551}
+{"epoch": 7, "step": 900, "steps": 1339, "seen": 325130, "loss": 1.6982879924953096, "elapsed": 55.22, "MB": 551}
+{"epoch": 7, "step": 1200, "steps": 1339, "seen": 432381, "loss": 1.6972891096047236, "elapsed": 73.74, "MB": 551}
+{"epoch": 7, "step": 1339, "steps": 1339, "seen": 483000, "loss": 1.708024585921325, "elapsed": 82.28, "MB": 551}
+{"epoch": 7, "train_n": 483000, "loss": 1.708024585921325, "seconds": 84.86944913864136, "val_n": 10350, "k3": 0.577487922705314, "full": 0.7330434782608696}
+{"epoch": 8, "step": 1, "steps": 1340, "seen": 384, "loss": 1.5887864430745442, "elapsed": 0.11, "MB": 551}
+{"epoch": 8, "step": 50, "steps": 1340, "seen": 18517, "loss": 1.5853332199802883, "elapsed": 3.23, "MB": 551}
+{"epoch": 8, "step": 300, "steps": 1340, "seen": 109496, "loss": 1.6547937538814204, "elapsed": 18.9, "MB": 551}
+{"epoch": 8, "step": 600, "steps": 1340, "seen": 216342, "loss": 1.661554390733191, "elapsed": 36.91, "MB": 551}
+{"epoch": 8, "step": 900, "steps": 1340, "seen": 323897, "loss": 1.6599144558300942, "elapsed": 54.18, "MB": 551}
+{"epoch": 8, "step": 1200, "steps": 1340, "seen": 432184, "loss": 1.6587096005405104, "elapsed": 70.17, "MB": 551}
+{"epoch": 8, "step": 1340, "steps": 1340, "seen": 483000, "loss": 1.6597903726708074, "elapsed": 77.86, "MB": 551}
+{"epoch": 8, "train_n": 483000, "loss": 1.6597903726708074, "seconds": 80.17250657081604, "val_n": 10350, "k3": 0.5718840579710145, "full": 0.7416425120772947}
+{"epoch": 9, "step": 1, "steps": 1340, "seen": 384, "loss": 1.4975916544596355, "elapsed": 0.11, "MB": 551}
+{"epoch": 9, "step": 50, "steps": 1340, "seen": 17920, "loss": 1.6629578726632255, "elapsed": 2.68, "MB": 551}
+{"epoch": 9, "step": 300, "steps": 1340, "seen": 106577, "loss": 1.6149727720333655, "elapsed": 16.45, "MB": 551}
+{"epoch": 9, "step": 600, "steps": 1340, "seen": 215415, "loss": 1.6197292145393776, "elapsed": 33.11, "MB": 551}
+{"epoch": 9, "step": 900, "steps": 1340, "seen": 324228, "loss": 1.6268875606054998, "elapsed": 50.24, "MB": 551}
+{"epoch": 9, "step": 1200, "steps": 1340, "seen": 431928, "loss": 1.6231028377414753, "elapsed": 68.66, "MB": 551}
+{"epoch": 9, "step": 1340, "steps": 1340, "seen": 483000, "loss": 1.614996894409938, "elapsed": 77.57, "MB": 551}
+{"epoch": 9, "train_n": 483000, "loss": 1.614996894409938, "seconds": 80.05710411071777, "val_n": 10350, "k3": 0.5805797101449275, "full": 0.7466666666666667}
+{"epoch": 10, "step": 1, "steps": 1339, "seen": 384, "loss": 1.0449914932250977, "elapsed": 0.11, "MB": 551}
+{"epoch": 10, "step": 50, "steps": 1339, "seen": 17625, "loss": 1.6403386524822694, "elapsed": 2.99, "MB": 551}
+{"epoch": 10, "step": 300, "steps": 1339, "seen": 108919, "loss": 1.589052558552686, "elapsed": 18.39, "MB": 551}
+{"epoch": 10, "step": 600, "steps": 1339, "seen": 216791, "loss": 1.5864768659676831, "elapsed": 36.95, "MB": 551}
+{"epoch": 10, "step": 900, "steps": 1339, "seen": 325722, "loss": 1.568220656725674, "elapsed": 52.7, "MB": 551}
+{"epoch": 10, "step": 1200, "steps": 1339, "seen": 432248, "loss": 1.5687634760600395, "elapsed": 68.33, "MB": 551}
+{"epoch": 10, "step": 1339, "steps": 1339, "seen": 483000, "loss": 1.5693409679089028, "elapsed": 75.78, "MB": 551}
+{"epoch": 10, "train_n": 483000, "loss": 1.5693409679089028, "seconds": 77.86245584487915, "val_n": 10350, "k3": 0.596328502415459, "full": 0.7517874396135266}
+{"epoch": 11, "step": 1, "steps": 1338, "seen": 384, "loss": 2.8360068003336587, "elapsed": 0.1, "MB": 551}
+{"epoch": 11, "step": 50, "steps": 1338, "seen": 18112, "loss": 1.591022612770539, "elapsed": 2.7, "MB": 551}
+{"epoch": 11, "step": 300, "steps": 1338, "seen": 107783, "loss": 1.5242446049005873, "elapsed": 16.02, "MB": 551}
+{"epoch": 11, "step": 600, "steps": 1338, "seen": 217133, "loss": 1.528741456849028, "elapsed": 32.04, "MB": 551}
+{"epoch": 11, "step": 900, "steps": 1338, "seen": 323550, "loss": 1.526177175088858, "elapsed": 50.59, "MB": 551}
+{"epoch": 11, "step": 1200, "steps": 1338, "seen": 432756, "loss": 1.532850497740066, "elapsed": 69.12, "MB": 551}
+{"epoch": 11, "step": 1338, "steps": 1338, "seen": 483000, "loss": 1.525991977225673, "elapsed": 77.8, "MB": 551}
+{"epoch": 11, "train_n": 483000, "loss": 1.525991977225673, "seconds": 80.41756010055542, "val_n": 10350, "k3": 0.6030917874396136, "full": 0.7575845410628019}
+{"epoch": 12, "step": 1, "steps": 1339, "seen": 384, "loss": 0.8767968018849691, "elapsed": 0.12, "MB": 551}
+{"epoch": 12, "step": 50, "steps": 1339, "seen": 17728, "loss": 1.3534692426881205, "elapsed": 3.17, "MB": 551}
+{"epoch": 12, "step": 300, "steps": 1339, "seen": 108100, "loss": 1.5010086147086033, "elapsed": 18.49, "MB": 551}
+{"epoch": 12, "step": 600, "steps": 1339, "seen": 215884, "loss": 1.4684704806748068, "elapsed": 37.09, "MB": 551}
+{"epoch": 12, "step": 900, "steps": 1339, "seen": 324624, "loss": 1.4663521296946622, "elapsed": 55.2, "MB": 551}
+{"epoch": 12, "step": 1200, "steps": 1339, "seen": 432316, "loss": 1.4715563962471896, "elapsed": 72.14, "MB": 551}
+{"epoch": 12, "step": 1339, "steps": 1339, "seen": 483000, "loss": 1.4868188405797103, "elapsed": 79.68, "MB": 551}
+{"epoch": 12, "train_n": 483000, "loss": 1.4868188405797103, "seconds": 81.95752549171448, "val_n": 10350, "k3": 0.6027053140096619, "full": 0.7607729468599034}
+{"epoch": 13, "step": 1, "steps": 1339, "seen": 384, "loss": 2.679795265197754, "elapsed": 0.1, "MB": 551}
+{"epoch": 13, "step": 50, "steps": 1339, "seen": 17930, "loss": 1.483161949247072, "elapsed": 2.79, "MB": 551}
+{"epoch": 13, "step": 300, "steps": 1339, "seen": 105782, "loss": 1.4227998088049005, "elapsed": 16.26, "MB": 551}
+{"epoch": 13, "step": 600, "steps": 1339, "seen": 214631, "loss": 1.4374270550386476, "elapsed": 32.81, "MB": 551}
+{"epoch": 13, "step": 900, "steps": 1339, "seen": 324189, "loss": 1.4608014152238356, "elapsed": 49.21, "MB": 551}
+{"epoch": 13, "step": 1200, "steps": 1339, "seen": 433627, "loss": 1.4577189900536636, "elapsed": 64.8, "MB": 551}
+{"epoch": 13, "step": 1339, "steps": 1339, "seen": 483000, "loss": 1.4509138198757765, "elapsed": 72.28, "MB": 551}
+{"epoch": 13, "train_n": 483000, "loss": 1.4509138198757765, "seconds": 74.61933636665344, "val_n": 10350, "k3": 0.5940096618357488, "full": 0.763768115942029}
+{"epoch": 14, "step": 1, "steps": 1337, "seen": 256, "loss": 0.7492713928222656, "elapsed": 0.1, "MB": 551}
+{"epoch": 14, "step": 50, "steps": 1337, "seen": 18560, "loss": 1.4236252357219827, "elapsed": 2.86, "MB": 551}
+{"epoch": 14, "step": 300, "steps": 1337, "seen": 109238, "loss": 1.4291130661949139, "elapsed": 16.68, "MB": 551}
+{"epoch": 14, "step": 600, "steps": 1337, "seen": 217638, "loss": 1.4123804494160028, "elapsed": 33.23, "MB": 551}
+{"epoch": 14, "step": 900, "steps": 1337, "seen": 326700, "loss": 1.4240579086317722, "elapsed": 49.75, "MB": 551}
+{"epoch": 14, "step": 1200, "steps": 1337, "seen": 434216, "loss": 1.4238416191480738, "elapsed": 66.2, "MB": 551}
+{"epoch": 14, "step": 1337, "steps": 1337, "seen": 483000, "loss": 1.4238429089026916, "elapsed": 73.74, "MB": 551}
+{"epoch": 14, "train_n": 483000, "loss": 1.4238429089026916, "seconds": 76.05807161331177, "val_n": 10350, "k3": 0.5969082125603865, "full": 0.7635748792270531}
+{"epoch": 15, "step": 1, "steps": 1340, "seen": 384, "loss": 2.7832552591959634, "elapsed": 0.12, "MB": 551}
+{"epoch": 15, "step": 50, "steps": 1340, "seen": 17421, "loss": 1.328454949306871, "elapsed": 2.82, "MB": 551}
+{"epoch": 15, "step": 300, "steps": 1340, "seen": 108207, "loss": 1.4354470771299455, "elapsed": 15.94, "MB": 551}
+{"epoch": 15, "step": 600, "steps": 1340, "seen": 215938, "loss": 1.408408895145829, "elapsed": 32.56, "MB": 551}
+{"epoch": 15, "step": 900, "steps": 1340, "seen": 325122, "loss": 1.406266340020054, "elapsed": 49.27, "MB": 551}
+{"epoch": 15, "step": 1200, "steps": 1340, "seen": 432488, "loss": 1.4096456144447937, "elapsed": 65.73, "MB": 551}
+{"epoch": 15, "step": 1340, "steps": 1340, "seen": 483000, "loss": 1.4028184523809524, "elapsed": 72.53, "MB": 551}
+{"epoch": 15, "train_n": 483000, "loss": 1.4028184523809524, "seconds": 74.3798463344574, "val_n": 10350, "k3": 0.6064734299516908, "full": 0.762512077294686}
+{"epoch": 16, "step": 1, "steps": 1337, "seen": 384, "loss": 1.2985854148864746, "elapsed": 0.1, "MB": 551}
+{"epoch": 16, "step": 50, "steps": 1337, "seen": 17920, "loss": 1.3111514500209263, "elapsed": 2.3, "MB": 551}
+{"epoch": 16, "step": 300, "steps": 1337, "seen": 106581, "loss": 1.404035281851362, "elapsed": 13.42, "MB": 551}
+{"epoch": 16, "step": 600, "steps": 1337, "seen": 214779, "loss": 1.4156899359341462, "elapsed": 26.24, "MB": 551}
+{"epoch": 16, "step": 900, "steps": 1337, "seen": 323010, "loss": 1.4158331011423795, "elapsed": 39.21, "MB": 551}
+{"epoch": 16, "step": 1200, "steps": 1337, "seen": 433583, "loss": 1.4015765147618795, "elapsed": 52.9, "MB": 551}
+{"epoch": 16, "step": 1337, "steps": 1337, "seen": 483000, "loss": 1.395619953416149, "elapsed": 59.08, "MB": 551}
+{"epoch": 16, "train_n": 483000, "loss": 1.395619953416149, "seconds": 60.919854164123535, "val_n": 10350, "k3": 0.606183574879227, "full": 0.7629951690821256}
+{"split": "val", "drawings": 103500, "prefixes": 513035}
+{"split": "test", "drawings": 103500, "prefixes": 511602}
+{"full": {"k": "full", "acc": 0.7598743961352658, "top5": 0.9423478260869566, "mean": 4.9430144927536235, "correct": 78647, "total": 103500}, "k3": {"k": 3, "acc": 0.6045507246376811, "top5": 0.8466570048309179, "mean": 2.566183574879227, "correct": 62571, "total": 103500}}

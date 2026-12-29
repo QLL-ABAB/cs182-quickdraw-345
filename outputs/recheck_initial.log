@@ -1,0 +1,26 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/dev/shm/cs182.lGv4jn/src/evaluation/recheck.py", line 85, in <module>
+    check(Path(sys.argv[1]))
+  File "/root/miniconda3/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 120, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/dev/shm/cs182.lGv4jn/src/evaluation/recheck.py", line 58, in check
+    np.testing.assert_allclose(
+  File "/root/miniconda3/lib/python3.12/site-packages/numpy/testing/_private/utils.py", line 1718, in assert_allclose
+    assert_array_compare(compare, actual, desired, err_msg=str(err_msg),
+  File "/root/miniconda3/lib/python3.12/site-packages/numpy/testing/_private/utils.py", line 926, in assert_array_compare
+    raise AssertionError(msg)
+AssertionError: 
+Not equal to tolerance rtol=1e-07, atol=2e-05
+
+Mismatched elements: 8 / 60 (13.3%)
+Max absolute difference among violations: 0.00012076
+Max relative difference among violations: 0.00247666
+ ACTUAL: array([[1.060145e-03, 4.529986e-03, 7.328909e-01, 1.368652e-02,
+        1.620883e-02, 6.237434e-03, 2.372350e-04, 5.784332e-03,
+        6.561705e-04, 2.264884e-02, 2.780973e-03, 1.221291e-01,...
+ DESIRED: array([[1.060012e-03, 4.526559e-03, 7.329474e-01, 1.368857e-02,
+        1.621059e-02, 6.234870e-03, 2.370344e-04, 5.785790e-03,
+        6.557137e-04, 2.265573e-02, 2.781649e-03, 1.220321e-01,...

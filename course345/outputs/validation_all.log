@@ -1,0 +1,20 @@
+test_all_drawings (test_study345.ArchiveAudit.test_all_drawings) ... ok
+test_interval_is_paired_at_drawing_level (test_study345.OutputAudit.test_interval_is_paired_at_drawing_level) ... ok
+test_tables_against_paired_decisions (test_study345.OutputAudit.test_tables_against_paired_decisions) ... ok
+test_augmented_points_budget_and_no_mutation (test_study345.PrefixAudit.test_augmented_points_budget_and_no_mutation) ... ok
+test_cache_builder_isolates_future (test_study345.PrefixAudit.test_cache_builder_isolates_future) ... ok
+test_order_color_without_extra_ink (test_study345.PrefixAudit.test_order_color_without_extra_ink) ... ok
+test_stable_ties_and_calibration_summaries (test_study345.PrefixAudit.test_stable_ties_and_calibration_summaries) ... ok
+test_features_invariant_to_label_history_and_future (test_study345.ReplayAudit.test_features_invariant_to_label_history_and_future) ... ok
+test_match_uses_cost_not_labels (test_study345.ReplayAudit.test_match_uses_cost_not_labels) ... ok
+test_next_step_target_excludes_last_and_cross_drawing_pairs (test_study345.ReplayAudit.test_next_step_target_excludes_last_and_cross_drawing_pairs) ... ok
+test_per_drawing_replay_matches_team_metrics (test_study345.ReplayAudit.test_per_drawing_replay_matches_team_metrics) ... ok
+test_perturbation_replay_and_denominators (test_study345.ReplayAudit.test_perturbation_replay_and_denominators) ... ok
+test_stable_can_exceed_target_and_hard_must_not (test_study345.ReplayAudit.test_stable_can_exceed_target_and_hard_must_not) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 129.300s
+
+OK
+Train-only fold support {0: 160927, 1: 160868, 2: 161205}
+value labels (array([-1.,  0.,  1.], dtype=float32), array([ 7, 34,  7]))

@@ -1,0 +1,33 @@
+2026-12-29 06:42:34 val transformer 0 peak MiB 64 0
+2026-12-29 06:42:46 val transformer 400 peak MiB 104 0
+2026-12-29 06:42:59 val transformer 800 peak MiB 118 0
+2026-12-29 06:43:12 val transformer 1200 peak MiB 136 0
+2026-12-29 06:43:21 val transformer done 0 0.0
+2026-12-29 06:43:23 val resnet18 0 peak MiB 954 0
+2026-12-29 06:44:26 val resnet18 400 peak MiB 954 0
+2026-12-29 06:45:29 val resnet18 800 peak MiB 954 0
+2026-12-29 06:46:31 val resnet18 1200 peak MiB 954 0
+2026-12-29 06:46:52 val resnet18 done 0 0.0
+2026-12-29 06:46:54 val vit 0 peak MiB 956 0
+2026-12-29 06:47:42 val vit 400 peak MiB 956 0
+2026-12-29 06:48:29 val vit 800 peak MiB 956 0
+2026-12-29 06:49:21 val vit 1200 peak MiB 956 0
+2026-12-29 06:49:39 val vit done 0 0.0
+2026-12-29 06:49:56 test transformer 0 peak MiB 956 0
+2026-12-29 06:50:09 test transformer 400 peak MiB 956 0
+2026-12-29 06:50:23 test transformer 800 peak MiB 956 0
+2026-12-29 06:50:36 test transformer 1200 peak MiB 956 0
+2026-12-29 06:50:44 test transformer done 0 0.0
+2026-12-29 06:50:47 test resnet18 0 peak MiB 956 0
+2026-12-29 06:51:50 test resnet18 400 peak MiB 956 0
+2026-12-29 06:52:51 test resnet18 800 peak MiB 956 0
+2026-12-29 06:53:47 test resnet18 1200 peak MiB 956 0
+2026-12-29 06:54:05 test resnet18 done 0 0.0
+2026-12-29 06:54:06 test vit 0 peak MiB 956 0
+2026-12-29 06:54:53 test vit 400 peak MiB 956 0
+2026-12-29 06:55:39 test vit 800 peak MiB 956 0
+2026-12-29 06:56:26 test vit 1200 peak MiB 956 0
+2026-12-29 06:56:41 test vit done 0 0.0
+2026-12-29 06:56:55 tr {'k': 3, 'acc': 0.6483285024154589, 'top5': 0.8769855072463768, 'mean': 2.566183574879227, 'correct': 67102, 'total': 103500} {'k': 'full', 'acc': 0.8181739130434783, 'top5': 0.9664830917874396, 'mean': 4.9430144927536235, 'correct': 84681, 'total': 103500} {'rule': 'confidence', 'k': 3, 'q': 0.4289703369140625, 'acc': 0.6547826086956522, 'top5': 0.895951690821256, 'mean': 2.5558260869565217, 'correct': 67770, 'total': 103500}
+2026-12-29 06:56:55 trv {'k': 3, 'acc': 0.6509661835748792, 'top5': 0.8776135265700483, 'mean': 2.566183574879227, 'correct': 67375, 'total': 103500} {'k': 'full', 'acc': 0.82143961352657, 'top5': 0.9671304347826087, 'mean': 4.9430144927536235, 'correct': 85019, 'total': 103500} {'rule': 'confidence', 'k': 3, 'q': 0.41937798261642456, 'acc': 0.6547246376811594, 'top5': 0.8960772946859903, 'mean': 2.5552270531400967, 'correct': 67764, 'total': 103500}
+2026-12-29 06:56:55 completed

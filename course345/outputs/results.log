@@ -1,0 +1,15 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "~/cs182_345_run1227/study/results.py", line 106, in <module>
+    evaluate()
+  File "~/cs182_345_run1227/study/results.py", line 68, in evaluate
+    v=Stream('test',tag,reg if tag in TAGS else None)
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/cs182_345_run1227/study/policy.py", line 18, in __init__
+    with np.load(root/f'{s}_{tag}.npz') as z:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/miniconda3/envs/123/lib/python3.11/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'outputs/test_gray.npz'
