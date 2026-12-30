@@ -1,0 +1,2 @@
+base val score_mlp [('base', 8797), ('rank_net', 8816), ('previous', 8838), ('average_0', 8817), ('average_1', 8832), ('average_2', 8807), ('score_linear', 8826), ('score_mlp', 8834), ('score_agreement_linear', 8810), ('score_agreement_mlp', 8830)]
+base test score_mlp [('base', 88016), ('rank_net', 88375), ('previous', 88283), ('average_0', 88257), ('average_1', 88402), ('average_2', 88289), ('score_linear', 88464), ('score_mlp', 88519), ('score_agreement_linear', 88465), ('score_agreement_mlp', 88505)]

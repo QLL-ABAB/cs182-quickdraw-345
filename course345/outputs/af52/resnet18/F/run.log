@@ -1,3 +1,40 @@
 Wed Dec 30 14:15:03 2026 0
 {"epoch": 1, "step": 1, "seen": 280, "loss": 5.992439923967634, "seconds": 1.6459143161773682, "MB": 2687}
 {"started": true, "epoch": 1, "step": 12, "views": 3360, "loss": 5.8592709495907735}
+Wed Dec 30 16:36:02 2026 1
+{"epoch": 1, "step": 50, "seen": 14000, "loss": 5.590222098214285, "seconds": 34.47584366798401, "MB": 2776}
+{"shared_gpu": true}
+{"shared_gpu": true}
+{"shared_gpu": true}
+{"shared_gpu": true}
+{"shared_gpu": true}
+{"shared_gpu": true}
+{"shared_gpu": true}
+{"epoch": 1, "step": 400, "seen": 112000, "loss": 4.6133523995535715, "seconds": 357.93523478507996, "MB": 2776}
+{"shared_gpu": true}
+{"shared_gpu": true}
+{"shared_gpu": true}
+{"shared_gpu": true}
+{"shared_gpu": true}
+{"shared_gpu": true}
+{"shared_gpu": true}
+{"epoch": 1, "step": 800, "seen": 224000, "loss": 4.083999162946428, "seconds": 689.480464220047, "MB": 2776}
+{"shared_gpu": true}
+{"shared_gpu": true}
+{"shared_gpu": true}
+{"shared_gpu": true}
+{"shared_gpu": true}
+{"shared_gpu": true}
+{"shared_gpu": true}
+{"epoch": 1, "step": 1200, "seen": 336000, "loss": 3.763007068452381, "seconds": 1046.7292625904083, "MB": 2776}
+{"shared_gpu": true}
+{"shared_gpu": true}
+{"shared_gpu": true}
+{"shared_gpu": true}
+{"shared_gpu": true}
+{"shared_gpu": true}
+{"shared_gpu": true}
+{"epoch": 1, "step": 1600, "seen": 448000, "loss": 3.5438292410714287, "seconds": 1353.252745628357, "MB": 2776}
+{"shared_gpu": true}
+{"shared_gpu": true}
+{"epoch": 1, "views": 483000, "steps": 1725, "loss": 3.4868374741200827, "seconds": 1487.080396413803, "signature": "da898a4ec835a56efd9562fb82525ba594d687325668ed439676139dbec83d6e", "full": 241259, "mean": 3.5261407867494823}

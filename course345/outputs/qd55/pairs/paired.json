@@ -1,0 +1,34 @@
+{
+  "selected": "keep",
+  "stats": {
+    "keep": {
+      "n": 103500,
+      "correct": 88519,
+      "swaps": 0,
+      "won": 0,
+      "lost": 0,
+      "pp": 0.0,
+      "radius": 0.0
+    },
+    "current": {
+      "n": 103500,
+      "correct": 88420,
+      "swaps": 1571,
+      "won": 538,
+      "lost": 637,
+      "pp": -0.09565217391304348,
+      "radius": 0.06491114230036404
+    },
+    "last_change": {
+      "n": 103500,
+      "correct": 88428,
+      "swaps": 1757,
+      "won": 607,
+      "lost": 698,
+      "pp": -0.08792270531400966,
+      "radius": 0.06840845180271153
+    }
+  },
+  "lock": "bd17e98c7533d5f2c049214a6f389a54869d83ac9b206ec5cd3ed38e2b2c9b60",
+  "pred": "143e3aacc3f73f558b24306b50e40f3a5dd4466af8a76b1feab614e4531cc01b"
+}

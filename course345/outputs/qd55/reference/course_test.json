@@ -1,0 +1,118 @@
+{
+  "n": 103500,
+  "metrics": {
+    "stroke_tiny_original": {
+      "top1": 76854,
+      "top5": 95226
+    },
+    "stroke_tiny_geometry": {
+      "top1": 77205,
+      "top5": 95226
+    },
+    "stroke_mixed_original": {
+      "top1": 78239,
+      "top5": 96914
+    },
+    "stroke_mixed_geometry": {
+      "top1": 78993,
+      "top5": 96914
+    },
+    "hybrid_original": {
+      "top1": 78647,
+      "top5": 97533
+    },
+    "hybrid_geometry": {
+      "top1": 79805,
+      "top5": 97533
+    },
+    "coord_original": {
+      "top1": 82196,
+      "top5": 99310
+    },
+    "coord_geometry": {
+      "top1": 82537,
+      "top5": 99310
+    },
+    "resnet_original": {
+      "top1": 81598,
+      "top5": 98893
+    },
+    "resnet_geometry": {
+      "top1": 82677,
+      "top5": 98893
+    },
+    "vit_original": {
+      "top1": 80186,
+      "top5": 98154
+    },
+    "vit_geometry": {
+      "top1": 81207,
+      "top5": 98154
+    }
+  },
+  "paired": {
+    "stroke_tiny_geometry vs stroke_tiny_original": {
+      "gained": 1674,
+      "lost": 1323,
+      "delta_pp": 0.3391304347826087,
+      "ci95_pp": [
+        0.23547909324231975,
+        0.4427817763228976
+      ]
+    },
+    "stroke_mixed_geometry vs stroke_mixed_original": {
+      "gained": 2399,
+      "lost": 1645,
+      "delta_pp": 0.7285024154589372,
+      "ci95_pp": [
+        0.6081573618987278,
+        0.8488474690191466
+      ]
+    },
+    "hybrid_geometry vs hybrid_original": {
+      "gained": 2873,
+      "lost": 1715,
+      "delta_pp": 1.1188405797101448,
+      "ci95_pp": [
+        0.9907505138473502,
+        1.2469306455729394
+      ]
+    },
+    "coord_geometry vs coord_original": {
+      "gained": 1443,
+      "lost": 1102,
+      "delta_pp": 0.3294685990338164,
+      "ci95_pp": [
+        0.2339548631219127,
+        0.42498233494572013
+      ]
+    },
+    "resnet_geometry vs resnet_original": {
+      "gained": 2624,
+      "lost": 1545,
+      "delta_pp": 1.042512077294686,
+      "ci95_pp": [
+        0.9204032463589978,
+        1.1646209082303745
+      ]
+    },
+    "vit_geometry vs vit_original": {
+      "gained": 2822,
+      "lost": 1801,
+      "delta_pp": 0.9864734299516907,
+      "ci95_pp": [
+        0.8578541237305587,
+        1.1150927361728227
+      ]
+    }
+  },
+  "inputs": {
+    "stroke_tiny": "a2fa06c267c502fcd24129bce8c3d4c9648df639ef34d210c9831abef8b7b5ea",
+    "stroke_mixed": "12d916b0810b97be0c4b92eb0e32b304141b3b264100a27dfe3d5fdbaffbd808",
+    "hybrid": "f7752557f99e67b70f4be98053a4d9f09c1595997d44dc7f3bac910ae782a70e",
+    "coord": "0262a51d7707c46ec1ffbd5608f57a4e1519255b79f35dfd7261418ffa0c184d",
+    "resnet": "70f1df6f0ffcfe48b312671acca2cd803a064426e4d98121bb0e60d15c5dfa14",
+    "vit": "9f1c574628e9692fbb615ecd25673f6ff754c69aa7759545001307000403c7c6"
+  },
+  "lock_sha": "968689319f8685eb1ee2a8dec4af8f58cec99498aac567b41a78aa2b700a42d1"
+}

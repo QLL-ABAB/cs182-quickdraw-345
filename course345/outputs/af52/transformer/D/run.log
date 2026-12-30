@@ -1,3 +1,14 @@
 Wed Dec 30 14:15:27 2026 0
 {"epoch": 1, "step": 1, "seen": 280, "loss": 6.072287859235491, "seconds": 0.8431885242462158, "MB": 361}
 {"started": true, "epoch": 1, "step": 12, "views": 3360, "loss": 6.003873697916666}
+Wed Dec 30 17:00:34 2026 1
+{"epoch": 1, "step": 50, "seen": 14000, "loss": 5.887263950892857, "seconds": 8.499832153320312, "MB": 591}
+{"shared_gpu": true}
+{"epoch": 1, "step": 400, "seen": 112000, "loss": 5.068945870535714, "seconds": 52.79375147819519, "MB": 592}
+{"shared_gpu": true}
+{"epoch": 1, "step": 800, "seen": 224000, "loss": 4.614846540178571, "seconds": 101.40826368331909, "MB": 592}
+{"shared_gpu": true}
+{"epoch": 1, "step": 1200, "seen": 336000, "loss": 4.3213031994047615, "seconds": 149.1719262599945, "MB": 592}
+{"shared_gpu": true}
+{"epoch": 1, "step": 1600, "seen": 448000, "loss": 4.124559988839286, "seconds": 197.15439915657043, "MB": 593}
+{"epoch": 1, "views": 483000, "steps": 1725, "loss": 4.067762939958592, "seconds": 220.95255517959595, "signature": "49e59342d2fe9589c869a4c7e34ba611af54c5735416ebd539937ac5b1de2e22", "full": 96600, "mean": 2.7096521739130437}

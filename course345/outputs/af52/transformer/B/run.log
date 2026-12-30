@@ -19,3 +19,185 @@ Wed Dec 30 14:21:04 2026 1
 {"epoch": 1, "step": 1600, "seen": 448000, "loss": 3.7493231026785714, "seconds": 520.3281347751617, "MB": 593}
 {"shared_gpu": true}
 {"epoch": 1, "views": 483000, "steps": 1725, "loss": 3.682960921325052, "seconds": 569.5370445251465, "signature": "bf378afc059bca082b189228a24f58acd5de40d358dbb526a013b4c49e0c8bd7", "full": 297225, "mean": 3.7709565217391305}
+Wed Dec 30 18:01:35 2026 16
+{"epoch": 2, "step": 1, "seen": 280, "loss": 3.9268611363002233, "seconds": 0.5305793285369873, "MB": 181}
+{"epoch": 2, "step": 50, "seen": 14000, "loss": 2.68030859375, "seconds": 10.19041109085083, "MB": 592}
+{"shared_gpu": true}
+{"epoch": 2, "step": 400, "seen": 112000, "loss": 2.7206224888392856, "seconds": 55.14624786376953, "MB": 592}
+{"shared_gpu": true}
+{"epoch": 2, "step": 800, "seen": 224000, "loss": 2.672131138392857, "seconds": 105.74855756759644, "MB": 594}
+{"shared_gpu": true}
+{"epoch": 2, "step": 1200, "seen": 336000, "loss": 2.625267671130952, "seconds": 155.33323192596436, "MB": 594}
+{"shared_gpu": true}
+{"epoch": 2, "step": 1600, "seen": 448000, "loss": 2.560536830357143, "seconds": 205.75395369529724, "MB": 594}
+{"epoch": 2, "views": 483000, "steps": 1725, "loss": 2.541749482401656, "seconds": 221.41090083122253, "signature": "5ee557461eeffc6dd5945bc6913dc598f9e4802dca6607dc53d486b20e3df848", "full": 297051, "mean": 3.773335403726708}
+{"epoch": 3, "step": 1, "seen": 280, "loss": 1.8417471749441965, "seconds": 0.07273674011230469, "MB": 594}
+{"epoch": 3, "step": 50, "seen": 14000, "loss": 2.2790093470982145, "seconds": 6.537640810012817, "MB": 594}
+{"shared_gpu": true}
+{"epoch": 3, "step": 400, "seen": 112000, "loss": 2.3348498883928572, "seconds": 53.150397300720215, "MB": 594}
+{"shared_gpu": true}
+{"epoch": 3, "step": 800, "seen": 224000, "loss": 2.2866318359375, "seconds": 104.52178406715393, "MB": 594}
+{"shared_gpu": true}
+{"shared_gpu": true}
+{"epoch": 3, "step": 1200, "seen": 336000, "loss": 2.2679605654761903, "seconds": 157.1594738960266, "MB": 594}
+{"shared_gpu": true}
+{"epoch": 3, "step": 1600, "seen": 448000, "loss": 2.243773018973214, "seconds": 209.90133094787598, "MB": 594}
+{"epoch": 3, "views": 483000, "steps": 1725, "loss": 2.2316951345755696, "seconds": 224.67325592041016, "signature": "a6c0b23e256f73df5ef41c0d652df95600ef6fd2951b72ea8f9ffce09e5859ac", "full": 296398, "mean": 3.764455486542443}
+{"epoch": 4, "step": 1, "seen": 280, "loss": 1.778487832205636, "seconds": 0.08023619651794434, "MB": 594}
+{"epoch": 4, "step": 50, "seen": 14000, "loss": 2.0743238002232145, "seconds": 7.227696418762207, "MB": 594}
+{"shared_gpu": true}
+{"epoch": 4, "step": 400, "seen": 112000, "loss": 2.122042550223214, "seconds": 53.735116958618164, "MB": 594}
+{"shared_gpu": true}
+{"epoch": 4, "step": 800, "seen": 224000, "loss": 2.1288530970982142, "seconds": 104.36357164382935, "MB": 594}
+{"shared_gpu": true}
+{"epoch": 4, "step": 1200, "seen": 336000, "loss": 2.11516015625, "seconds": 156.2780237197876, "MB": 594}
+{"shared_gpu": true}
+{"epoch": 4, "step": 1600, "seen": 448000, "loss": 2.0983803013392857, "seconds": 208.12410068511963, "MB": 594}
+{"shared_gpu": true}
+{"epoch": 4, "views": 483000, "steps": 1725, "loss": 2.0933491200828156, "seconds": 226.53938794136047, "signature": "9a0d97b9d4810a65cd378b2f2858fb5552be8264c99625fe82108c8ffaf7c9b4", "full": 296708, "mean": 3.7682111801242235}
+{"epoch": 5, "step": 1, "seen": 280, "loss": 1.8249468122209822, "seconds": 0.07055091857910156, "MB": 594}
+{"epoch": 5, "step": 50, "seen": 14000, "loss": 2.0894658203125, "seconds": 7.225006818771362, "MB": 594}
+{"shared_gpu": true}
+{"epoch": 5, "step": 400, "seen": 112000, "loss": 2.043482003348214, "seconds": 53.968955516815186, "MB": 594}
+{"shared_gpu": true}
+{"epoch": 5, "step": 800, "seen": 224000, "loss": 2.0301340680803572, "seconds": 104.53305959701538, "MB": 594}
+{"shared_gpu": true}
+{"epoch": 5, "step": 1200, "seen": 336000, "loss": 2.0141666666666667, "seconds": 154.88053250312805, "MB": 594}
+{"shared_gpu": true}
+{"epoch": 5, "step": 1600, "seen": 448000, "loss": 2.005133091517857, "seconds": 195.83454179763794, "MB": 594}
+{"epoch": 5, "views": 483000, "steps": 1725, "loss": 2.0061469979296067, "seconds": 207.60625553131104, "signature": "ba762b08bde365712d31d08e5deb034c61a76d7f8d39ba529c98d7d40603e706", "full": 296927, "mean": 3.768904761904762}
+{"epoch": 6, "step": 1, "seen": 280, "loss": 3.1695608956473214, "seconds": 0.058432579040527344, "MB": 594}
+{"epoch": 6, "step": 50, "seen": 14000, "loss": 2.0313911830357143, "seconds": 4.665564060211182, "MB": 594}
+{"shared_gpu": true}
+{"epoch": 6, "step": 400, "seen": 112000, "loss": 1.944947963169643, "seconds": 38.20077300071716, "MB": 594}
+{"shared_gpu": true}
+{"epoch": 6, "step": 800, "seen": 224000, "loss": 1.9338992745535715, "seconds": 78.23743939399719, "MB": 594}
+{"shared_gpu": true}
+{"epoch": 6, "step": 1200, "seen": 336000, "loss": 1.9403111979166667, "seconds": 119.71195864677429, "MB": 594}
+{"epoch": 6, "step": 1600, "seen": 448000, "loss": 1.9383325892857144, "seconds": 156.55977654457092, "MB": 594}
+{"shared_gpu": true}
+{"epoch": 6, "views": 483000, "steps": 1725, "loss": 1.9367696687370601, "seconds": 169.85570335388184, "signature": "e8125b3a727ba16570b481aa0dff79f8c3c730005a8bfce7f8aba3e2a1832b60", "full": 296944, "mean": 3.7700103519668735}
+{"epoch": 7, "step": 1, "seen": 280, "loss": 1.8287449428013394, "seconds": 0.06017875671386719, "MB": 594}
+{"epoch": 7, "step": 50, "seen": 14000, "loss": 1.8279634486607144, "seconds": 5.2272279262542725, "MB": 594}
+{"shared_gpu": true}
+{"epoch": 7, "step": 400, "seen": 112000, "loss": 1.8495291573660715, "seconds": 40.49795150756836, "MB": 594}
+{"epoch": 7, "step": 800, "seen": 224000, "loss": 1.8536861049107143, "seconds": 79.39083766937256, "MB": 594}
+{"shared_gpu": true}
+{"epoch": 7, "step": 1200, "seen": 336000, "loss": 1.85794921875, "seconds": 117.54470729827881, "MB": 594}
+{"shared_gpu": true}
+{"epoch": 7, "step": 1600, "seen": 448000, "loss": 1.8754842354910715, "seconds": 163.61303877830505, "MB": 594}
+{"shared_gpu": true}
+{"epoch": 7, "views": 483000, "steps": 1725, "loss": 1.882955615942029, "seconds": 180.31529903411865, "signature": "73d1fadf6c0088101f8ecf510be5f02a1658472e4585de0d8e2139d660dbf38a", "full": 296515, "mean": 3.76712215320911}
+{"epoch": 8, "step": 1, "seen": 280, "loss": 3.18115474155971, "seconds": 0.07146811485290527, "MB": 594}
+{"epoch": 8, "step": 50, "seen": 14000, "loss": 1.874154994419643, "seconds": 6.513866901397705, "MB": 594}
+{"shared_gpu": true}
+{"epoch": 8, "step": 400, "seen": 112000, "loss": 1.8099525669642857, "seconds": 52.848485469818115, "MB": 594}
+{"shared_gpu": true}
+{"epoch": 8, "step": 800, "seen": 224000, "loss": 1.8108663504464286, "seconds": 104.6593828201294, "MB": 594}
+{"shared_gpu": true}
+{"epoch": 8, "step": 1200, "seen": 336000, "loss": 1.8267550223214286, "seconds": 160.75095295906067, "MB": 594}
+{"shared_gpu": true}
+{"epoch": 8, "step": 1600, "seen": 448000, "loss": 1.8356121651785715, "seconds": 211.06498622894287, "MB": 594}
+{"epoch": 8, "views": 483000, "steps": 1725, "loss": 1.8317158385093169, "seconds": 227.9377956390381, "signature": "6020b582b7a82c0bbe37856cdf0694127022f878ab642368ba31c4e84d1c96b7", "full": 296519, "mean": 3.769581780538302}
+{"epoch": 9, "step": 1, "seen": 280, "loss": 1.7763980320521764, "seconds": 0.06841540336608887, "MB": 594}
+{"shared_gpu": true}
+{"epoch": 9, "step": 50, "seen": 14000, "loss": 1.8370604073660715, "seconds": 9.210632085800171, "MB": 594}
+{"shared_gpu": true}
+{"epoch": 9, "step": 400, "seen": 112000, "loss": 1.8233120814732142, "seconds": 56.24722671508789, "MB": 594}
+{"shared_gpu": true}
+{"epoch": 9, "step": 800, "seen": 224000, "loss": 1.7846336495535715, "seconds": 107.79769611358643, "MB": 594}
+{"shared_gpu": true}
+{"epoch": 9, "step": 1200, "seen": 336000, "loss": 1.785591331845238, "seconds": 162.34296798706055, "MB": 594}
+{"shared_gpu": true}
+{"epoch": 9, "step": 1600, "seen": 448000, "loss": 1.7866803850446429, "seconds": 216.18489360809326, "MB": 594}
+{"epoch": 9, "views": 483000, "steps": 1725, "loss": 1.7832025103519669, "seconds": 232.39196610450745, "signature": "c58b1aafe3c0a5106435b6b4b8d956c12d7d2766c39b0d8ac6066920e1755fab", "full": 296342, "mean": 3.7645507246376813}
+{"epoch": 10, "step": 1, "seen": 280, "loss": 2.965168762207031, "seconds": 0.06986379623413086, "MB": 594}
+{"epoch": 10, "step": 50, "seen": 14000, "loss": 1.7081463448660714, "seconds": 6.639797210693359, "MB": 594}
+{"shared_gpu": true}
+{"epoch": 10, "step": 400, "seen": 112000, "loss": 1.7782250279017857, "seconds": 43.61937379837036, "MB": 594}
+{"shared_gpu": true}
+{"epoch": 10, "step": 800, "seen": 224000, "loss": 1.7319891183035714, "seconds": 86.04890751838684, "MB": 594}
+{"shared_gpu": true}
+{"epoch": 10, "step": 1200, "seen": 336000, "loss": 1.743146205357143, "seconds": 127.53356003761292, "MB": 594}
+{"shared_gpu": true}
+{"epoch": 10, "step": 1600, "seen": 448000, "loss": 1.7439174107142856, "seconds": 172.07507395744324, "MB": 594}
+{"epoch": 10, "views": 483000, "steps": 1725, "loss": 1.7395701345755694, "seconds": 186.17896008491516, "signature": "ca8d9eeb4716cc0b4c1eff8874f1245874621177d82c302f43ad1fb0f0048e0c", "full": 296345, "mean": 3.764712215320911}
+{"epoch": 11, "step": 1, "seen": 280, "loss": 1.5276065281459263, "seconds": 0.06787705421447754, "MB": 594}
+{"epoch": 11, "step": 50, "seen": 14000, "loss": 1.6275066964285714, "seconds": 6.067273378372192, "MB": 594}
+{"shared_gpu": true}
+{"epoch": 11, "step": 400, "seen": 112000, "loss": 1.727765625, "seconds": 49.633357524871826, "MB": 594}
+{"shared_gpu": true}
+{"epoch": 11, "step": 800, "seen": 224000, "loss": 1.7184651227678571, "seconds": 97.86441278457642, "MB": 594}
+{"shared_gpu": true}
+{"epoch": 11, "step": 1200, "seen": 336000, "loss": 1.711130394345238, "seconds": 144.85926961898804, "MB": 594}
+{"shared_gpu": true}
+{"epoch": 11, "step": 1600, "seen": 448000, "loss": 1.6971675502232142, "seconds": 187.24979829788208, "MB": 594}
+{"shared_gpu": true}
+{"epoch": 11, "views": 483000, "steps": 1725, "loss": 1.6968015010351967, "seconds": 205.51387810707092, "signature": "cbfc94f2cefe15cbb539fb1fac59422406c8b775868a5b0d3493d307d7dcad1a", "full": 296538, "mean": 3.767935817805383}
+{"epoch": 12, "step": 1, "seen": 280, "loss": 1.2419054303850448, "seconds": 0.0739450454711914, "MB": 594}
+{"epoch": 12, "step": 50, "seen": 14000, "loss": 1.6306759207589285, "seconds": 7.284794569015503, "MB": 594}
+{"shared_gpu": true}
+{"epoch": 12, "step": 400, "seen": 112000, "loss": 1.6737484654017858, "seconds": 51.72929620742798, "MB": 594}
+{"shared_gpu": true}
+{"epoch": 12, "step": 800, "seen": 224000, "loss": 1.6717299107142858, "seconds": 103.74539685249329, "MB": 594}
+{"shared_gpu": true}
+{"epoch": 12, "step": 1200, "seen": 336000, "loss": 1.6651207217261905, "seconds": 155.2089614868164, "MB": 594}
+{"shared_gpu": true}
+{"epoch": 12, "step": 1600, "seen": 448000, "loss": 1.6647094029017857, "seconds": 209.32499885559082, "MB": 594}
+{"epoch": 12, "views": 483000, "steps": 1725, "loss": 1.6615733695652173, "seconds": 224.8028953075409, "signature": "c147607a0152bf093a49041f889c12c68022dbf7428b0ce1f4ffa217604343c2", "full": 296893, "mean": 3.76927950310559}
+{"epoch": 13, "step": 1, "seen": 280, "loss": 1.0624965122767858, "seconds": 0.0726771354675293, "MB": 594}
+{"shared_gpu": true}
+{"epoch": 13, "step": 50, "seen": 14000, "loss": 1.6976498325892857, "seconds": 8.595104455947876, "MB": 594}
+{"epoch": 13, "step": 400, "seen": 112000, "loss": 1.6713268694196428, "seconds": 52.44261288642883, "MB": 594}
+{"shared_gpu": true}
+{"shared_gpu": true}
+{"epoch": 13, "step": 800, "seen": 224000, "loss": 1.6345502232142857, "seconds": 108.40645909309387, "MB": 594}
+{"shared_gpu": true}
+{"epoch": 13, "step": 1200, "seen": 336000, "loss": 1.6342230282738095, "seconds": 160.7884759902954, "MB": 594}
+{"shared_gpu": true}
+{"epoch": 13, "step": 1600, "seen": 448000, "loss": 1.6321456473214286, "seconds": 212.63976764678955, "MB": 594}
+{"epoch": 13, "views": 483000, "steps": 1725, "loss": 1.628713897515528, "seconds": 228.97983598709106, "signature": "3b496ce5cb129a2cf684d04748f83fd35ce1dd6deb3c9ec35e56b9ff21d8742b", "full": 296338, "mean": 3.7665465838509316}
+{"epoch": 14, "step": 1, "seen": 280, "loss": 1.4501023428780693, "seconds": 0.06789255142211914, "MB": 594}
+{"epoch": 14, "step": 50, "seen": 14000, "loss": 1.546412109375, "seconds": 6.334363698959351, "MB": 594}
+{"shared_gpu": true}
+{"epoch": 14, "step": 400, "seen": 112000, "loss": 1.5962109375, "seconds": 53.47548580169678, "MB": 594}
+{"shared_gpu": true}
+{"epoch": 14, "step": 800, "seen": 224000, "loss": 1.5965725446428571, "seconds": 106.70168423652649, "MB": 594}
+{"shared_gpu": true}
+{"shared_gpu": true}
+{"epoch": 14, "step": 1200, "seen": 336000, "loss": 1.60704296875, "seconds": 159.4123239517212, "MB": 594}
+{"shared_gpu": true}
+{"epoch": 14, "step": 1600, "seen": 448000, "loss": 1.6087898995535714, "seconds": 210.24186944961548, "MB": 594}
+{"epoch": 14, "views": 483000, "steps": 1725, "loss": 1.601218814699793, "seconds": 226.1569697856903, "signature": "5d58ea8366655bc21bfc7a795ff0f657ee45818769e199380189c84d405352f7", "full": 296302, "mean": 3.765567287784679}
+{"epoch": 15, "step": 1, "seen": 280, "loss": 1.0508341108049666, "seconds": 0.06911063194274902, "MB": 594}
+{"epoch": 15, "step": 50, "seen": 14000, "loss": 1.5927593470982142, "seconds": 6.9963905811309814, "MB": 594}
+{"shared_gpu": true}
+{"epoch": 15, "step": 400, "seen": 112000, "loss": 1.5739331752232142, "seconds": 51.84285044670105, "MB": 594}
+{"shared_gpu": true}
+{"epoch": 15, "step": 800, "seen": 224000, "loss": 1.579014927455357, "seconds": 104.43700122833252, "MB": 594}
+{"shared_gpu": true}
+{"epoch": 15, "step": 1200, "seen": 336000, "loss": 1.5882658110119048, "seconds": 157.1008758544922, "MB": 594}
+{"shared_gpu": true}
+{"epoch": 15, "step": 1600, "seen": 448000, "loss": 1.583747349330357, "seconds": 210.05464220046997, "MB": 594}
+{"shared_gpu": true}
+{"epoch": 15, "views": 483000, "steps": 1725, "loss": 1.5806733954451346, "seconds": 228.3428990840912, "signature": "89225d845039ad727b4dd630ff79f0ab6cff094e26fbb5d5f96274dd13afc5ac", "full": 296776, "mean": 3.7633457556935817}
+{"epoch": 16, "step": 1, "seen": 280, "loss": 1.000169917515346, "seconds": 0.0707695484161377, "MB": 594}
+{"epoch": 16, "step": 50, "seen": 14000, "loss": 1.402881556919643, "seconds": 7.296683073043823, "MB": 594}
+{"shared_gpu": true}
+{"epoch": 16, "step": 400, "seen": 112000, "loss": 1.638906529017857, "seconds": 52.652175426483154, "MB": 594}
+{"shared_gpu": true}
+{"epoch": 16, "step": 800, "seen": 224000, "loss": 1.5996364397321428, "seconds": 105.34950089454651, "MB": 594}
+{"shared_gpu": true}
+{"epoch": 16, "step": 1200, "seen": 336000, "loss": 1.5767624627976191, "seconds": 158.43747234344482, "MB": 594}
+{"shared_gpu": true}
+{"epoch": 16, "step": 1600, "seen": 448000, "loss": 1.5734197823660714, "seconds": 211.45745635032654, "MB": 594}
+{"shared_gpu": true}
+{"epoch": 16, "views": 483000, "steps": 1725, "loss": 1.5729134316770186, "seconds": 228.38815021514893, "signature": "85b4c4b07e5966f4f9b6f867d2a3646e235f473607db45254b8c31fce48ee849", "full": 296307, "mean": 3.7644658385093166}
+Wed Dec 30 18:55:17 2026 val
+{"split": "val", "prefixes": 513035}
+Wed Dec 30 18:55:35 2026 freeze
+frozen {'threshold': 0.8, 'drawings': 27600, 'correct': 21179, 'accuracy': 0.7673550724637681, 'mean_strokes': 3.92768115942029, 'median_strokes': 3.0, 'p90_strokes': 8.0, 'mean_saved': 1.048550724637681, 'cross_rate': 0.546231884057971, 'cross_accuracy': 0.8981825417882727, 'cross_mean_strokes': 3.476054656407535, 'cross_mean_confidence': 0.8993736121660192, 'early_rate': 0.34402173913043477, 'early_accuracy': 0.859189046866772, 'early_mean_strokes': 3.787045813586098, 'early_correct_all': 0.2955797101449275, 'early_wrong_all': 0.04844202898550724, 'last_cross_rate': 0.20221014492753622, 'last_cross_accuracy': 0.9645224870094965, 'fallback_rate': 0.453768115942029, 'fallback_accuracy': 0.6098690514212711, 'fallback_mean_strokes': 4.47133503672948, 'cross_correct_by3_all': 0.3039855072463768, 'full_accuracy': 0.7908695652173913, 'ece': 0.005372794516415572, 'fixed3': 0.6243115942028985, 'first': 0.2557608695652174, 'full_mean': 4.976231884057971, 'correct_early': 8158}
+Wed Dec 30 18:55:43 2026 test
+{"split": "test", "prefixes": 511602}
+Wed Dec 30 18:56:00 2026 score
+test {'threshold': 0.8, 'drawings': 103500, 'correct': 79649, 'accuracy': 0.7695555555555555, 'mean_strokes': 3.9053429951690823, 'median_strokes': 3.0, 'p90_strokes': 8.0, 'mean_saved': 1.0376714975845411, 'cross_rate': 0.5484444444444444, 'cross_accuracy': 0.8988619547600591, 'cross_mean_strokes': 3.4807800718765414, 'cross_mean_confidence': 0.89973638185513, 'early_rate': 0.3467342995169082, 'early_accuracy': 0.8622621004820687, 'early_mean_strokes': 3.787304594978683, 'early_correct_all': 0.298975845410628, 'early_wrong_all': 0.04775845410628019, 'last_cross_rate': 0.20171014492753622, 'last_cross_accuracy': 0.9617761172582268, 'fallback_rate': 0.45155555555555554, 'fallback_accuracy': 0.6125042793563849, 'fallback_mean_strokes': 4.421003081136597, 'cross_correct_by3_all': 0.30428985507246376, 'full_accuracy': 0.7925410628019324, 'ece': 0.004356603629381469, 'fixed3': 0.6262222222222222, 'first': 0.2518550724637681, 'full_mean': 4.9430144927536235, 'correct_early': 30944}

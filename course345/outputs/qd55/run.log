@@ -1,0 +1,17 @@
+images 2.9
+plain 4.9
+zoom 7.0
+cross 9.5
+selected cross_mlp [('base', 8797), ('plus_reference', 8838), ('ours_coord', 8304), ('ours_convnext', 8529), ('ours_r50', 8510), ('vanilla_r50', 8376), ('ours_convnext_zoom', 8338), ('ours_r50_zoom', 8188), ('mean_images', 8649), ('images_linear', 8670), ('images_mlp', 8663), ('mean_plain', 8806), ('plain_linear', 8809), ('plain_mlp', 8808), ('mean_zoom', 8800), ('zoom_linear', 8804), ('zoom_mlp', 8813), ('mean_cross', 8800), ('cross_linear', 8808), ('cross_mlp', 8816)]
+replay ['ids', 'y', 'n', 'plus', 'clean_base', 'all', 'mean39', 'course_mean', 'course_route', 'course_rich', 'course', 'transfer_mean', 'transfer_route', 'transfer_rich', 'transfer', 'neither_mean', 'neither_route', 'neither_rich', 'neither', 'no_sx_mean', 'no_sx_route', 'no_sx_rich', 'no_sx', 'no_hybrid_mean', 'no_hybrid_route', 'no_hybrid_rich', 'no_hybrid'] (103500,) (103500, 5)
+test ours_coord 103500 4.4623754024505615 seconds
+test ours_convnext 103500 30.455331087112427 seconds
+test ours_r50 103500 20.491382598876953 seconds
+test vanilla_r50 103500 27.173891305923462 seconds
+test ours_convnext_zoom 103500 65.31111264228821 seconds
+test ours_r50_zoom 103500 55.06347346305847 seconds
+images 2.1
+plain 3.2
+zoom 4.5
+cross 6.6
+selected cross_mlp [('base', 88016), ('plus_reference', 88283), ('ours_coord', 83584), ('ours_convnext', 85981), ('ours_r50', 85226), ('vanilla_r50', 84065), ('ours_convnext_zoom', 83781), ('ours_r50_zoom', 82242), ('mean_images', 86964), ('images_linear', 87020), ('images_mlp', 87101), ('mean_plain', 88064), ('plain_linear', 88301), ('plain_mlp', 88361), ('mean_zoom', 88074), ('zoom_linear', 88322), ('zoom_mlp', 88362), ('mean_cross', 88074), ('cross_linear', 88307), ('cross_mlp', 88375)]

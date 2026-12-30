@@ -1,0 +1,12 @@
+[
+  {
+    "epoch": 1,
+    "views": 483000,
+    "steps": 1725,
+    "loss": 3.223002070393375,
+    "seconds": 1609.082215309143,
+    "signature": "a7f6a5e9ec7bf6976cf3c782cb975aab48452e8ec6ffa281f71420c07ef08dea",
+    "full": 241500,
+    "mean": 3.5251407867494824
+  }
+]

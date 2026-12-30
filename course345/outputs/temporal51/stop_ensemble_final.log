@@ -1,0 +1,83 @@
+
+================ PART 1: SINGLE-ARCHITECTURE FIXED-CONFIDENCE SWEEP ================
+  [SKIP] cnn32_gray: missing cache
+  [SKIP] cnn32_order: missing cache
+  [Sketch-R2CNN (GRU+CNN)      ] Full=75.99% | tau=0.70: 71.38%@3.55笔 | tau=0.80: 73.63%@3.90笔 | tau=0.90: 75.24%@4.29笔 (T=1.00)
+  [SketchXAI (Mixed Prefix)    ] Full=75.59% | tau=0.70: 67.71%@3.12笔 | tau=0.80: 70.94%@3.48笔 | tau=0.90: 73.70%@3.92笔 (T=1.08)
+  [2-Layer GRU (24ep Combo)    ] Full=77.71% | tau=0.70: 72.32%@3.57笔 | tau=0.80: 74.81%@3.92笔 | tau=0.90: 76.72%@4.30笔 (T=1.03)
+  [2-Layer GRU (50ep)          ] Full=77.15% | tau=0.70: 71.95%@3.59笔 | tau=0.80: 74.41%@3.94笔 | tau=0.90: 76.20%@4.33笔 (T=1.03)
+  [2-Layer LSTM (24ep Combo)   ] Full=78.35% | tau=0.70: 72.75%@3.51笔 | tau=0.80: 75.32%@3.86笔 | tau=0.90: 77.34%@4.26笔 (T=1.03)
+  [Stroke Causal-GRU (24ep)    ] Full=77.48% | tau=0.70: 71.44%@3.44笔 | tau=0.80: 74.13%@3.79笔 | tau=0.90: 76.37%@4.19笔 (T=1.05)
+  [1D-TCN (24ep Combo)         ] Full=79.02% | tau=0.70: 70.78%@3.17笔 | tau=0.80: 74.18%@3.53笔 | tau=0.90: 77.13%@3.97笔 (T=1.10)
+  [1D-TCN (50ep Combo)         ] Full=79.01% | tau=0.70: 70.11%@3.04笔 | tau=0.80: 73.69%@3.40笔 | tau=0.90: 76.83%@3.85笔 (T=1.10)
+  [ConvNeXt (128px)            ] Full=76.33% | tau=0.70: 70.22%@3.44笔 | tau=0.80: 73.16%@3.83笔 | tau=0.90: 75.40%@4.27笔 (T=1.05)
+  [DenseNet-BC (128px)         ] Full=78.04% | tau=0.70: 72.49%@3.56笔 | tau=0.80: 75.24%@3.92笔 | tau=0.90: 77.19%@4.31笔 (T=1.03)
+  [ViT 6-Layer (128px Gray)    ] Full=77.54% | tau=0.70: 70.75%@3.36笔 | tau=0.80: 73.99%@3.75笔 | tau=0.90: 76.38%@4.19笔 (T=1.05)
+  [ViT 6-Layer (128px Temp-3ch)] Full=78.48% | tau=0.70: 71.43%@3.32笔 | tau=0.80: 74.67%@3.70笔 | tau=0.90: 77.23%@4.16笔 (T=1.05)
+  [ResNet-18 (128px Gray)      ] Full=79.14% | tau=0.70: 72.19%@3.28笔 | tau=0.80: 75.38%@3.65笔 | tau=0.90: 77.85%@4.07笔 (T=1.05)
+  [ResNet-18 (128px Temp-3ch)  ] Full=79.66% | tau=0.70: 72.72%@3.25笔 | tau=0.80: 75.84%@3.61笔 | tau=0.90: 78.34%@4.05笔 (T=1.05)
+  [Coord Transformer (50ep)    ] Full=80.73% | tau=0.70: 72.71%@3.14笔 | tau=0.80: 76.03%@3.50笔 | tau=0.90: 78.83%@3.94笔 (T=1.08)
+
+================ PART 2: MULTI-PARADIGM FUSION LADDER (FIXED-CONFIDENCE + STOPPER ENSEMBLE) ================
+  [Pure-Seq 2M (Coord + 1D-TCN)          ] Full=81.60% | tau=0.70: 74.83%@3.27笔 | tau=0.80: 77.83%@3.63笔 | tau=0.90: 80.24%@4.05笔 (T=1.03)
+  [Pure-Seq 3M (Coord + 1D-TCN + Stroke-GRU)] Full=81.94% | tau=0.70: 76.04%@3.39笔 | tau=0.80: 78.79%@3.76笔 | tau=0.90: 80.87%@4.17笔 (T=1.00)
+  [Pure-3M Gray (Coord + R18-Gray + ViT-Gray)] Full=82.67% | tau=0.70: 77.58%@3.50笔 | tau=0.80: 80.13%@3.86笔 | tau=0.90: 81.87%@4.25笔 (T=0.98)
+  [Pure-3M Temp3ch (Coord + R18-3ch + ViT-3ch)] Full=82.83% | tau=0.70: 77.63%@3.47笔 | tau=0.80: 80.19%@3.83笔 | tau=0.90: 81.99%@4.23笔 (T=0.98)
+
+================ STOPPER ENSEMBLE ON: Pure-3M Temp3ch (Coord + R18-3ch + ViT-3ch) (D=45) ================
+/root/miniconda3/envs/sim311/lib/python3.11/site-packages/torch/nn/modules/transformer.py:382: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  warnings.warn(
+  [Confidence        ] k2=50.90% | k3=66.31% (2.549) | k5=78.28% | @tau0.80_strokes(3.83): 80.19%
+  [Mori_Linear       ] k2=53.39% | k3=68.86% (2.561) | k5=79.16% | @tau0.80_strokes(3.84): 80.28%
+  [Wait_MLP          ] k2=56.25% | k3=70.85% (2.559) | k5=80.48% | @tau0.80_strokes(3.84): 81.62%
+  [Causal_GRU        ] k2=56.18% | k3=71.08% (2.562) | k5=80.61% | @tau0.80_strokes(3.84): 81.68%
+  [Causal_LSTM       ] k2=56.30% | k3=71.09% (2.560) | k5=80.58% | @tau0.80_strokes(3.84): 81.67%
+  [Causal_TCN        ] k2=56.17% | k3=71.04% (2.560) | k5=80.51% | @tau0.80_strokes(3.84): 81.59%
+  [Causal_Transformer] k2=56.27% | k3=71.04% (2.562) | k5=80.56% | @tau0.80_strokes(3.84): 81.67%
+  [Causal_GRU_2step  ] k2=56.04% | k3=71.08% (2.562) | k5=80.62% | @tau0.80_strokes(3.84): 81.71%
+  [StopEns_RNN       ] k2=56.27% | k3=71.08% (2.561) | k5=80.60% | @tau0.80_strokes(3.84): 81.67%
+  [StopEns_Temp4     ] k2=56.30% | k3=71.08% (2.561) | k5=80.62% | @tau0.80_strokes(3.84): 81.68%
+  [StopEns_All6      ] k2=56.32% | k3=71.06% (2.561) | k5=80.62% | @tau0.80_strokes(3.84): 81.68%
+  [Pure-5M Spatio-Temporal (5 Paradigms) ] Full=83.33% | tau=0.70: 78.52%@3.52笔 | tau=0.80: 80.97%@3.89笔 | tau=0.90: 82.64%@4.29笔 (T=0.95)
+
+================ STOPPER ENSEMBLE ON: Pure-5M Spatio-Temporal (5 Paradigms) (D=55) ================
+  [Confidence        ] k2=51.12% | k3=66.71% (2.543) | k5=78.66% | @tau0.80_strokes(3.89): 80.97%
+  [Mori_Linear       ] k2=54.04% | k3=69.45% (2.562) | k5=79.70% | @tau0.80_strokes(3.90): 81.08%
+  [Wait_MLP          ] k2=57.01% | k3=71.63% (2.564) | k5=81.10% | @tau0.80_strokes(3.89): 82.31%
+  [Causal_GRU        ] k2=56.99% | k3=71.74% (2.563) | k5=81.17% | @tau0.80_strokes(3.90): 82.39%
+  [Causal_LSTM       ] k2=57.06% | k3=71.72% (2.562) | k5=81.19% | @tau0.80_strokes(3.90): 82.39%
+  [Causal_TCN        ] k2=56.98% | k3=71.74% (2.562) | k5=81.07% | @tau0.80_strokes(3.91): 82.32%
+  [Causal_Transformer] k2=56.95% | k3=71.79% (2.563) | k5=81.19% | @tau0.80_strokes(3.90): 82.37%
+  [Causal_GRU_2step  ] k2=56.72% | k3=71.67% (2.563) | k5=81.20% | @tau0.80_strokes(3.89): 82.41%
+  [StopEns_RNN       ] k2=56.99% | k3=71.76% (2.562) | k5=81.18% | @tau0.80_strokes(3.90): 82.39%
+  [StopEns_Temp4     ] k2=57.00% | k3=71.80% (2.563) | k5=81.20% | @tau0.80_strokes(3.90): 82.41%
+  [StopEns_All6      ] k2=57.03% | k3=71.77% (2.562) | k5=81.19% | @tau0.80_strokes(3.90): 82.42%
+  [Pure-8M Early Master (8 Paradigms)    ] Full=83.46% | tau=0.70: 79.09%@3.61笔 | tau=0.80: 81.37%@3.97笔 | tau=0.90: 82.90%@4.36笔 (T=0.93)
+
+================ STOPPER ENSEMBLE ON: Pure-8M Early Master (8 Paradigms) (D=55) ================
+  [Confidence        ] k2=50.83% | k3=66.50% (2.547) | k5=78.70% | @tau0.80_strokes(3.97): 81.37%
+  [Mori_Linear       ] k2=53.85% | k3=69.37% (2.562) | k5=79.72% | @tau0.80_strokes(3.99): 81.46%
+  [Wait_MLP          ] k2=56.77% | k3=71.61% (2.563) | k5=81.25% | @tau0.80_strokes(3.97): 82.67%
+  [Causal_GRU        ] k2=56.90% | k3=71.77% (2.567) | k5=81.31% | @tau0.80_strokes(3.97): 82.73%
+  [Causal_LSTM       ] k2=56.94% | k3=71.72% (2.562) | k5=81.32% | @tau0.80_strokes(3.97): 82.73%
+  [Causal_TCN        ] k2=57.00% | k3=71.74% (2.564) | k5=81.25% | @tau0.80_strokes(3.98): 82.67%
+  [Causal_Transformer] k2=56.93% | k3=71.73% (2.562) | k5=81.29% | @tau0.80_strokes(3.97): 82.70%
+  [Causal_GRU_2step  ] k2=56.70% | k3=71.71% (2.566) | k5=81.34% | @tau0.80_strokes(3.97): 82.75%
+  [StopEns_RNN       ] k2=57.00% | k3=71.80% (2.565) | k5=81.31% | @tau0.80_strokes(3.97): 82.73%
+  [StopEns_Temp4     ] k2=56.99% | k3=71.79% (2.563) | k5=81.33% | @tau0.80_strokes(3.98): 82.73%
+  [StopEns_All6      ] k2=56.91% | k3=71.77% (2.563) | k5=81.33% | @tau0.80_strokes(3.97): 82.73%
+
+================ STOPPER ENSEMBLE ON: Coord Transformer (50ep) (D=25) ================
+  [Confidence        ] k2=49.69% | k3=64.99% (2.560) | k5=76.44% | @tau0.80_strokes(3.50): 76.03%
+  [Mori_Linear       ] k2=52.36% | k3=66.83% (2.565) | k5=76.26% | @tau0.80_strokes(3.52): 75.99%
+  [Wait_MLP          ] k2=54.47% | k3=68.55% (2.560) | k5=78.11% | @tau0.80_strokes(3.51): 77.83%
+  [Causal_GRU        ] k2=54.57% | k3=68.76% (2.562) | k5=78.18% | @tau0.80_strokes(3.51): 77.94%
+  [Causal_LSTM       ] k2=54.61% | k3=68.79% (2.564) | k5=78.20% | @tau0.80_strokes(3.51): 77.94%
+  [Causal_TCN        ] k2=54.64% | k3=68.69% (2.560) | k5=78.17% | @tau0.80_strokes(3.51): 77.90%
+  [Causal_Transformer] k2=54.46% | k3=68.69% (2.559) | k5=78.19% | @tau0.80_strokes(3.51): 77.94%
+  [Causal_GRU_2step  ] k2=54.46% | k3=68.69% (2.560) | k5=78.16% | @tau0.80_strokes(3.51): 77.90%
+  [StopEns_RNN       ] k2=54.59% | k3=68.76% (2.563) | k5=78.21% | @tau0.80_strokes(3.50): 77.92%
+  [StopEns_Temp4     ] k2=54.58% | k3=68.75% (2.562) | k5=78.22% | @tau0.80_strokes(3.51): 77.98%
+  [StopEns_All6      ] k2=54.57% | k3=68.77% (2.563) | k5=78.21% | @tau0.80_strokes(3.51): 77.96%
+
+================ STOPPER ENSEMBLE ON: 1D-TCN (50ep Combo) (D=25) ================

@@ -1,8 +1,25 @@
 # CS182 · Quick, Draw! Recognition from Early Strokes (345 Classes)
 
+<!-- qd55-start -->
+## 2026-12-31 当前成绩
+
+**完整图分类主结果为 85.5256% Top-1、98.0995% Top-5（88,519 / 103,500 张答对）。** QD55 的 `fusion_base/score_mlp` 使用通用图像预训练和课程数据，未使用外部 QuickDraw 权重。85.39% 是第一阶段 `cross_mlp` 的成绩。外部草图预训练参考 88.11% 单列。
+
+| 评测条件 | 当前可引用结果 |
+|---|---|
+| 只用课程权重，已知画完 | QD48 course · 84.84% |
+| 通用视觉预训练，已知画完 | **QD55 score_mlp · 85.53%** |
+| 纯课程 Pure-8M，温度校准，首次达到 80% | 81.37% · 平均 3.97 笔 |
+| 同一 Pure-8M，匹配平均笔数 | 两步 GRU 82.75%，StopEns RNN 82.73% · 约 3.97 笔 |
+
+[完整成绩与证据索引](course345/docs/RESULTS.md) · [最佳配置与测试结果](course345/outputs/qd55/fusion_base/result.json) · [机器可读入口](course345/outputs/qd55/latest.json) · [方法与运行条件](course345/docs/qd55.md)
+
+仅需 NumPy，运行 `python course345/study/qd55_verify.py` 可从匿名逐图记录复核。通用 ViT 两组训练尚未完成，不计入以上主结果。以下按原有轮次保留历史资料。
+<!-- qd55-end -->
+
 > **上海科技大学 CS182 Introduction to Machine Learning (Fall 2026) — Problem #1 组内协作与成果交接仓库**
 >
-> 本仓库汇集了 **345 类官方数据（690,000 张草图，全程零外部预训练权重）** 上的全部实验代码、冻结评测结果、科研图表、交互汇报 HTML、通俗讲稿以及 **10 页 100% 原生可编辑矢量 Pre PPT**，供全组共同完善课堂展示（Presentation）与最终 5 页报告（Report）。
+> 本仓库汇集了 **345 类官方数据（690,000 张草图，按预训练来源分开评测）** 上的全部实验代码、冻结评测结果、科研图表、交互汇报 HTML、通俗讲稿以及 **10 页 100% 原生可编辑矢量 Pre PPT**，供全组共同完善课堂展示（Presentation）与最终 5 页报告（Report）。
 
 ---
 
@@ -10,7 +27,7 @@
 
 | 用途 | 文件路径 | 说明 |
 |---|---|---|
-| **🔥 最新主线纠偏与时序早停总报告（最先读）** | [`course345/docs/temporal51_report.md`](course345/docs/temporal51_report.md) | 回归纯课程 345 类零外部预训练：**固定置信度主评价标准（含温度校准）**、`128px 3 通道时序笔序 ResNet-18`、`1D-TCN`、`2-Layer LSTM`、`笔画增量 GRU`、`Causal_GRU/LSTM/TCN/Transformer` 真时序停手家族与**早停策略多架构融合（`StopEns`）** |
+| **早期时序模型与早停报告（历史版本）** | [`course345/docs/temporal51_report.md`](course345/docs/temporal51_report.md) | 回归纯课程 345 类零外部预训练：**固定置信度主评价标准（含温度校准）**、`128px 3 通道时序笔序 ResNet-18`、`1D-TCN`、`2-Layer LSTM`、`笔画增量 GRU`、`Causal_GRU/LSTM/TCN/Transformer` 真时序停手家族与**早停策略多架构融合（`StopEns`）** |
 | **双代理零重复协作分工说明** | [`course345/docs/ANTIGRAVITY_CODEX_SYNC.md`](course345/docs/ANTIGRAVITY_CODEX_SYNC.md) | 明确 Antigravity 与 Codex 互不重叠的目录、实验边界与统一固定置信度指标口径 |
 | **原题必交图：345 类早猜难度 & 真实案例** | [`fig5`](course345/outputs/temporal51/fig5_class_early_difficulty.png) · [`fig6`](course345/outputs/temporal51/fig6_early_prediction_cases.png) | Top-15 易/难早猜类别与混淆对 + 6 组真实测试草图逐笔演进（有效早猜 vs 置信度早错/等待救回） |
 | **课堂 Pre 矢量 PPT（可直接编辑）** | [`presentation/CS182-QuickDraw-345-Pre.pptx`](presentation/CS182-QuickDraw-345-Pre.pptx) | **11 页**极简学术风格（100% PowerPoint 原生可编辑矢量，后续随 Wave-2 完训继续刷新） |
@@ -19,7 +36,7 @@
 
 ---
 
-## 1.5 最新主线纠偏核心突破（`temporal51` · 全部纯课程零外部预训练，103,500 冻结测试集）
+## 1.5 第一轮时序模型实验（`temporal51` · 全部纯课程零外部预训练，103,500 冻结测试集）
 
 - **128px 3 通道时序笔序 `ResNet-18`（累计轮廓 + 相对笔序渐变 + 最新一笔高亮）**：严格单变量相对纯灰度 `r18_combo` 完整图 **`79.66% (+0.53 pp)`**、前 3 笔 **`63.13% (+0.72 pp)`**；在固定置信度 `τ=0.80` 且校准温度完全一致（`T=1.05`）下实现**停笔更早（`3.61` vs `3.65` 笔）+ 成功率更高（`75.84%` vs `75.38%`）**双赢！
 - **补齐纯时序坐标分类家族（24 轮从零）**：**`1D-TCN`（`79.02%` / `k3 62.24%` / `±8 偏滑 49.72%`）**、**`2-Layer Causal-LSTM`（`78.35%` / `k3 61.43%`）**、**`Stroke-Level Causal-GRU`（`77.48%` / `k3 60.78%`）**全部在 `k3` 击败同轮 `2-Layer GRU (60.20%)`；零视觉纯坐标 3M 融合（`Coord + 1D-TCN + Stroke-GRU`）达 **`81.84%`**（`τ=0.80`: `78.74% @ 3.78 笔`，完美校准 `T=1.00`）。
@@ -27,7 +44,7 @@
 
 ---
 
-## 2. 核心实验成果总览（103,500 张官方冻结测试集，零外部预训练）
+## 2. 历史实验汇总（含纯课程与通用预训练对照）
 
 ### 2.1 四大模型家族与纯课程升级帕累托前沿
 

@@ -1,5 +1,22 @@
 # CS182 · Quick, Draw! Recognition from Early Strokes
 
+<!-- qd55-start -->
+## 2026-12-31 当前成绩
+
+**完整图分类主结果为 85.5256% Top-1、98.0995% Top-5（88,519 / 103,500 张答对）。** QD55 的 `fusion_base/score_mlp` 使用通用图像预训练和课程数据，未使用外部 QuickDraw 权重。85.39% 是第一阶段 `cross_mlp` 的成绩。外部草图预训练参考 88.11% 单列。
+
+| 评测条件 | 当前可引用结果 |
+|---|---|
+| 只用课程权重，已知画完 | QD48 course · 84.84% |
+| 通用视觉预训练，已知画完 | **QD55 score_mlp · 85.53%** |
+| 纯课程 Pure-8M，温度校准，首次达到 80% | 81.37% · 平均 3.97 笔 |
+| 同一 Pure-8M，匹配平均笔数 | 两步 GRU 82.75%，StopEns RNN 82.73% · 约 3.97 笔 |
+
+[完整成绩与证据索引](docs/RESULTS.md) · [最佳配置与测试结果](outputs/qd55/fusion_base/result.json) · [机器可读入口](outputs/qd55/latest.json) · [方法与运行条件](docs/qd55.md)
+
+仅需 NumPy，运行 `python study/qd55_verify.py` 可从匿名逐图记录复核。通用 ViT 两组训练尚未完成，不计入以上主结果。以下按原有轮次保留历史资料。
+<!-- qd55-end -->
+
 **2026-12-30 逐笔识别对照**　[坐标 Transformer 与 ResNet-18 的 A–F 训练设置](docs/af52.md) · [校准后 80% 停止的进度与结果](outputs/af52/进度与结果.md)。新实验与旧 50 轮流程核验分开列出。
 
 上海科技大学 CS182 Introduction to Machine Learning，2026 秋季课程项目 Problem #1。每次揭示一笔，系统决定继续观察或立即预测类别。我们比较不同笔画预算下的识别准确率、提前停止节省的笔画数，以及容易混淆的类别和典型误判。
@@ -93,7 +110,7 @@ python scripts/run_benchmark.py --model random --scale debug --split val --seed 
 | [tests/](tests/) | 数据处理、模型、评测协议和 Runner 回归测试 |
 | [configs/](configs/) | 训练参数与[项目参数模板](configs/default.yaml)。Runner 的 `--config` 只接受已有实验生成的 `config.json` |
 | [src/policies/](src/policies/README.md) | 可与任意已注册分类器组合的停止策略 |
-| [notebooks/](notebooks/) | 探索性分析的预留目录 |
+| `notebooks/` | 探索性分析的预留目录 |
 | [docs/progress_log.md](docs/progress_log.md) | 实验记录与组员分工 |
 
 原始数据、划分索引、权重、预测缓存、实验输出和个人配置请留在本地。自定义模型依赖由接入者说明。

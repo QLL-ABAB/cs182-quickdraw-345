@@ -8,5 +8,155 @@
     "signature": "bf378afc059bca082b189228a24f58acd5de40d358dbb526a013b4c49e0c8bd7",
     "full": 297225,
     "mean": 3.7709565217391305
+  },
+  {
+    "epoch": 2,
+    "views": 483000,
+    "steps": 1725,
+    "loss": 2.541749482401656,
+    "seconds": 221.41090083122253,
+    "signature": "5ee557461eeffc6dd5945bc6913dc598f9e4802dca6607dc53d486b20e3df848",
+    "full": 297051,
+    "mean": 3.773335403726708
+  },
+  {
+    "epoch": 3,
+    "views": 483000,
+    "steps": 1725,
+    "loss": 2.2316951345755696,
+    "seconds": 224.67325592041016,
+    "signature": "a6c0b23e256f73df5ef41c0d652df95600ef6fd2951b72ea8f9ffce09e5859ac",
+    "full": 296398,
+    "mean": 3.764455486542443
+  },
+  {
+    "epoch": 4,
+    "views": 483000,
+    "steps": 1725,
+    "loss": 2.0933491200828156,
+    "seconds": 226.53938794136047,
+    "signature": "9a0d97b9d4810a65cd378b2f2858fb5552be8264c99625fe82108c8ffaf7c9b4",
+    "full": 296708,
+    "mean": 3.7682111801242235
+  },
+  {
+    "epoch": 5,
+    "views": 483000,
+    "steps": 1725,
+    "loss": 2.0061469979296067,
+    "seconds": 207.60625553131104,
+    "signature": "ba762b08bde365712d31d08e5deb034c61a76d7f8d39ba529c98d7d40603e706",
+    "full": 296927,
+    "mean": 3.768904761904762
+  },
+  {
+    "epoch": 6,
+    "views": 483000,
+    "steps": 1725,
+    "loss": 1.9367696687370601,
+    "seconds": 169.85570335388184,
+    "signature": "e8125b3a727ba16570b481aa0dff79f8c3c730005a8bfce7f8aba3e2a1832b60",
+    "full": 296944,
+    "mean": 3.7700103519668735
+  },
+  {
+    "epoch": 7,
+    "views": 483000,
+    "steps": 1725,
+    "loss": 1.882955615942029,
+    "seconds": 180.31529903411865,
+    "signature": "73d1fadf6c0088101f8ecf510be5f02a1658472e4585de0d8e2139d660dbf38a",
+    "full": 296515,
+    "mean": 3.76712215320911
+  },
+  {
+    "epoch": 8,
+    "views": 483000,
+    "steps": 1725,
+    "loss": 1.8317158385093169,
+    "seconds": 227.9377956390381,
+    "signature": "6020b582b7a82c0bbe37856cdf0694127022f878ab642368ba31c4e84d1c96b7",
+    "full": 296519,
+    "mean": 3.769581780538302
+  },
+  {
+    "epoch": 9,
+    "views": 483000,
+    "steps": 1725,
+    "loss": 1.7832025103519669,
+    "seconds": 232.39196610450745,
+    "signature": "c58b1aafe3c0a5106435b6b4b8d956c12d7d2766c39b0d8ac6066920e1755fab",
+    "full": 296342,
+    "mean": 3.7645507246376813
+  },
+  {
+    "epoch": 10,
+    "views": 483000,
+    "steps": 1725,
+    "loss": 1.7395701345755694,
+    "seconds": 186.17896008491516,
+    "signature": "ca8d9eeb4716cc0b4c1eff8874f1245874621177d82c302f43ad1fb0f0048e0c",
+    "full": 296345,
+    "mean": 3.764712215320911
+  },
+  {
+    "epoch": 11,
+    "views": 483000,
+    "steps": 1725,
+    "loss": 1.6968015010351967,
+    "seconds": 205.51387810707092,
+    "signature": "cbfc94f2cefe15cbb539fb1fac59422406c8b775868a5b0d3493d307d7dcad1a",
+    "full": 296538,
+    "mean": 3.767935817805383
+  },
+  {
+    "epoch": 12,
+    "views": 483000,
+    "steps": 1725,
+    "loss": 1.6615733695652173,
+    "seconds": 224.8028953075409,
+    "signature": "c147607a0152bf093a49041f889c12c68022dbf7428b0ce1f4ffa217604343c2",
+    "full": 296893,
+    "mean": 3.76927950310559
+  },
+  {
+    "epoch": 13,
+    "views": 483000,
+    "steps": 1725,
+    "loss": 1.628713897515528,
+    "seconds": 228.97983598709106,
+    "signature": "3b496ce5cb129a2cf684d04748f83fd35ce1dd6deb3c9ec35e56b9ff21d8742b",
+    "full": 296338,
+    "mean": 3.7665465838509316
+  },
+  {
+    "epoch": 14,
+    "views": 483000,
+    "steps": 1725,
+    "loss": 1.601218814699793,
+    "seconds": 226.1569697856903,
+    "signature": "5d58ea8366655bc21bfc7a795ff0f657ee45818769e199380189c84d405352f7",
+    "full": 296302,
+    "mean": 3.765567287784679
+  },
+  {
+    "epoch": 15,
+    "views": 483000,
+    "steps": 1725,
+    "loss": 1.5806733954451346,
+    "seconds": 228.3428990840912,
+    "signature": "89225d845039ad727b4dd630ff79f0ab6cff094e26fbb5d5f96274dd13afc5ac",
+    "full": 296776,
+    "mean": 3.7633457556935817
+  },
+  {
+    "epoch": 16,
+    "views": 483000,
+    "steps": 1725,
+    "loss": 1.5729134316770186,
+    "seconds": 228.38815021514893,
+    "signature": "85b4c4b07e5966f4f9b6f867d2a3646e235f473607db45254b8c31fce48ee849",
+    "full": 296307,
+    "mean": 3.7644658385093166
   }
 ]

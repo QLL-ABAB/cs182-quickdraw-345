@@ -1,5 +1,9 @@
 # CS182 Quick, Draw! 345 类完整实验整合总报告（`drift32` 通用轨迹预处理 × `Round 30–49` 决策与系统深化）
 
+<!-- qd55-start -->
+> **2026-12-31**　[当前结果索引](RESULTS.md) · [QD55 最终评分](../outputs/qd55/fusion_base/result.json)。完整图分类 **85.5256%**。第一阶段的 85.39% 和逐笔早停成绩分别保留。 本文记录较早轮次。Pure-8M 后续运行在 80% 温度校准门槛下为 81.37% / 3.97 笔。匹配成本时，82.75% 来自两步 GRU，StopEns RNN 为 82.73%。
+<!-- qd55-end -->
+
 > **最新主线纠偏入口（`temporal51` · 2026-12-30 下午新增）**：我们已将项目主线彻底纠偏回归 **纯课程 345 类零外部预训练的逐笔时序早猜与早停策略**，补齐了 `1D-TCN`、`2-Layer Causal-LSTM`、`Stroke Causal-GRU`、`128px 3 通道时序笔序 ResNet-18`、`Causal_GRU/LSTM/TCN/Transformer` 真时序停止器家族、**早停策略多架构融合（`StopEns`）**、**固定置信度主评价标准（含温度校准）**及原题必交的 345 类难度图与真实早猜/早错案例图，详见 [**`temporal51_report.md`**](temporal51_report.md) 及协作边界 [**`ANTIGRAVITY_CODEX_SYNC.md`**](ANTIGRAVITY_CODEX_SYNC.md)。
 
 > **报告定位**：本文汇总本项目在官方 **345 类 690,000 张草图（483,000 训练 / 103,500 验证 / 103,500 测试，511,602 测试前缀）** 上两条并行推进、高度互补的完整实验线：

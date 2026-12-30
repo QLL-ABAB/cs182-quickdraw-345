@@ -81,3 +81,43 @@
 2026-12-30 15:20:18 done transformer A 1
 2026-12-30 15:20:18 load 98 12279 13.5 [98]
 2026-12-30 15:20:18 start resnet18 A 1
+2026-12-30 16:00:53 done resnet18 A 1
+2026-12-30 16:00:53 load 100 8931 13.42 [100]
+2026-12-30 16:00:53 start transformer C 1
+2026-12-30 16:05:41 done transformer C 1
+2026-12-30 16:05:41 load 98 8931 13.38 [98]
+2026-12-30 16:05:41 start resnet18 C 1
+2026-12-30 16:32:15 done resnet18 C 1
+2026-12-30 16:32:15 load 97 5607 13.38 [97]
+2026-12-30 16:32:15 start transformer F 1
+2026-12-30 16:36:02 done transformer F 1
+2026-12-30 16:36:02 load 95 6573 13.38 [95]
+2026-12-30 16:36:02 start resnet18 F 1
+2026-12-30 17:00:33 done resnet18 F 1
+2026-12-30 17:00:34 load 99 4835 13.37 [99]
+2026-12-30 17:00:34 start transformer D 1
+2026-12-30 17:04:09 done transformer D 1
+2026-12-30 17:04:09 load 98 4835 13.37 [98]
+2026-12-30 17:04:09 start resnet18 D 1
+2026-12-30 17:30:28 done resnet18 D 1
+2026-12-30 17:30:28 load 100 6475 13.37 [100]
+2026-12-30 17:30:28 start transformer E 1
+2026-12-30 17:33:54 done transformer E 1
+2026-12-30 17:33:54 load 99 6475 13.37 [99]
+2026-12-30 17:33:54 start resnet18 E 1
+2026-12-30 18:01:35 done resnet18 E 1
+2026-12-30 18:01:35 load 98 14179 13.37 [98]
+2026-12-30 18:01:35 start transformer B 16
+2026-12-30 18:55:17 done transformer B 16
+2026-12-30 18:55:17 load 97 7553 13.29 [97]
+2026-12-30 18:55:17 start transformer B val
+2026-12-30 18:55:35 done transformer B val
+2026-12-30 18:55:35 start transformer B freeze
+2026-12-30 18:55:43 done transformer B freeze
+2026-12-30 18:55:43 load 98 7553 13.27 [98]
+2026-12-30 18:55:43 start transformer B test
+2026-12-30 18:56:00 done transformer B test
+2026-12-30 18:56:00 start transformer B score
+2026-12-30 18:56:02 done transformer B score
+2026-12-30 18:56:02 load 99 7553 13.24 [99]
+2026-12-30 18:56:02 start resnet18 B 16

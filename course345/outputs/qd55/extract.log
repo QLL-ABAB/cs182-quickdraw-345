@@ -1,0 +1,7 @@
+replay ['ids', 'y', 'n', 'plus', 'clean_base', 'all', 'mean39', 'course_mean', 'course_route', 'course_rich', 'course', 'transfer_mean', 'transfer_route', 'transfer_rich', 'transfer', 'neither_mean', 'neither_route', 'neither_rich', 'neither', 'no_sx_mean', 'no_sx_route', 'no_sx_rich', 'no_sx', 'no_hybrid_mean', 'no_hybrid_route', 'no_hybrid_rich', 'no_hybrid'] (34500,) (34500, 5)
+val ours_coord 34500 1.9823567867279053 seconds
+val ours_convnext 34500 10.711164712905884 seconds
+val ours_r50 34500 9.271912813186646 seconds
+val vanilla_r50 34500 9.176010608673096 seconds
+val ours_convnext_zoom 34500 15.74208116531372 seconds
+val ours_r50_zoom 34500 13.368474245071411 seconds

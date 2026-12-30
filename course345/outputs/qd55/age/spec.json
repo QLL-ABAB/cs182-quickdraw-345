@@ -1,0 +1,15 @@
+{
+  "encoder": "dinov2_vits14",
+  "init": "b938bf1bc15cd2ec0feacfe3a1bb553fe8ea9ca46a7e1d8d00217f29aef60cd9",
+  "code": "d84150d5bcf0ca1644c422abaa6c655b8793bd6163373f122230282b0e918201",
+  "mode": "age",
+  "batch": 224,
+  "epochs": 8,
+  "seed": 5503,
+  "renderer": "264477c3b801c01389486fe41c7d2027e5e98ea4e195c74d87e3c13efa576857",
+  "lr": [
+    8e-05,
+    0.0015
+  ],
+  "side": 140
+}

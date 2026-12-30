@@ -1,0 +1,6 @@
+# Results and configuration locks are hashed byte-for-byte on Linux.
+course345/outputs/qd55/**/*.json text eol=lf
+course345/outputs/qd55/*.sh text eol=lf
+course345/outputs/qd55/audit.npz binary
+course345/study/qd55*.py text eol=lf
+course345/study/qd55_dependencies/**/*.py text eol=lf

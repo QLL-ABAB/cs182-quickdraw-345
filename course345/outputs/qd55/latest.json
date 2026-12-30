@@ -1,0 +1,44 @@
+{
+  "as_of": "2026-12-31",
+  "task": "course345 complete drawing classification, not early stopping",
+  "full_image": {
+    "source": "fusion_base/result.json",
+    "selected": "score_mlp",
+    "n": 103500,
+    "top1_correct": 88519,
+    "top5_correct": 101533,
+    "general_visual_pretraining": true,
+    "external_quickdraw_weights": false
+  },
+  "rank_only": {
+    "source": "result.json",
+    "selected": "cross_mlp",
+    "top1_correct": 88375
+  },
+  "scratch_full": {
+    "source": "qd48/test_report.json",
+    "model": "course",
+    "top1_correct": 87812
+  },
+  "external_reference": {
+    "source": "reference/Base_combined_test.json",
+    "model": "combined_1400_4901",
+    "top1_correct": 91199,
+    "external_quickdraw_weights": true
+  },
+  "online": {
+    "source": "../temporal51/stop_ensemble_final.log",
+    "model": "Pure-8M",
+    "temperature": 0.93,
+    "threshold": 0.8,
+    "mean_strokes_rounded": 3.97,
+    "accuracy_percent_rounded": 81.37,
+    "StopEns_RNN_matched_accuracy_percent": 82.73,
+    "Causal_GRU_2step_matched_accuracy_percent": 82.75
+  },
+  "pending": [
+    "fusion_age",
+    "fusion_both"
+  ],
+  "audit_sha256": "e8a97468526ff72fd5b9f5db7c08cd3df9267aec2674d3013b746c22098f8055"
+}
