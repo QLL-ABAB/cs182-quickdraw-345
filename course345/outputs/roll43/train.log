@@ -1,0 +1,23 @@
+causal check 2649 843
+42 rollout mean steps 1.8473811780142877 2.0025331681003062
+73 rollout mean steps 1.8015836856684648 2.030024420469456
+91 rollout mean steps 1.819379647178889 1.9923458230062692
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "~/cs182_work/study/roll43.py", line 97, in <module>
+    torch.set_num_threads(2);main()
+                             ^^^^^^
+  File "~/cs182_work/study/roll43.py", line 78, in main
+    settings,stats=evaluate(cal,models,'cal')
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/cs182_work/study/roll43.py", line 63, in evaluate
+    if params is None:assert abs(t.mean()-np.minimum(r.n,k).mean())<.005
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+causal check 2649 843
+mismatch unit_91_2 -0.28700029373168945 1.848737060041408 1.8544513457556935 -0.6563263535499573 0.059145327657461166
+causal check 2649 843
+mismatch unit_91_2 -0.28700029373168945 1.848737060041408 1.8544513457556935 -0.6563263535499573 0.059145327657461166
+locked {2: 'two', 3: 'ratio', 5: 'cheap'} {'both': 52601, 'future': 52672, 'cheap': 52510, 'dear': 52695, 'iter': 52685, 'mean': 52625, 'unit': 52620, 'ratio': 52723, 'free': 52583, 'two': 52658}
+done

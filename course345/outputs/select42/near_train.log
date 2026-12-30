@@ -1,0 +1,35 @@
+{"tag": "near", "epoch": 1, "step": 1, "of": 4313, "loss": 1.3052894047328405, "elapsed": 0.631190299987793, "peak_MB": 3284}
+{"tag": "near", "epoch": 1, "step": 50, "of": 4313, "loss": 1.1589439174107143, "elapsed": 3.497718095779419, "peak_MB": 3479}
+{"tag": "near", "epoch": 1, "step": 600, "of": 4313, "loss": 1.213444591703869, "elapsed": 35.43960380554199, "peak_MB": 3479}
+{"tag": "near", "epoch": 1, "step": 1200, "of": 4313, "loss": 1.2192201450892857, "elapsed": 70.26899433135986, "peak_MB": 3479}
+{"tag": "near", "epoch": 1, "step": 1800, "of": 4313, "loss": 1.224831271701389, "elapsed": 105.11753559112549, "peak_MB": 3479}
+{"tag": "near", "epoch": 1, "step": 2400, "of": 4313, "loss": 1.2283728608630953, "elapsed": 152.9968774318695, "peak_MB": 3479}
+{"tag": "near", "epoch": 1, "step": 3000, "of": 4313, "loss": 1.2311941964285715, "elapsed": 205.89879512786865, "peak_MB": 3479}
+{"tag": "near", "epoch": 1, "step": 3600, "of": 4313, "loss": 1.233719463045635, "elapsed": 257.27287316322327, "peak_MB": 3479}
+{"tag": "near", "epoch": 1, "step": 4200, "of": 4313, "loss": 1.2337970344387754, "elapsed": 306.595840215683, "peak_MB": 3479}
+{"epoch": 1, "n": 483000, "views": 966000, "seconds": 314.7697334289551, "loss": 1.233988742236025, "flips": 9739, "signature": "153509a372ace9b6ea7353eda5107f74bcdfa5b90491b0c13d777794d8f34820", "k3": 0.6477294685990338, "full": 0.802512077294686}
+{"tag": "near", "epoch": 2, "step": 1, "of": 4313, "loss": 1.1629787172589983, "elapsed": 0.11774015426635742, "peak_MB": 3479}
+{"tag": "near", "epoch": 2, "step": 50, "of": 4313, "loss": 1.1881535121372768, "elapsed": 4.275418996810913, "peak_MB": 3479}
+{"tag": "near", "epoch": 2, "step": 600, "of": 4313, "loss": 1.1803609793526786, "elapsed": 44.75307011604309, "peak_MB": 3479}
+{"tag": "near", "epoch": 2, "step": 1200, "of": 4313, "loss": 1.1865071614583333, "elapsed": 82.01912784576416, "peak_MB": 3479}
+{"tag": "near", "epoch": 2, "step": 1800, "of": 4313, "loss": 1.1864732917906746, "elapsed": 128.72110748291016, "peak_MB": 3479}
+{"tag": "near", "epoch": 2, "step": 2400, "of": 4313, "loss": 1.1864496140252976, "elapsed": 160.92574000358582, "peak_MB": 3479}
+{"tag": "near", "epoch": 2, "step": 3000, "of": 4313, "loss": 1.186876209077381, "elapsed": 193.01696300506592, "peak_MB": 3479}
+{"tag": "near", "epoch": 2, "step": 3600, "of": 4313, "loss": 1.185302501860119, "elapsed": 226.24263381958008, "peak_MB": 3479}
+{"tag": "near", "epoch": 2, "step": 4200, "of": 4313, "loss": 1.184333413052721, "elapsed": 264.0073847770691, "peak_MB": 3479}
+{"epoch": 2, "n": 483000, "views": 966000, "seconds": 271.2102882862091, "loss": 1.1840909679089027, "flips": 9079, "signature": "5c34cafc1108ffe4b59ff28ead67b7805270c59b6a7570eecd389d516e4e756e", "k3": 0.6434782608695652, "full": 0.8020289855072463}
+{"tag": "near", "epoch": 3, "step": 1, "of": 4313, "loss": 1.2344537462506975, "elapsed": 0.09507298469543457, "peak_MB": 3479}
+{"tag": "near", "epoch": 3, "step": 50, "of": 4313, "loss": 1.1560814557756696, "elapsed": 3.266735076904297, "peak_MB": 3479}
+{"tag": "near", "epoch": 3, "step": 600, "of": 4313, "loss": 1.1436024693080358, "elapsed": 38.554537773132324, "peak_MB": 3479}
+{"tag": "near", "epoch": 3, "step": 1200, "of": 4313, "loss": 1.1428763253348215, "elapsed": 77.07629537582397, "peak_MB": 3479}
+{"tag": "near", "epoch": 3, "step": 1800, "of": 4313, "loss": 1.142096896701389, "elapsed": 115.64846062660217, "peak_MB": 3479}
+{"tag": "near", "epoch": 3, "step": 2400, "of": 4313, "loss": 1.1394473121279762, "elapsed": 154.1713104248047, "peak_MB": 3479}
+{"tag": "near", "epoch": 3, "step": 3000, "of": 4313, "loss": 1.1373286830357143, "elapsed": 192.7040786743164, "peak_MB": 3479}
+{"tag": "near", "epoch": 3, "step": 3600, "of": 4313, "loss": 1.1372236948164682, "elapsed": 231.22852039337158, "peak_MB": 3479}
+{"tag": "near", "epoch": 3, "step": 4200, "of": 4313, "loss": 1.136046981292517, "elapsed": 269.7597465515137, "peak_MB": 3479}
+{"epoch": 3, "n": 483000, "views": 966000, "seconds": 276.9715828895569, "loss": 1.1363079710144928, "flips": 8157, "signature": "6008c0cebfdffa931ec64b19ce6bac5471b63f3825dbf16f3ed5fd8d9da5ee1a", "k3": 0.6476328502415459, "full": 0.8052173913043478}
+{"split": "val", "step": 0}
+{"split": "val", "step": 500}
+{"split": "val", "step": 1000}
+{"split": "val", "step": 1500}
+{"split": "val", "step": 2000}

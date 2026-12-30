@@ -1,0 +1,10 @@
+{
+  "sha": "ed5d06baa6f1c44436fb327f865ba8d0164511b0f5e9c92b9320efb054b09fdb",
+  "script": "20430f974efee6fc0dbe0ecf195fc91e863450a68371107d2ac0b032050da69f",
+  "wait": "b109c21c65e4be00444b79e8bb487492b954d0225ddf8251fa26ee9d73586ec7",
+  "source": "0e6d8527aecb48016c2d92e7cec7ed1a580312c4125babb9c6622845c8bda05e",
+  "replay": "06091c0e5b7a17213c4d3a332e75c2e3920466be1e0ee6b0df12340dd2e9bd0a",
+  "seconds": 5.646639585494995,
+  "code": "20430f974efee6fc0dbe0ecf195fc91e863450a68371107d2ac0b032050da69f",
+  "primary": "Frozen plus at failed next-stroke request only, 3-stroke cost future, 3 seeds. No change at voluntary stops. Control same switch on fixed K if length strictly below K. Secondary explicit EOS. No threshold adjustment."
+}

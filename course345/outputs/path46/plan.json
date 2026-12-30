@@ -1,0 +1,7 @@
+{
+  "script": "2b514d358415c6e90c35b4a0430ac1bd22ec184a848776e3389f86fb4a03bd7b",
+  "sequence": "59d182348fc673b9d2261365c4326f6de1ca8de478fd61f2a05c29ec87aab018",
+  "data": "a7a95f4d743845f1c3574f52ce948575ab82c5185f3148f9ec1228997a6615fe",
+  "waiting": "d2225fbd4b180bb2619b8c914b5de305264a5154658307e1db3eca211dc6951c",
+  "primary": "Short vs long under 3_paired. Compare all edits on identical 10350 drawings. Report clean, fixed3, full, per-edit, all-nine, early and strokes. Repeat both orders. Cost-calibration and fixed threshold controls. Reused fourth group is diagnostic."
+}

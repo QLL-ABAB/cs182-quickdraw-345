@@ -1,0 +1,13 @@
+{
+  "arms": [
+    "random",
+    "near",
+    "hard"
+  ],
+  "old": [
+    "ce",
+    "monotone"
+  ],
+  "source": "75ac4ec934b6e45be2c4dfba3cc31187e3c2f4cc7b43a7fa8ab406798a370541",
+  "primary": "monotone vs random, near and hard. Within each batch match the number of active margin gradients of that model. Selection by full + confidence validation. Audit true counts and flip rates. Auxiliary scalar not comparable."
+}

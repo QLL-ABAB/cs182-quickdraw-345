@@ -1,0 +1,35 @@
+{"tag": "wrong", "epoch": 1, "step": 1, "of": 4313, "loss": 1.2902533667428153, "elapsed": 0.6085114479064941, "peak_MB": 3284}
+{"tag": "wrong", "epoch": 1, "step": 50, "of": 4313, "loss": 1.1324166434151786, "elapsed": 3.7472214698791504, "peak_MB": 3479}
+{"tag": "wrong", "epoch": 1, "step": 600, "of": 4313, "loss": 1.1877696010044643, "elapsed": 39.173583984375, "peak_MB": 3479}
+{"tag": "wrong", "epoch": 1, "step": 1200, "of": 4313, "loss": 1.193293922061012, "elapsed": 77.739577293396, "peak_MB": 3479}
+{"tag": "wrong", "epoch": 1, "step": 1800, "of": 4313, "loss": 1.1990962921626984, "elapsed": 116.30902194976807, "peak_MB": 3479}
+{"tag": "wrong", "epoch": 1, "step": 2400, "of": 4313, "loss": 1.2025906808035713, "elapsed": 154.85496044158936, "peak_MB": 3479}
+{"tag": "wrong", "epoch": 1, "step": 3000, "of": 4313, "loss": 1.2054565662202381, "elapsed": 193.38895797729492, "peak_MB": 3479}
+{"tag": "wrong", "epoch": 1, "step": 3600, "of": 4313, "loss": 1.2080383494543652, "elapsed": 231.9399230480194, "peak_MB": 3479}
+{"tag": "wrong", "epoch": 1, "step": 4200, "of": 4313, "loss": 1.20814346832483, "elapsed": 270.5216405391693, "peak_MB": 3479}
+{"epoch": 1, "n": 483000, "views": 966000, "seconds": 277.7944347858429, "loss": 1.2083310041407866, "flips": 9916, "signature": "153509a372ace9b6ea7353eda5107f74bcdfa5b90491b0c13d777794d8f34820", "k3": 0.6469565217391304, "full": 0.8010628019323671}
+{"tag": "wrong", "epoch": 2, "step": 1, "of": 4313, "loss": 1.134967531476702, "elapsed": 0.09266948699951172, "peak_MB": 3479}
+{"tag": "wrong", "epoch": 2, "step": 50, "of": 4313, "loss": 1.1613650076729911, "elapsed": 3.2567179203033447, "peak_MB": 3479}
+{"tag": "wrong", "epoch": 2, "step": 600, "of": 4313, "loss": 1.1525175548735118, "elapsed": 38.52475166320801, "peak_MB": 3479}
+{"tag": "wrong", "epoch": 2, "step": 1200, "of": 4313, "loss": 1.1594051106770833, "elapsed": 76.93945550918579, "peak_MB": 3479}
+{"tag": "wrong", "epoch": 2, "step": 1800, "of": 4313, "loss": 1.1596627759176588, "elapsed": 115.36229586601257, "peak_MB": 3479}
+{"tag": "wrong", "epoch": 2, "step": 2400, "of": 4313, "loss": 1.1592854817708333, "elapsed": 153.78988933563232, "peak_MB": 3479}
+{"tag": "wrong", "epoch": 2, "step": 3000, "of": 4313, "loss": 1.1595997023809523, "elapsed": 192.2222056388855, "peak_MB": 3479}
+{"tag": "wrong", "epoch": 2, "step": 3600, "of": 4313, "loss": 1.1580635385664682, "elapsed": 230.67877054214478, "peak_MB": 3479}
+{"tag": "wrong", "epoch": 2, "step": 4200, "of": 4313, "loss": 1.1571359481292518, "elapsed": 269.1936149597168, "peak_MB": 3479}
+{"epoch": 2, "n": 483000, "views": 966000, "seconds": 276.38447737693787, "loss": 1.1568955745341616, "flips": 9416, "signature": "5c34cafc1108ffe4b59ff28ead67b7805270c59b6a7570eecd389d516e4e756e", "k3": 0.6439613526570048, "full": 0.8028019323671498}
+{"tag": "wrong", "epoch": 3, "step": 1, "of": 4313, "loss": 1.1819633756365096, "elapsed": 0.0900416374206543, "peak_MB": 3479}
+{"tag": "wrong", "epoch": 3, "step": 50, "of": 4313, "loss": 1.1248377336774553, "elapsed": 3.25288462638855, "peak_MB": 3479}
+{"tag": "wrong", "epoch": 3, "step": 600, "of": 4313, "loss": 1.115979236421131, "elapsed": 38.51436257362366, "peak_MB": 3479}
+{"tag": "wrong", "epoch": 3, "step": 1200, "of": 4313, "loss": 1.1153743489583334, "elapsed": 76.92790102958679, "peak_MB": 3479}
+{"tag": "wrong", "epoch": 3, "step": 1800, "of": 4313, "loss": 1.114280056423611, "elapsed": 115.33407354354858, "peak_MB": 3479}
+{"tag": "wrong", "epoch": 3, "step": 2400, "of": 4313, "loss": 1.111715843563988, "elapsed": 153.7725269794464, "peak_MB": 3479}
+{"tag": "wrong", "epoch": 3, "step": 3000, "of": 4313, "loss": 1.1095170200892857, "elapsed": 192.15675258636475, "peak_MB": 3479}
+{"tag": "wrong", "epoch": 3, "step": 3600, "of": 4313, "loss": 1.1093714347718253, "elapsed": 230.58033156394958, "peak_MB": 3479}
+{"tag": "wrong", "epoch": 3, "step": 4200, "of": 4313, "loss": 1.1083698049532313, "elapsed": 269.0615186691284, "peak_MB": 3479}
+{"epoch": 3, "n": 483000, "views": 966000, "seconds": 276.2464632987976, "loss": 1.108620082815735, "flips": 8539, "signature": "6008c0cebfdffa931ec64b19ce6bac5471b63f3825dbf16f3ed5fd8d9da5ee1a", "k3": 0.6492753623188405, "full": 0.8052173913043478}
+{"split": "val", "step": 0}
+{"split": "val", "step": 500}
+{"split": "val", "step": 1000}
+{"split": "val", "step": 1500}
+{"split": "val", "step": 2000}

@@ -10,11 +10,11 @@
 
 | 用途 | 文件路径 | 说明 |
 |---|---|---|
-| **课堂 Pre 矢量 PPT（可直接编辑）** | [`presentation/CS182-QuickDraw-345-Pre.pptx`](presentation/CS182-QuickDraw-345-Pre.pptx) | **10 页**极简学术风格（总性能 → 方法 → 算法探索与 4 架构通用预处理 → Bonus 1/2 → 消融 → 研究发现与反例边界）；100% PowerPoint 原生矢量图表与形状 |
-| **交互式总览网页（浏览器打开）** | [`presentation/CS182-QuickDraw-345-进度汇报.html`](presentation/CS182-QuickDraw-345-进度汇报.html) | 6 页离线单文件交互汇报，含 13 阶梯切换柱状图、双机制轨迹预处理、Bonus 1/2 盲测防线与诚实边界 |
-| **零门槛通俗讲稿（推荐先读）** | [`presentation/CS182-QuickDraw-345-自读通俗讲稿.md`](presentation/CS182-QuickDraw-345-自读通俗讲稿.md) | 用大白话讲清全部模型、两类正交扰动、零视觉先验、RiskHead 机制与答辩速答 |
-| **深度实验总报告（含冷水四问与反例）** | [`course345/docs/drift32_report.md`](course345/docs/drift32_report.md) | 全量 99 份冻结 JSON 溯源表格、4 类异构架构验证、独立盲测防线与 `Where It Fails` 专节 |
-| **PPT 矢量生成脚本** | [`presentation/build_pre_pptx.py`](presentation/build_pre_pptx.py) | 如需批量改配色/数据后重新导出 PPTX，可直接改此脚本运行 |
+| **课堂 Pre 矢量 PPT（可直接编辑）** | [`presentation/CS182-QuickDraw-345-Pre.pptx`](presentation/CS182-QuickDraw-345-Pre.pptx) | **11 页**极简学术风格（含双线整合、4 架构通用预处理、Bonus 1/2 盲测、流式 EOF 条件级联、强基线审计与十大反例）；100% PowerPoint 原生矢量 |
+| **双线整合总报告（强烈推荐先读）** | [`course345/docs/unified_report.md`](course345/docs/unified_report.md) | 汇总 `drift32`（通用轨迹预处理/独立盲测）与 Codex `Round 30–49`（外部预训练对照/强线性基线/同节奏风险审计/EOF 级联），附冷水四问与十大反例 |
+| **交互式总览网页（浏览器打开）** | [`presentation/CS182-QuickDraw-345-进度汇报.html`](presentation/CS182-QuickDraw-345-进度汇报.html) | 6 页离线单文件交互汇报，含 13 阶梯切换柱状图、双轨数据与诚实反例 |
+| **零门槛通俗讲稿（答辩速查）** | [`presentation/CS182-QuickDraw-345-自读通俗讲稿.md`](presentation/CS182-QuickDraw-345-自读通俗讲稿.md) | 用大白话讲清全部模型、两轨口径区分与答辩高频追问 |
+| **两条原始深度记录** | [`course345/docs/drift32_report.md`](course345/docs/drift32_report.md) · [`course345/docs/持续实验.md`](course345/docs/持续实验.md) | 分别对应 99 份 `drift32` 冻结 JSON 溯源与 Round 30–49 逐轮因果/反事实审计 |
 
 ---
 
@@ -34,7 +34,10 @@
 | **单模型冠军 (0.80M)** | **`Coord Transformer (Combo)`** | 50 轮从零完整余弦 | **80.73%** *(+1.31 vs旧50ep)* | **64.26%** | `course345/outputs/drift32/tr50_scratch/` |
 | **纯课程升级 3M 融合** | `tr50 + r18 + vit` (4∶4∶2) | `new_smooth_3m` / `new_combo_3m` | **82.69%** / 82.67% *(Top-5 96.81%)* | **65.98%** / 65.78% | `course345/outputs/drift32/flagship_final/` |
 | **纯课程升级 4M (性价比拐点)** | 上述 3M + `tr50_static3x` (+0.80M) | 仅多 0.80M 参数 | **83.12%** *(Top-5 96.95%)* | **66.36%** | `course345/outputs/drift32/pareto_finale/` |
-| **纯课程 8M 全集成** | 8 纯课程异构模型（零外部预训练） | 序列+视觉+笔画全融合 | **83.36%** *(Top-5 **97.12%**)* | **66.53%** | `course345/outputs/drift32/pareto_finale/` |
+| **纯课程 8M 全集成（在线）** | 8 纯课程异构模型（零外部预训练） | 序列+视觉+笔画全融合 | **83.36%** *(Top-5 **97.12%**)* | **66.53%** | `course345/outputs/drift32/pareto_finale/` |
+| **纯课程终图专用（已知画完）** | 课程扩展融合 + 联合微调 (当前+上笔) | 仅限画完，绝不用于早停 | **84.46%** *(87,421张)* | — | `course345/outputs/round30/进度.md` |
+| **含 ImageNet 预训练（25 路在线）** | 25 路重加权 + 多步续看（无外部草图） | Track B 独立对照 | 83.25% | **67.81%** | `course345/outputs/round41/改答案还是改时刻.md` |
+| **含 ImageNet 预训练（终图专用）** | 23 路 (`85.06%`) / 39 目录 `plus` | Track B 仅限画完 | **85.30%** *(Top-5 **97.94%**)* | — | `course345/outputs/round47/请求下一笔而画已结束.md` |
 
 ### 2.2 通用矢量轨迹预处理：全图平滑手抖 × 局部突发偏滑（`drift32`）
 
@@ -54,6 +57,13 @@
 - **诚实发现并修复紧预算盲点**：仅在干净数据训练的 `Wait-MLP` 在紧预算 `k=2`（≈1.9 笔）面对 `±8 / ±12` 强偏滑时易提前抢答（`17.47% / 22.99%` 高于置信度基线）；外挂轻量 **`MultiShift-RiskHead`** 后，`k=2` 提前误判立降 **−6.03 pp**（`±8`）与 **−7.16 pp**（未见 `±12`），且所有阈值仍冻结在干净验证集。
 - **旗舰 3M 盲测 `k=3` 五级防线**：首笔 `±8` 提前误判从 `12.03% →` **6.22%**（准度 `48.78% → 58.55%`，拦截样本中 **83.2% = 430/517 真正反败为胜答对**）；未见 `±12` `13.93% →` **8.16%**；未见多笔 `9.83% →` **5.89%**；全图平滑 `7.57% →` **5.52%**（86.3% 真救回）。
 
+### 2.5 Codex Round 30–49 深化审计与系统优化亮点
+
+- **强线性基线反虚高（Round 40）**：参考 Mori 规则构造 `前两名分差 + 0.2×已追加笔数`（`66.44%` / 对数版 `66.53%`），将两路 `Wait-MLP (67.33%)` 相对分差的净优从弱基线 `3.92 pp` 校准至真实的 `+0.80 pp`；允许难图多次追加时优势扩至 `+0.84 pp`。
+- **流式结束事件（EOF）条件级联路由（Round 47–48，Track B 25 路）**：主动早停绝不调用终图模型；仅当策略求下一笔却收到 EOF（18.23%）时触发。仅复用已有 25 路做 `prior` 重排（零新增视觉）即达 **`73.82%`**（`+0.93 pp`）；按分差仅对 **4.41%** 全部决策转交重型 `plus`（**省 75.8% 重型调用**）即达 **`73.99%`**（五笔档 **`83.18%`**）。
+- **同节奏反事实风险审计 & 位移重排印证（Round 40/42/45）**：逐笔强制匹配校准交卷人数后，风险头仍压降提前误判 **`−2.56 ~ −2.96 pp`**（编辑均准 `+0.31 pp`）；固定相同位移向量集仅重排为方向聚集平滑偏离，图像模型分类回升 **`+3.81 pp`**（从反向独立印证 `drift32` 的物理正交发现）。
+- **双线十大诚实反例（Where It Fails）**：详见 [`course345/docs/unified_report.md`](course345/docs/unified_report.md) 第五节（含 `TTA-Stability` OOD 反伤、图像连续一致 `54.88%` 假稳定、39 路 EOF 分布错配、6 种终图前二重排与 `ModDrop` 证伪淘汰等）。
+
 ---
 
 ## 3. 核心科研图表预览
@@ -61,6 +71,7 @@
 - `course345/outputs/drift32/figures/fig1_4arch_universal_preprocessing.png`：4 类异构架构普适预处理收益与跨模态不对称；
 - `course345/outputs/drift32/figures/fig2_static_vs_online_and_pareto.png`：静态扩容倍数、幅值无免费午餐与纯课程帕累托前沿；
 - `course345/outputs/drift32/figures/fig3_blind_bonus2_defense_ladder.png`：零重叠独立盲测集 `k=2/3` 防线与 `MultiShift-RiskHead` 真救回拆分；
+- `course345/outputs/drift32/figures/fig4_unified_codex_drift32_synthesis.png`：双线整合总览（纯课程 vs 预训练分轨、强基线审计、流式 EOF 条件级联）；
 - `presentation/figures/`：真实测试草图的全图平滑手抖 & 首笔 ±8 局部扰动肉眼可辨校验图。
 
 ---

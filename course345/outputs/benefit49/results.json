@@ -1,0 +1,385 @@
+{
+  "code": "7fa3a8a3d57979689cb44735140526c8d00992ff1ff42b635e2907124172d338",
+  "stats": {
+    "2_10": {
+      "margin": {
+        "net": 171,
+        "calls": 1432,
+        "total": 17718
+      },
+      "uncertain": {
+        "net": 123,
+        "calls": 1869,
+        "total": 17718
+      },
+      "gapnet": {
+        "net": 171,
+        "calls": 1432,
+        "total": 17718
+      },
+      "win": {
+        "net": 174,
+        "calls": 1545,
+        "total": 17718
+      },
+      "net": {
+        "net": 126,
+        "calls": 1818,
+        "total": 17718
+      },
+      "shuffled": {
+        "net": 90,
+        "calls": 1577,
+        "total": 17718
+      },
+      "history": {
+        "net": 114,
+        "calls": 1892,
+        "total": 17718
+      },
+      "disagree": {
+        "net": 139,
+        "calls": 1596,
+        "total": 17718
+      }
+    },
+    "2_25": {
+      "margin": {
+        "net": 195,
+        "calls": 4265,
+        "total": 17718
+      },
+      "uncertain": {
+        "net": 195,
+        "calls": 4077,
+        "total": 17718
+      },
+      "gapnet": {
+        "net": 195,
+        "calls": 4265,
+        "total": 17718
+      },
+      "win": {
+        "net": 200,
+        "calls": 4180,
+        "total": 17718
+      },
+      "net": {
+        "net": 170,
+        "calls": 4297,
+        "total": 17718
+      },
+      "shuffled": {
+        "net": 146,
+        "calls": 4126,
+        "total": 17718
+      },
+      "history": {
+        "net": 151,
+        "calls": 4232,
+        "total": 17718
+      },
+      "disagree": {
+        "net": 186,
+        "calls": 4191,
+        "total": 17718
+      }
+    },
+    "2_50": {
+      "margin": {
+        "net": 218,
+        "calls": 8672,
+        "total": 17718
+      },
+      "uncertain": {
+        "net": 218,
+        "calls": 8572,
+        "total": 17718
+      },
+      "gapnet": {
+        "net": 218,
+        "calls": 8672,
+        "total": 17718
+      },
+      "win": {
+        "net": 221,
+        "calls": 8604,
+        "total": 17718
+      },
+      "net": {
+        "net": 200,
+        "calls": 8836,
+        "total": 17718
+      },
+      "shuffled": {
+        "net": 170,
+        "calls": 8350,
+        "total": 17718
+      },
+      "history": {
+        "net": 185,
+        "calls": 8422,
+        "total": 17718
+      },
+      "disagree": {
+        "net": 221,
+        "calls": 8567,
+        "total": 17718
+      }
+    },
+    "3_10": {
+      "margin": {
+        "net": 306,
+        "calls": 5187,
+        "total": 56597
+      },
+      "uncertain": {
+        "net": 354,
+        "calls": 5786,
+        "total": 56597
+      },
+      "gapnet": {
+        "net": 306,
+        "calls": 5187,
+        "total": 56597
+      },
+      "win": {
+        "net": 266,
+        "calls": 4995,
+        "total": 56597
+      },
+      "net": {
+        "net": 291,
+        "calls": 5459,
+        "total": 56597
+      },
+      "shuffled": {
+        "net": 213,
+        "calls": 5181,
+        "total": 56597
+      },
+      "history": {
+        "net": 308,
+        "calls": 5693,
+        "total": 56597
+      },
+      "disagree": {
+        "net": 290,
+        "calls": 5168,
+        "total": 56597
+      }
+    },
+    "3_25": {
+      "margin": {
+        "net": 510,
+        "calls": 13651,
+        "total": 56597
+      },
+      "uncertain": {
+        "net": 525,
+        "calls": 13404,
+        "total": 56597
+      },
+      "gapnet": {
+        "net": 510,
+        "calls": 13651,
+        "total": 56597
+      },
+      "win": {
+        "net": 517,
+        "calls": 13706,
+        "total": 56597
+      },
+      "net": {
+        "net": 460,
+        "calls": 13475,
+        "total": 56597
+      },
+      "shuffled": {
+        "net": 434,
+        "calls": 13356,
+        "total": 56597
+      },
+      "history": {
+        "net": 487,
+        "calls": 13245,
+        "total": 56597
+      },
+      "disagree": {
+        "net": 530,
+        "calls": 13641,
+        "total": 56597
+      }
+    },
+    "3_50": {
+      "margin": {
+        "net": 571,
+        "calls": 27603,
+        "total": 56597
+      },
+      "uncertain": {
+        "net": 571,
+        "calls": 27618,
+        "total": 56597
+      },
+      "gapnet": {
+        "net": 571,
+        "calls": 27603,
+        "total": 56597
+      },
+      "win": {
+        "net": 571,
+        "calls": 27201,
+        "total": 56597
+      },
+      "net": {
+        "net": 540,
+        "calls": 27843,
+        "total": 56597
+      },
+      "shuffled": {
+        "net": 496,
+        "calls": 27845,
+        "total": 56597
+      },
+      "history": {
+        "net": 545,
+        "calls": 27855,
+        "total": 56597
+      },
+      "disagree": {
+        "net": 571,
+        "calls": 27400,
+        "total": 56597
+      }
+    },
+    "5_10": {
+      "margin": {
+        "net": 817,
+        "calls": 15553,
+        "total": 162971
+      },
+      "uncertain": {
+        "net": 799,
+        "calls": 16248,
+        "total": 162971
+      },
+      "gapnet": {
+        "net": 817,
+        "calls": 15553,
+        "total": 162971
+      },
+      "win": {
+        "net": 848,
+        "calls": 15119,
+        "total": 162971
+      },
+      "net": {
+        "net": 785,
+        "calls": 16286,
+        "total": 162971
+      },
+      "shuffled": {
+        "net": 752,
+        "calls": 15570,
+        "total": 162971
+      },
+      "history": {
+        "net": 793,
+        "calls": 16466,
+        "total": 162971
+      },
+      "disagree": {
+        "net": 827,
+        "calls": 15138,
+        "total": 162971
+      }
+    },
+    "5_25": {
+      "margin": {
+        "net": 1156,
+        "calls": 40586,
+        "total": 162971
+      },
+      "uncertain": {
+        "net": 1147,
+        "calls": 40221,
+        "total": 162971
+      },
+      "gapnet": {
+        "net": 1156,
+        "calls": 40586,
+        "total": 162971
+      },
+      "win": {
+        "net": 1165,
+        "calls": 40415,
+        "total": 162971
+      },
+      "net": {
+        "net": 1017,
+        "calls": 41496,
+        "total": 162971
+      },
+      "shuffled": {
+        "net": 1059,
+        "calls": 40614,
+        "total": 162971
+      },
+      "history": {
+        "net": 1042,
+        "calls": 40514,
+        "total": 162971
+      },
+      "disagree": {
+        "net": 1174,
+        "calls": 40572,
+        "total": 162971
+      }
+    },
+    "5_50": {
+      "margin": {
+        "net": 1171,
+        "calls": 81881,
+        "total": 162971
+      },
+      "uncertain": {
+        "net": 1171,
+        "calls": 82007,
+        "total": 162971
+      },
+      "gapnet": {
+        "net": 1171,
+        "calls": 81881,
+        "total": 162971
+      },
+      "win": {
+        "net": 1171,
+        "calls": 82002,
+        "total": 162971
+      },
+      "net": {
+        "net": 1043,
+        "calls": 81908,
+        "total": 162971
+      },
+      "shuffled": {
+        "net": 1092,
+        "calls": 81392,
+        "total": 162971
+      },
+      "history": {
+        "net": 1063,
+        "calls": 81977,
+        "total": 162971
+      },
+      "disagree": {
+        "net": 1171,
+        "calls": 81888,
+        "total": 162971
+      }
+    }
+  },
+  "seconds": 5.26533579826355,
+  "digest": "cbcf1645b885637cef1cd057e7c06de4e2cc71249237ee324b41a48f249532a5"
+}

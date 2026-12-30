@@ -101,3 +101,20 @@ Wed Dec 30 08:01:05 2026 26 583 33 1
 Wed Dec 30 08:01:20 2026 25 583 33 2
 Wed Dec 30 08:01:35 2026 31 583 33 3
 Wed Dec 30 08:01:35 2026 start capped train
+Wed Dec 30 08:16:03 2026 done capped train
+Wed Dec 30 08:16:04 2026 26 583 32 1
+Wed Dec 30 08:16:20 2026 26 583 32 2
+Wed Dec 30 08:16:35 2026 26 583 32 3
+Wed Dec 30 08:16:35 2026 start ce test
+Wed Dec 30 08:17:23 2026 done ce test
+Wed Dec 30 08:17:23 2026 26 583 32 1
+Wed Dec 30 08:17:38 2026 25 583 32 2
+Wed Dec 30 08:17:53 2026 24 583 32 3
+Wed Dec 30 08:17:53 2026 start monotone test
+Wed Dec 30 08:18:43 2026 done monotone test
+Wed Dec 30 08:18:43 2026 24 583 32 1
+Wed Dec 30 08:18:58 2026 23 583 32 2
+Wed Dec 30 08:19:13 2026 25 583 32 3
+Wed Dec 30 08:19:13 2026 start capped test
+Wed Dec 30 08:20:02 2026 done capped test
+Wed Dec 30 08:20:02 2026 all done

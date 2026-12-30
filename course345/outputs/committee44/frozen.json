@@ -1,0 +1,64 @@
+{
+  "stats": {
+    "three": {
+      "q": 0.5918350219726562,
+      "full": 83226,
+      "fixed": 66635,
+      "policy": 68295,
+      "cost": 265687
+    },
+    "ctrl": {
+      "q": 0.5882688164710999,
+      "full": 83128,
+      "fixed": 66640,
+      "policy": 68252,
+      "cost": 265688
+    },
+    "six": {
+      "q": 0.589000403881073,
+      "full": 83193,
+      "fixed": 66670,
+      "policy": 68303,
+      "cost": 265688
+    },
+    "favor": {
+      "q": 0.5903286337852478,
+      "full": 83177,
+      "fixed": 66656,
+      "policy": 68288,
+      "cost": 265688
+    },
+    "defer": {
+      "q": 0.588384211063385,
+      "full": 83211,
+      "fixed": 66680,
+      "policy": 68308,
+      "cost": 265688
+    },
+    "stable": {
+      "q": 0.589000403881073,
+      "full": 83269,
+      "fixed": 66666,
+      "policy": 68326,
+      "cost": 265688
+    },
+    "change": {
+      "q": 0.5890420079231262,
+      "full": 83146,
+      "fixed": 66655,
+      "policy": 68290,
+      "cost": 265688
+    },
+    "rand": {
+      "q": 0.5890361666679382,
+      "full": 83201,
+      "fixed": 66670,
+      "policy": 68306,
+      "cost": 265688
+    }
+  },
+  "seconds": 16.364450216293335,
+  "sha": "0d3847aafa6e325e9d8465f9b804a0b5277e833b584a4ccfb46d66a802be557d",
+  "choice": "stable",
+  "primary": "stable vs change and six members. Per-committee confidence calibrated. Parity as temporal control."
+}

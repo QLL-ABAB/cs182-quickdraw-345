@@ -1,0 +1,26 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "~/cs182_work/study/decide48.py", line 133, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/root/miniconda3/envs/sim311/lib/python3.11/site-packages/torch/utils/_contextlib.py", line 116, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "~/cs182_work/study/decide48.py", line 83, in main
+    with torch.inference_mode(False):meta=train()
+                                          ^^^^^^^
+  File "~/cs182_work/study/decide48.py", line 56, in train
+    d=load('train');ids,n,y,a,ap,b,bp=d
+      ^^^^^^^^^^^^^
+  File "~/cs182_work/study/decide48.py", line 27, in load
+    net=q.model(x.size(1));net.load_state_dict(sd);group.append(net.eval())
+                           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniconda3/envs/sim311/lib/python3.11/site-packages/torch/nn/modules/module.py", line 2593, in load_state_dict
+    raise RuntimeError(
+RuntimeError: Error(s) in loading state_dict for Sequential:
+	size mismatch for 0.weight: copying a param with shape torch.Size([48, 122]) from checkpoint, the shape in current model is torch.Size([48, 10]).
+training counts [2475, 3079, 10500]
+truncation 784 1298
+locked {2: 'confidence', 3: 'confidence', 5: 'confidence'} {'old': 1.0, 'confidence': 0.2, 'whole': 0.2, 'prior': 1.0, 'shuffled': 1.0}
+done {'old': {1.0: 226318}, 'confidence': {0.2: 226338}, 'whole': {0.2: 226341}, 'prior': {1.0: 226318}, 'shuffled': {1.0: 226318}}

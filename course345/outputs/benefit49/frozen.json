@@ -1,0 +1,495 @@
+{
+  "code": "7fa3a8a3d57979689cb44735140526c8d00992ff1ff42b635e2907124172d338",
+  "stats": {
+    "2_10": {
+      "margin": {
+        "net": 22,
+        "calls": 213,
+        "total": 2125
+      },
+      "uncertain": {
+        "net": 9,
+        "calls": 213,
+        "total": 2125
+      },
+      "gapnet": {
+        "net": 22,
+        "calls": 213,
+        "total": 2125
+      },
+      "win": {
+        "net": 29,
+        "calls": 214,
+        "total": 2125
+      },
+      "net": {
+        "net": 7,
+        "calls": 213,
+        "total": 2125
+      },
+      "shuffled": {
+        "net": 31,
+        "calls": 215,
+        "total": 2125
+      },
+      "history": {
+        "net": 3,
+        "calls": 214,
+        "total": 2125
+      },
+      "disagree": {
+        "net": 20,
+        "calls": 215,
+        "total": 2125
+      }
+    },
+    "2_25": {
+      "margin": {
+        "net": 36,
+        "calls": 532,
+        "total": 2125
+      },
+      "uncertain": {
+        "net": 21,
+        "calls": 532,
+        "total": 2125
+      },
+      "gapnet": {
+        "net": 36,
+        "calls": 532,
+        "total": 2125
+      },
+      "win": {
+        "net": 33,
+        "calls": 534,
+        "total": 2125
+      },
+      "net": {
+        "net": 24,
+        "calls": 533,
+        "total": 2125
+      },
+      "shuffled": {
+        "net": 30,
+        "calls": 533,
+        "total": 2125
+      },
+      "history": {
+        "net": 27,
+        "calls": 532,
+        "total": 2125
+      },
+      "disagree": {
+        "net": 32,
+        "calls": 533,
+        "total": 2125
+      }
+    },
+    "2_50": {
+      "margin": {
+        "net": 36,
+        "calls": 1063,
+        "total": 2125
+      },
+      "uncertain": {
+        "net": 36,
+        "calls": 1063,
+        "total": 2125
+      },
+      "gapnet": {
+        "net": 36,
+        "calls": 1063,
+        "total": 2125
+      },
+      "win": {
+        "net": 36,
+        "calls": 1064,
+        "total": 2125
+      },
+      "net": {
+        "net": 33,
+        "calls": 1063,
+        "total": 2125
+      },
+      "shuffled": {
+        "net": 33,
+        "calls": 1064,
+        "total": 2125
+      },
+      "history": {
+        "net": 33,
+        "calls": 1063,
+        "total": 2125
+      },
+      "disagree": {
+        "net": 36,
+        "calls": 1065,
+        "total": 2125
+      }
+    },
+    "3_10": {
+      "margin": {
+        "net": 56,
+        "calls": 653,
+        "total": 6502
+      },
+      "uncertain": {
+        "net": 17,
+        "calls": 653,
+        "total": 6502
+      },
+      "gapnet": {
+        "net": 56,
+        "calls": 653,
+        "total": 6502
+      },
+      "win": {
+        "net": 52,
+        "calls": 653,
+        "total": 6502
+      },
+      "net": {
+        "net": 14,
+        "calls": 652,
+        "total": 6502
+      },
+      "shuffled": {
+        "net": 50,
+        "calls": 653,
+        "total": 6502
+      },
+      "history": {
+        "net": 17,
+        "calls": 651,
+        "total": 6502
+      },
+      "disagree": {
+        "net": 54,
+        "calls": 653,
+        "total": 6502
+      }
+    },
+    "3_25": {
+      "margin": {
+        "net": 64,
+        "calls": 1628,
+        "total": 6502
+      },
+      "uncertain": {
+        "net": 54,
+        "calls": 1627,
+        "total": 6502
+      },
+      "gapnet": {
+        "net": 64,
+        "calls": 1628,
+        "total": 6502
+      },
+      "win": {
+        "net": 70,
+        "calls": 1627,
+        "total": 6502
+      },
+      "net": {
+        "net": 44,
+        "calls": 1626,
+        "total": 6502
+      },
+      "shuffled": {
+        "net": 57,
+        "calls": 1628,
+        "total": 6502
+      },
+      "history": {
+        "net": 52,
+        "calls": 1627,
+        "total": 6502
+      },
+      "disagree": {
+        "net": 70,
+        "calls": 1627,
+        "total": 6502
+      }
+    },
+    "3_50": {
+      "margin": {
+        "net": 73,
+        "calls": 3251,
+        "total": 6502
+      },
+      "uncertain": {
+        "net": 70,
+        "calls": 3253,
+        "total": 6502
+      },
+      "gapnet": {
+        "net": 73,
+        "calls": 3251,
+        "total": 6502
+      },
+      "win": {
+        "net": 70,
+        "calls": 3253,
+        "total": 6502
+      },
+      "net": {
+        "net": 65,
+        "calls": 3251,
+        "total": 6502
+      },
+      "shuffled": {
+        "net": 69,
+        "calls": 3251,
+        "total": 6502
+      },
+      "history": {
+        "net": 64,
+        "calls": 3251,
+        "total": 6502
+      },
+      "disagree": {
+        "net": 70,
+        "calls": 3251,
+        "total": 6502
+      }
+    },
+    "5_10": {
+      "margin": {
+        "net": 147,
+        "calls": 1897,
+        "total": 18943
+      },
+      "uncertain": {
+        "net": 129,
+        "calls": 1897,
+        "total": 18943
+      },
+      "gapnet": {
+        "net": 147,
+        "calls": 1897,
+        "total": 18943
+      },
+      "win": {
+        "net": 139,
+        "calls": 1895,
+        "total": 18943
+      },
+      "net": {
+        "net": 86,
+        "calls": 1895,
+        "total": 18943
+      },
+      "shuffled": {
+        "net": 152,
+        "calls": 1895,
+        "total": 18943
+      },
+      "history": {
+        "net": 112,
+        "calls": 1895,
+        "total": 18943
+      },
+      "disagree": {
+        "net": 150,
+        "calls": 1896,
+        "total": 18943
+      }
+    },
+    "5_25": {
+      "margin": {
+        "net": 185,
+        "calls": 4736,
+        "total": 18943
+      },
+      "uncertain": {
+        "net": 183,
+        "calls": 4738,
+        "total": 18943
+      },
+      "gapnet": {
+        "net": 185,
+        "calls": 4736,
+        "total": 18943
+      },
+      "win": {
+        "net": 183,
+        "calls": 4737,
+        "total": 18943
+      },
+      "net": {
+        "net": 150,
+        "calls": 4738,
+        "total": 18943
+      },
+      "shuffled": {
+        "net": 177,
+        "calls": 4737,
+        "total": 18943
+      },
+      "history": {
+        "net": 166,
+        "calls": 4736,
+        "total": 18943
+      },
+      "disagree": {
+        "net": 185,
+        "calls": 4736,
+        "total": 18943
+      }
+    },
+    "5_50": {
+      "margin": {
+        "net": 192,
+        "calls": 9472,
+        "total": 18943
+      },
+      "uncertain": {
+        "net": 192,
+        "calls": 9472,
+        "total": 18943
+      },
+      "gapnet": {
+        "net": 192,
+        "calls": 9472,
+        "total": 18943
+      },
+      "win": {
+        "net": 192,
+        "calls": 9472,
+        "total": 18943
+      },
+      "net": {
+        "net": 159,
+        "calls": 9474,
+        "total": 18943
+      },
+      "shuffled": {
+        "net": 177,
+        "calls": 9472,
+        "total": 18943
+      },
+      "history": {
+        "net": 180,
+        "calls": 9473,
+        "total": 18943
+      },
+      "disagree": {
+        "net": 192,
+        "calls": 9472,
+        "total": 18943
+      }
+    }
+  },
+  "seconds": 6.7358458042144775,
+  "digest": "5f48dd1e22ef15478896110e8edddd95e81c854c5ba708e4c70b95479b3b304c",
+  "params": {
+    "2_10": {
+      "margin": -0.08250881731510162,
+      "uncertain": -0.42309102416038513,
+      "gapnet": 0.053473883657532646,
+      "win": 0.12729597763713998,
+      "net": 0.034912516383829306,
+      "shuffled": 0.037878959969216267,
+      "history": 0.032076614130515706,
+      "disagree": 0.23452973045411235
+    },
+    "2_25": {
+      "margin": -0.2537899911403656,
+      "uncertain": -0.5338100790977478,
+      "gapnet": 0.01648076041998133,
+      "win": 0.05428376265682942,
+      "net": 0.008593869882771159,
+      "shuffled": 0.014912837510907329,
+      "history": 0.009682125091775625,
+      "disagree": 0.08596555599270071
+    },
+    "2_50": {
+      "margin": -0.5633094310760498,
+      "uncertain": -0.7234561443328857,
+      "gapnet": 0.0012398101184028453,
+      "win": 0.005752256526709875,
+      "net": 0.00013730432154117426,
+      "shuffled": 0.0008176428666826613,
+      "history": 0.00043910960763947175,
+      "disagree": 0.009934134452403222
+    },
+    "3_10": {
+      "margin": -0.09521916508674622,
+      "uncertain": -0.4375971257686615,
+      "gapnet": 0.049592372322646044,
+      "win": 0.1260933549254717,
+      "net": 0.038792089071536966,
+      "shuffled": 0.04066886680821911,
+      "history": 0.032842728917999615,
+      "disagree": 0.21579479498372806
+    },
+    "3_25": {
+      "margin": -0.2724418044090271,
+      "uncertain": -0.5516169667243958,
+      "gapnet": 0.014256499032961455,
+      "win": 0.04543568177096607,
+      "net": 0.008427207668061279,
+      "shuffled": 0.014983872892435579,
+      "history": 0.009005218649584406,
+      "disagree": 0.0708323622306862
+    },
+    "3_50": {
+      "margin": -0.582123875617981,
+      "uncertain": -0.7437933087348938,
+      "gapnet": 0.0010545852366469052,
+      "win": 0.00410476750053835,
+      "net": 0.0001139237744368046,
+      "shuffled": 0.0006374180552316382,
+      "history": 9.554082993872552e-05,
+      "disagree": 0.006728432058406017
+    },
+    "5_10": {
+      "margin": -0.1504335105419159,
+      "uncertain": -0.493518590927124,
+      "gapnet": 0.034869139298481164,
+      "win": 0.09806391507871812,
+      "net": 0.025961427352325338,
+      "shuffled": 0.033012307362553825,
+      "history": 0.020572275579319635,
+      "disagree": 0.16228601764345152
+    },
+    "5_25": {
+      "margin": -0.42358508706092834,
+      "uncertain": -0.6514332890510559,
+      "gapnet": 0.004114108857091668,
+      "win": 0.014581208907605269,
+      "net": 0.001160573162989063,
+      "shuffled": 0.004260515468080862,
+      "history": 0.0014872543320204037,
+      "disagree": 0.02264243384880613
+    },
+    "5_50": {
+      "margin": -0.7958855032920837,
+      "uncertain": -0.8743615746498108,
+      "gapnet": 0.00017621209508137737,
+      "win": 0.0005679834416660502,
+      "net": -8.788511725737222e-07,
+      "shuffled": 0.0001495275515119258,
+      "history": -9.317661103532676e-05,
+      "disagree": 0.0011338909120802148
+    }
+  },
+  "picks": {
+    "2_10": "shuffled",
+    "2_25": "margin",
+    "2_50": "margin",
+    "3_10": "margin",
+    "3_25": "win",
+    "3_50": "margin",
+    "5_10": "shuffled",
+    "5_25": "margin",
+    "5_50": "margin"
+  },
+  "counts": [
+    11781,
+    178,
+    116
+  ],
+  "weights": "351c1425b5f0aa74011f67e4b4664e119ac651971f79e572fa1fc6d033ebfefd",
+  "primary": "3_25: heldout win minus damage vs margin, matched quota sensitivity, shuffled within margin decile. Conditional on failed request only. All test rates from calibration."
+}

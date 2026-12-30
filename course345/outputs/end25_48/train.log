@@ -1,0 +1,6 @@
+trained current 51750 51034
+trained change 51750 51034
+trained prior 51750 51034
+cal {'current': [20491, 8770], 'change': [20517, 8780], 'prior': [20516, 8794]}
+locked prior
+test {'current': [87682, 38271], 'change': [87773, 38343], 'prior': [87795, 38417]}

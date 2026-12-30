@@ -2,6 +2,8 @@
 
 > **研究定位**：在零外部预训练权重、官方 345 类 690,000 张草图（483,000 训练 / 103,500 验证 / 103,500 冻结测试）的统一协议下，系统验证**全图平滑手抖（Whole-Sketch Smooth Drift）作为通用草图数据预处理方法**的跨架构有效性，厘清其与**局部突发偏滑（Local Abrupt Slip）**的物理正交性，并同步推进 **Bonus 1（自适应早停）** 与 **Bonus 2（多扰动盲测防提前误判）**。
 >
+> **双线整合总报告入口**：如需查看本 `drift32` 支线与 Codex `Round 30–49`（外部图像预训练独立对照、强线性基线审计、流式 EOF 条件级联、同节奏反事实风险审计等）的联合汇总，请参阅 [`unified_report.md`](unified_report.md)。
+>
 > **原始冻结数据溯源**：全部 99 份冻结 JSON 位于 [`course345/outputs/drift32/`](../outputs/drift32/)，全部源码位于 [`course345/study/`](../study/)（`drift32*.py`、`tta32_wait.py`、`vision32_asymmetry.py`、`bonus32_*.py`、`flagship32_*.py`、`fusion32_blind_bonus2.py`）。
 
 ---

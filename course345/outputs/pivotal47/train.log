@@ -1,0 +1,25 @@
+targets 2 {'repair': 41063, 'spoil': 4881, 'critical': 30077, 'saved': 7343, 'broken': 381}
+fit average 2
+fit critical 2
+fit fake 2
+fit fraction 2
+targets 3 {'repair': 54579, 'spoil': 4633, 'critical': 70762, 'saved': 22486, 'broken': 495}
+fit average 3
+fit critical 3
+fit fake 3
+fit fraction 3
+targets 5 {'repair': 73315, 'spoil': 4819, 'critical': 125941, 'saved': 51048, 'broken': 383}
+fit average 5
+fit critical 5
+fit fake 5
+fit fraction 5
+calibration {'acc': 0.6722567287784679, 'steps': 2.564968944099379}
+validation {'acc': 0.6560064412238326, 'steps': 2.6814170692431563, 'plain': 0.6614492753623188, 'edited': 0.6553260869565217, 'spent': 2.694963768115942, 'robust': 1696, 'early': 0.09947414548641542}
+locked {2: '2_fake', 3: '3_critical', 5: '5_fraction'}
+clean {'acc': 0.6702512077294686, 'steps': 2.5610531400966186}
+third {'acc': 0.6603327965646806, 'steps': 2.685775630703167, 'plain': 0.6719806763285024, 'edited': 0.6588768115942029, 'spent': 2.7005676328502415, 'robust': 5100, 'early': 0.09863407620416967}
+second {'acc': 0.6592914653784219, 'steps': 2.6695866881374126, 'plain': 0.6697584541062802, 'edited': 0.6579830917874396, 'spent': 2.683707729468599, 'robust': 5117, 'early': 0.10098095787651472}
+4 {'acc': 0.6688566827697262, 'steps': 2.598185721953838, 'plain': 0.6697584541062802, 'edited': 0.668743961352657, 'spent': 2.6030917874396136, 'robust': 6026, 'early': 0.06621465666474322}
+12 {'acc': 0.6340096618357488, 'steps': 2.7442512077294685, 'plain': 0.6697584541062802, 'edited': 0.6295410628019323, 'spent': 2.767415458937198, 'robust': 4149, 'early': 0.12752452394691285}
+iid {'acc': 0.658947933440687, 'steps': 2.6828126677402038, 'plain': 0.6723671497584541, 'edited': 0.6572705314009661, 'spent': 2.6967753623188404, 'robust': 5094, 'early': 0.0981462853858313}
+cluster {'acc': 0.6631239935587762, 'steps': 2.64020397208803, 'plain': 0.6723671497584541, 'edited': 0.6619685990338164, 'spent': 2.648840579710145, 'robust': 5330, 'early': 0.097140393734732}

@@ -1,0 +1,71 @@
+merge checks passed (187, 1900, 398.8095703125, 1222.9986572265625) (187, 1900, 398.8095703125, 1222.9986572265625)
+Wed Dec 30 09:49:45 2026 await select42
+Wed Dec 30 09:50:15 2026 await select42
+Wed Dec 30 09:50:45 2026 await select42
+Wed Dec 30 09:51:15 2026 await select42
+Wed Dec 30 09:51:45 2026 await select42
+Wed Dec 30 09:52:15 2026 await select42
+Wed Dec 30 09:52:45 2026 await select42
+Wed Dec 30 09:53:15 2026 await select42
+Wed Dec 30 09:53:45 2026 await select42
+Wed Dec 30 09:54:15 2026 await select42
+Wed Dec 30 09:54:45 2026 await select42
+Wed Dec 30 09:55:15 2026 await select42
+Wed Dec 30 09:55:45 2026 await select42
+Wed Dec 30 09:56:15 2026 await select42
+Wed Dec 30 09:56:45 2026 await select42
+Wed Dec 30 09:57:15 2026 await select42
+Wed Dec 30 09:57:45 2026 await select42
+Wed Dec 30 09:58:15 2026 await select42
+Wed Dec 30 09:58:45 2026 await select42
+Wed Dec 30 09:59:15 2026 18 573 26 1
+Wed Dec 30 09:59:30 2026 20 573 26 2
+Wed Dec 30 09:59:46 2026 19 573 26 3
+Wed Dec 30 09:59:46 2026 start val six
+Wed Dec 30 10:00:34 2026 done val six
+Wed Dec 30 10:00:34 2026 0 573 26 1
+Wed Dec 30 10:00:49 2026 0 573 26 2
+Wed Dec 30 10:01:04 2026 0 573 26 3
+Wed Dec 30 10:01:04 2026 start val three
+Wed Dec 30 10:01:49 2026 done val three
+Wed Dec 30 10:01:49 2026 10 573 26 1
+Wed Dec 30 10:02:04 2026 0 573 26 2
+Wed Dec 30 10:02:19 2026 0 573 26 3
+Wed Dec 30 10:02:19 2026 start val raw
+Wed Dec 30 10:03:03 2026 done val raw
+Wed Dec 30 10:03:03 2026 0 573 25 1
+Wed Dec 30 10:03:18 2026 0 573 25 2
+Wed Dec 30 10:03:33 2026 0 573 25 3
+Wed Dec 30 10:03:33 2026 start val agree
+Wed Dec 30 10:04:16 2026 done val agree
+Wed Dec 30 10:04:16 2026 0 573 25 1
+Wed Dec 30 10:04:31 2026 0 573 25 2
+Wed Dec 30 10:04:46 2026 0 573 25 3
+Wed Dec 30 10:04:46 2026 start val placebo
+Wed Dec 30 10:05:29 2026 done val placebo
+Wed Dec 30 10:05:30 2026 0 573 25 1
+Wed Dec 30 10:05:45 2026 0 573 25 2
+Wed Dec 30 10:06:00 2026 0 573 25 3
+Wed Dec 30 10:06:00 2026 start test six
+Wed Dec 30 10:06:41 2026 done test six
+Wed Dec 30 10:06:41 2026 0 573 25 1
+Wed Dec 30 10:06:56 2026 0 573 25 2
+Wed Dec 30 10:07:11 2026 0 573 25 3
+Wed Dec 30 10:07:11 2026 start test three
+Wed Dec 30 10:07:52 2026 done test three
+Wed Dec 30 10:07:52 2026 0 573 25 1
+Wed Dec 30 10:08:07 2026 0 573 25 2
+Wed Dec 30 10:08:22 2026 0 573 25 3
+Wed Dec 30 10:08:22 2026 start test raw
+Wed Dec 30 10:09:04 2026 done test raw
+Wed Dec 30 10:09:04 2026 0 573 25 1
+Wed Dec 30 10:09:19 2026 0 573 25 2
+Wed Dec 30 10:09:34 2026 0 573 25 3
+Wed Dec 30 10:09:34 2026 start test agree
+Wed Dec 30 10:10:15 2026 done test agree
+Wed Dec 30 10:10:15 2026 0 573 25 1
+Wed Dec 30 10:10:30 2026 0 573 25 2
+Wed Dec 30 10:10:45 2026 0 573 25 3
+Wed Dec 30 10:10:45 2026 start test placebo
+Wed Dec 30 10:11:27 2026 done test placebo
+Wed Dec 30 10:11:27 2026 all done

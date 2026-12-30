@@ -1,0 +1,13 @@
+fit current {'prefix': 613850, 'covered': 493880}
+fit sorted {'prefix': 613850, 'covered': 493880}
+fit same {'prefix': 613850, 'covered': 493880}
+fit prior {'prefix': 613850, 'covered': 493880}
+fit clean {'prefix': 613850, 'covered': 501547}
+calibration {'old': (16247, None), 'current': (16384, None), 'sorted': (16376, None), 'same': (16373, None), 'clean': (16332, None), 'prior': (16380, None)}
+validation {'old': (20402, 1690), 'current': (20412, 1675), 'sorted': (20389, 1672), 'same': (20377, 1667), 'clean': (20189, 1621), 'prior': (20383, 1671)}
+locked old
+clean {'old': (69475, None), 'current': (69959, None), 'sorted': (69875, None), 'same': (69877, None), 'clean': (69824, None), 'prior': (69884, None)}
+second {'old': (61547, 5102), 'current': (61747, 5059), 'sorted': (61697, 5049), 'same': (61679, 5051), 'clean': (61124, 4886), 'prior': (61698, 5046)}
+third {'old': (61592, 5074), 'current': (61775, 5002), 'sorted': (61706, 5002), 'same': (61681, 4994), 'clean': (61056, 4821), 'prior': (61685, 4991)}
+iid {'old': (61500, 5096), 'current': (61544, 5011), 'sorted': (61483, 5010), 'same': (61452, 4998), 'clean': (60914, 4836), 'prior': (61457, 5016)}
+cluster {'old': (61885, 5315), 'current': (62117, 5265), 'sorted': (62055, 5257), 'same': (62030, 5252), 'clean': (61720, 5141), 'prior': (62026, 5260)}

@@ -1,0 +1,11 @@
+{
+  "arms": [
+    "grouped",
+    "mix",
+    "short",
+    "long"
+  ],
+  "baseline": "cons32/focus",
+  "script": "274dcb6860a6a0d077b7777f9ee029cb57f670f62085d67172f0cd3d59cd06fb",
+  "primary": "short vs long and mix. Compare fixed, full, confidence and paired early stress. Select by full+confidence validation before any new test calls."
+}

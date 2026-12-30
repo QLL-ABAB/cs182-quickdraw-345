@@ -3,8 +3,10 @@ from audit32 import O,REMOTE,put,read,digest,interval,np
 from pathlib import Path
 import sys,time,json,hashlib
 D=O/'progress36'
-def collect(l):
-    remote=REMOTE+'/runs/progress36'
+def collect(l,folder='progress36'):
+    assert folder in ('progress36','protect41','select42','contrast44','path45')
+    D=O/folder
+    remote=REMOTE+'/runs/'+folder
     cmd="""from pathlib import Path
 import json,hashlib
 texts={};files={}

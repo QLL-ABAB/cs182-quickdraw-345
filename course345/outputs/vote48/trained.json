@@ -1,0 +1,88 @@
+{
+  "models": {
+    "base25": {
+      "seconds": 13.011227130889893,
+      "sha": "5824c01c86d4e3a7781b0b527c85ee8097b17995e0442400092c81e41777f919",
+      "code": "210ed4d02e5ada3cde2d6e39fe5a4b14302f0ea6d3806e34c29600306d959de6",
+      "width": 122,
+      "samples": 255861,
+      "covered": 218681
+    },
+    "base39": {
+      "seconds": 11.992968082427979,
+      "sha": "af1deae5975edf4f5ac7bd5cae631013be0693a729f5539ad580d8af4b15dbee",
+      "code": "210ed4d02e5ada3cde2d6e39fe5a4b14302f0ea6d3806e34c29600306d959de6",
+      "width": 122,
+      "samples": 255861,
+      "covered": 219085
+    },
+    "sorted": {
+      "seconds": 14.111780881881714,
+      "sha": "6c22f6973a205c6a82b7089a11e665e13818571425ba2244ee2b3f6ec7909c93",
+      "code": "210ed4d02e5ada3cde2d6e39fe5a4b14302f0ea6d3806e34c29600306d959de6",
+      "width": 122,
+      "samples": 255861,
+      "covered": 219085
+    },
+    "same": {
+      "seconds": 12.34252119064331,
+      "sha": "2bfc28fb50ad80dec01c36bf87cdce9cdbc8784f9cec4ccc0de00727a216003b",
+      "code": "210ed4d02e5ada3cde2d6e39fe5a4b14302f0ea6d3806e34c29600306d959de6",
+      "width": 122,
+      "samples": 255861,
+      "covered": 219085
+    },
+    "history": {
+      "seconds": 12.166945219039917,
+      "sha": "7c43b624d85b828814ce7c0fbd72037295824d5a6be57f7b6ca1a7bb2b0c4d9b",
+      "code": "210ed4d02e5ada3cde2d6e39fe5a4b14302f0ea6d3806e34c29600306d959de6",
+      "width": 122,
+      "samples": 255861,
+      "covered": 219085
+    }
+  },
+  "code": "210ed4d02e5ada3cde2d6e39fe5a4b14302f0ea6d3806e34c29600306d959de6",
+  "sources": [
+    "runs/aug29/geometry",
+    "long50/runs/resnet18",
+    "long50/runs/vit",
+    "long50/runs/densenet",
+    "long50/runs/gru",
+    "long50/runs/convnext",
+    "runs/stroke29/mixed",
+    "runs/mirror30/transformer",
+    "runs/mirror30/gru",
+    "runs/mirror30/resnet18",
+    "runs/mirror30/vit",
+    "runs/neighbors30",
+    "runs/phase30/e58",
+    "runs/phase30/e66",
+    "runs/kd30/student",
+    "runs/joint30/learned",
+    "runs/joint30/logits",
+    "runs/joint30/e2e",
+    "runs/sx30/tiny",
+    "runs/sx30/base",
+    "runs/ink32/gray",
+    "runs/ink32/latest",
+    "runs/ink32/previous",
+    "runs/imagevit30",
+    "runs/sx30/matched",
+    "runs/drift32/tr50_scratch/tr_base",
+    "runs/drift32/vision/r18_base",
+    "runs/drift32/vit/vit_base",
+    "runs/drift32/gru_scratch/gru_base",
+    "runs/aug29/base",
+    "runs/hybrid29",
+    "runs/stroke29/tiny",
+    "runs/transfer30",
+    "runs/progress36/ce",
+    "runs/progress36/capped",
+    "runs/progress36/monotone",
+    "runs/protect41/correct",
+    "runs/protect41/wrong",
+    "runs/protect41/rivals"
+  ],
+  "truncated": 720,
+  "seconds": 76.91924476623535
+}

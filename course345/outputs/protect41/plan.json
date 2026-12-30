@@ -1,0 +1,14 @@
+{
+  "arms": [
+    "correct",
+    "wrong",
+    "rivals"
+  ],
+  "base": [
+    "ce",
+    "monotone",
+    "capped"
+  ],
+  "primary": "correct vs capped isolates cap. Compare correct/wrong only with CE and monotone. Rival identity vs changing top rival. Paired flip rate, full, fixed3 and confidence. Same valid selection as round 36.",
+  "source": "75ac4ec934b6e45be2c4dfba3cc31187e3c2f4cc7b43a7fa8ab406798a370541"
+}

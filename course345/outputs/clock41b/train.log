@@ -1,0 +1,6 @@
+causal check 2649 843
+fitted 42
+fitted 73
+fitted 91
+locked {2: 'label', 3: 'future', 5: 'trust'} {'orig': 52601, 'label': 52551, 'input': 52665, 'both': 52601, 'trust': 51981, 'future': 52672, 'persist': 52605}
+done

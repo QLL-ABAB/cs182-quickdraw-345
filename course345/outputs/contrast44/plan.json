@@ -1,0 +1,18 @@
+{
+  "arms": [
+    "six",
+    "three",
+    "raw",
+    "agree",
+    "placebo"
+  ],
+  "sources": [
+    "monotone",
+    "correct",
+    "rivals",
+    "random",
+    "near",
+    "hard"
+  ],
+  "primary": "agree vs placebo and temporal mean, plus six and raw contrast. Fixed validation full plus confidence accuracy, including prior monotone. Check flip rates. Hold BatchNorm buffers at temporal average in all contrast arms."
+}

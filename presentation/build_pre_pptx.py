@@ -47,7 +47,7 @@ GRAY = RGBColor(0x9A, 0xA2, 0xAA)
 
 FONT_ZH = "Microsoft YaHei"
 FONT_NUM = "Segoe UI"
-TOTAL_PAGES = 10
+TOTAL_PAGES = 11
 
 
 def set_slide_bg(slide, color=BG_WHITE):
@@ -149,8 +149,8 @@ def add_header(slide, kicker, title, page_num, accent=TEAL):
     add_line(slide, Inches(0.65), Inches(1.22), Inches(12.68), Inches(1.22), color=LINE_LIGHT, width_pt=0.9)
     add_line(slide, Inches(0.65), Inches(7.05), Inches(12.68), Inches(7.05), color=LINE_LIGHT, width_pt=0.6)
     add_text(
-        slide, Inches(0.65), Inches(7.10), Inches(9.5), Inches(0.28),
-        "CS182 Fall 2026  ·  Quick, Draw! Recognition from Early Strokes (345 Classes · Zero External Pretraining)",
+        slide, Inches(0.65), Inches(7.10), Inches(9.8), Inches(0.28),
+        "CS182 Fall 2026  ·  Quick, Draw! 345 Classes (Track A: Pure-Course  |  Track B: ImageNet Pretrained Control)",
         size=9.5, color=INK_MUTED,
     )
     add_text(
@@ -348,11 +348,11 @@ def build():
     add_line(s1, Inches(1.25), Inches(3.98), Inches(7.8), Inches(3.98), color=LINE_LIGHT, width_pt=1.0)
 
     outline_items = [
-        ("01  总模型性能", "83.36% 纯课程 / 71.40% 早停"),
-        ("02  方法框架", "答什么与何时答解耦"),
-        ("03  算法探索", "4架构预处理 + Bonus 1 & 2"),
+        ("01  总模型性能", "纯课程 83.36% / 预训练 85.30%"),
+        ("02  方法框架", "轨迹预处理 + 解耦早停 + 制动"),
+        ("03  算法探索", "4架构 + Bonus1/2 + EOF级联"),
         ("04  实验消融", "结构 / 分辨率 / 静态vs在线"),
-        ("05  研究发现", "物理规律、启示与失效边界"),
+        ("05  研究发现", "物理规律、强对照与十大反例"),
     ]
     for i, (h, sub) in enumerate(outline_items):
         cx = Inches(1.25 + i * 2.26)
@@ -406,19 +406,19 @@ def build():
         ser.marker.format.fill.fore_color.rgb = col
         ser.marker.format.line.color.rgb = BG_WHITE
 
-    # 下方干净留白区标注升级帕累托
-    add_rect(s2, Inches(2.90), Inches(4.92), Inches(5.65), Inches(0.92), fill=BG_TINT_TEAL, line=TEAL, line_pt=1.2, radius=0.07)
+    # 下方干净留白区标注升级帕累托与分轨口径
+    add_rect(s2, Inches(2.75), Inches(4.84), Inches(5.85), Inches(1.02), fill=BG_TINT_TEAL, line=TEAL, line_pt=1.2, radius=0.07)
     add_text(
-        s2, Inches(3.03), Inches(5.00), Inches(5.40), Inches(0.76),
-        "纯课程升级帕累托（均值 ≈ 2.56 笔，节省 48% 笔画）\n单模 0.80M：完整 80.73% ｜ Bonus 1 68.67%（反超旧 3M 68.22%）\n升级 3M/4M/8M：完整 82.69/83.12/83.36% ｜ 早停 71.05/71.29/71.40%",
-        size=9.5, color=TEAL, bold=True, line_spacing=1.28,
+        s2, Inches(2.88), Inches(4.92), Inches(5.60), Inches(0.88),
+        "严格分轨里程碑（均值 ≈ 2.56 笔，节省 48% 笔画）\nTrack A 纯课程：单模 80.73%/68.67% ｜ 3M 82.69%/71.05% ｜ 8M 83.36%/71.40%（终图 84.46%）\nTrack B 含 ImageNet 对照：25路在线 72.89% ｜ EOF 4.4%级联 73.99% ｜ 终图 plus 85.30%",
+        size=8.8, color=TEAL, bold=True, line_spacing=1.28,
     )
 
     kpis = [
-        ("纯课程完整图 Top-1", "82.69% / 83.36%", "升级 3M (Top-5 96.8%) → 8M 全纯课程 (Top-5 97.12%)；单模 0.80M 达 80.73%", TEAL),
-        ("Bonus 1 自适应早停", "71.05% / 71.40%", "平均仅 2.56 笔（3 籽）；仅 0.80M 单模+类别笔数先验即达 68.67%（零视觉计算）", RED),
-        ("Bonus 2 独立盲测误判", "12.0% → 6.2%", "n=10,350 零重叠盲测 ±8 偏滑，3M+RiskHead 准度 +9.8 pp，83.2% 真救回", RED),
-        ("全量冻结评测底座", "103,500 张", "官方 345 类每类 300 张测试（511,602 前缀），全程零外部预训练权重", INK),
+        ("纯课程完整图 Top-1", "83.36% / 84.46%", "在线 8M (Top-5 97.12%) / 已知画完终图专用 84.46%（单模 0.80M 80.73%）", TEAL),
+        ("Bonus 1 自适应早停", "71.40% / 73.99%", "纯课程 8M 71.40%（0.80M 单模+先验 68.67%）；含预训练 25 路 72.89% → EOF 73.99%", RED),
+        ("Bonus 2 独立盲测误判", "12.0% → 6.2%", "n=10,350 零重叠盲测 ±8，3M+RiskHead 83.2% 真救回；同节奏审计仍降 −2.8 pp", RED),
+        ("含预训练独立对照上限", "85.30% (Top-5 97.9%)", "39 目录终图 plus (仅限已知画完，零外部草图数据)，与纯课程主线严格分轨", INK),
     ]
     for i, (lbl, num, desc, col) in enumerate(kpis):
         yy = Inches(1.48 + i * 1.34)
@@ -828,14 +828,85 @@ def build():
     )
 
     # =========================================================================
-    # SLIDE 8: 实验设置消融（1/2）——结构、分辨率与轮数消融
+    # SLIDE 8 (NEW): 算法与系统深化（5/5）——Codex Round 30–49 强基线、反事实与 EOF 条件级联
+    # =========================================================================
+    s_cx = prs.slides.add_slide(blank)
+    add_header(
+        s_cx,
+        "03  ALGORITHM & SYSTEM AUDIT (5/5)  ·  强基线审计、反事实核验与流式 EOF 级联",
+        "流式 EOF 条件级联省 75.8% 重型调用达 73.99%；强对照全面核验真实净增益",
+        8,
+    )
+
+    # 左：原生矢量折线图——EOF 条件级联成本-准确率曲线（Round 48 end25_48）
+    add_text(s_cx, Inches(0.60), Inches(1.38), Inches(6.20), Inches(0.28), "A. 流式 EOF 条件级联：调用 plus 比例 vs 三笔档准确率（2.570 笔）", size=10.8, color=INK, bold=True)
+    cd_eof = CategoryChartData()
+    cd_eof.categories = ["无EOF\n原25路", "0%调用\nprior重排", "1.65%\n(10%分位)", "4.41%\n(25%甜点)", "9.08%\n(50%分位)", "18.23%\n全落空调plus"]
+    cd_eof.add_series("三笔档整体 Top-1 (%)", [72.89, 73.82, 73.92, 73.99, 74.01, 74.01])
+
+    ch_eof_shp = s_cx.shapes.add_chart(
+        XL_CHART_TYPE.LINE_MARKERS, Inches(0.50), Inches(1.72), Inches(6.35), Inches(4.10), cd_eof
+    )
+    ch_eof = ch_eof_shp.chart
+    style_chart_common(ch_eof, False)
+    style_axis(ch_eof.category_axis, font_size=8.8, grid=False)
+    style_axis(ch_eof.value_axis, font_size=9.0, num_format='0.0"%"', grid=True, min_v=72.6, max_v=74.3, major_unit=0.3)
+    ser_e = ch_eof.series[0]
+    ser_e.format.line.color.rgb = TEAL
+    ser_e.format.line.width = Pt(2.4)
+    ser_e.marker.size = 6
+    ser_e.marker.format.fill.solid()
+    ser_e.marker.format.fill.fore_color.rgb = TEAL
+    ser_e.marker.format.line.color.rgb = BG_WHITE
+    set_series_data_labels(ser_e, fmt="0.00", font_size=8.8, color=TEAL, pos=XL_LABEL_POSITION.ABOVE)
+    ser_e.points[0].data_label.position = XL_LABEL_POSITION.BELOW
+
+    add_text(
+        s_cx, Inches(0.60), Inches(5.94), Inches(6.20), Inches(0.96),
+        "协议严守：主动早停绝不调用终图模型；仅当策略决定“继续看下一笔”却收到流结束事件（EOF，占 18.23%）时触发。仅复用已有 25 路做 prior 重排即涨 +0.93 pp（73.82%）；按分差仅对 4.41% 决策转交 plus（省 75.8% 调用）即达 73.99%（五笔档达 83.18%）。",
+        size=9.8, color=INK_BODY, line_spacing=1.26,
+    )
+
+    # 右上：强基线、反事实与分轨核心审计表
+    add_text(s_cx, Inches(7.05), Inches(1.38), Inches(5.63), Inches(0.28), "B. 强基线、反事实与外部预训练独立对照（Round 30–49）", size=10.8, color=INK, bold=True)
+    tcx_shp = s_cx.shapes.add_table(6, 3, Inches(7.05), Inches(1.72), Inches(5.63), Inches(3.25))
+    tcx = tcx_shp.table
+    tcx.columns[0].width = Inches(1.68)
+    tcx.columns[1].width = Inches(1.65)
+    tcx.columns[2].width = Inches(2.30)
+    for c, h in enumerate(["审计方向 / 轨道", "核心实测结果", "科学验证结论"]):
+        set_cell(tcx.cell(0, c), h, size=9.2, bold=True, color=TEAL, fill=BG_TINT_TEAL)
+    rows_cx = [
+        ("Mori 线性强基线\n(Round 40, 纯课程)", "分差 63.15% →\n加笔数 66.44% / 66.53%", "等待网相对强基线净优为 +0.80 pp（防弱基线虚高）"),
+        ("同节奏风险审计\n(Round 40/42, 纯课程)", "逐笔匹配交卷人数后\n提前错再降 −2.56~−2.96", "风险项在同笔配额下真正在选图，而非整体拖慢"),
+        ("位移重排控制\n(Round 45, 第四批)", "同位移集改为方向聚集\n图像+3.81 / 坐标+0.79", "独立反向印证 drift32 低频平滑与高频尖刺正交"),
+        ("纯课程终图专用\n(Round 30, 已知画完)", "84.46% (87,421张)\n双视图JS九版全对+5.26", "零外部预训练终图上限；与在线早停严格分开"),
+        ("含 ImageNet 预训练\n(Round 41/47 另列)", "25路在线 72.89%\n终图 plus 85.30%", "零外部草图数据；多步折外续看纯改时刻 +0.21 pp"),
+    ]
+    for r, row in enumerate(rows_cx, start=1):
+        for c, val in enumerate(row):
+            set_cell(tcx.cell(r, c), val, size=9.1, bold=(c == 0), color=RED if (r == 5 and c == 0) else INK_BODY, fill=BG_SUBTLE if r % 2 == 0 else None)
+    set_table_borders(tcx)
+
+    add_rect(s_cx, Inches(7.05), Inches(5.12), Inches(5.63), Inches(1.75), fill=BG_SUBTLE, line=LINE_MED, line_pt=1.0, radius=0.05)
+    add_rich_lines(
+        s_cx, Inches(7.18), Inches(5.20), Inches(5.38), Inches(1.60),
+        [
+            [("因果零泄漏与多批次防复用纪律：\n", True, TEAL), ("全线通过截断未来笔画 + 改标签 + 换 ID 的因果校验（最大偏差 ≤3e-8）；压力测试横跨 4 批严格互不重叠原画池（每批 n=10,350）。", False, INK_BODY)],
+            [("探索性口径透明：", True, RED), ("除独立盲测外，多次在既有 103.5k 测试集追问的新机制均标为探索性证据，不以测试最优倒推选型。", False, INK_BODY)],
+        ],
+        size=9.5, line_spacing=1.24, space_after=6,
+    )
+
+    # =========================================================================
+    # SLIDE 9: 实验设置消融（1/2）——结构、分辨率与轮数消融
     # =========================================================================
     s8 = prs.slides.add_slide(blank)
     add_header(
         s8,
         "04  EXPERIMENTAL SETTINGS & ABLATIONS (1/2)  ·  结构、分辨率与轮数消融",
         "形状主导识别（−52.1 pp）；128px 助深视觉涨点却令浅 CNN 掉点",
-        8,
+        9,
     )
 
     add_text(s8, Inches(0.65), Inches(1.40), Inches(5.95), Inches(0.30), "A. 笔画级结构消融（SketchXAI Tiny, 20 轮 · 测试 103,500 张）", size=11.2, color=INK, bold=True)
@@ -901,14 +972,14 @@ def build():
     )
 
     # =========================================================================
-    # SLIDE 9: 实验设置消融（2/2）——静态扩容倍数、平滑幅值无免费午餐与在线生成
+    # SLIDE 10: 实验设置消融（2/2）——静态扩容倍数、平滑幅值无免费午餐与在线生成
     # =========================================================================
     s9 = prs.slides.add_slide(blank)
     add_header(
         s9,
         "04  EXPERIMENTAL SETTINGS & ABLATIONS (2/2)  ·  静态扩容 vs 在线生成与幅值消融",
         "紧预算静态 3× 登顶、长预算在线反超；增大平滑幅值无法代替局部偏滑",
-        9,
+        10,
     )
 
     # 左：平滑幅值无免费午餐柱状图（24ep Coord Transformer，100% 冻结 JSON）
@@ -973,14 +1044,14 @@ def build():
     )
 
     # =========================================================================
-    # SLIDE 10: 研究发现、通用 ML 启示与诚实失效边界（Findings · 20%）
+    # SLIDE 11: 研究发现、通用 ML 启示与双线十大诚实反例（Findings · 20%）
     # =========================================================================
     s10 = prs.slides.add_slide(blank)
     add_header(
         s10,
-        "05  KEY FINDINGS, ML TAKEAWAYS & HONEST BOUNDARIES  ·  研究发现与边界",
-        "从 345 类草图研究中提炼的物理规律、通用 ML 启示与诚实反例（Where It Fails）",
-        10,
+        "05  KEY FINDINGS, ML TAKEAWAYS & HONEST BOUNDARIES  ·  双线联合研究发现与反例",
+        "从 345 类草图双线研究中提炼的物理规律、系统洞察与十大诚实反例",
+        11,
     )
 
     add_rect(s10, Inches(0.65), Inches(1.45), Inches(5.80), Inches(0.40), fill=BG_TINT_TEAL)
@@ -1007,12 +1078,12 @@ def build():
     add_text(s10, Inches(7.03), Inches(1.51), Inches(5.50), Inches(0.28), "B. 通用 ML 启示与诚实失效边界（Where It Fails）", size=12.0, color=RED, bold=True)
 
     right_f = [
-        ("4. 「预测」与「决策」解耦 + 跨视角共识极其高效",
-         "将早停拆为单步净收益预测 + 跨视角类别共识 + 显式风险制动，在零重叠盲测中把 3M 提前误判压至 6.22%，且 83.2% 被拦截样本真正反败为胜答对。"),
-        ("5. 反例一：无监督 TTA-Stability 在分布外偏移下反伤",
-         "平滑抖动 TTA 在干净单模仅微涨 +0.10 pp，叠先验即饱和；但塞入仅干净训练的 Wait-MLP 面对定向偏滑时反使 k=2 提前误判恶化 +1.5 ~ +2.6 pp，无法替代显式 RiskHead。"),
-        ("6. 反例二：紧预算早停陷阱、浅网高分掉点与算力口径",
-         "干净等待网在 k=2 强偏滑易过早抢答（需 RiskHead 兜底）；8-Layer CNN 强切 128px 反跌 −6.23 pp；多模型集成对齐的是笔画成本而非推理耗时（低延迟场景推荐单 0.80M + Prior）。"),
+        ("4. 「预测」与「决策」解耦 + 条件级联极具系统效率",
+         "单步/多步净收益 + 类别先验 + RiskHead 在盲测压半提前误判（83.2% 真救回）；流式 EOF 仅以 4.4% 重型调用拿下 73.99%（省 75.8% 调用）。同节奏审计证实风险项真正在挑图（−2.8 pp）。"),
+        ("5. 反例一：无监督 TTA 反伤 & 图像连续一致的“假稳定”",
+         "平滑 TTA 塞入干净等待网面对 ±8 偏滑反增提前误判 +1.5~+2.6 pp；±12 下图像连续两笔一致仍有 54.9% 持续猜错（升权反跌 −1.01 pp）。39 路逐笔更准但交卷反跌，源于 EOF 落空错配。"),
+        ("6. 反例二：弱基线错觉、负实验淘汰与严格口径边界",
+         "Mori 线性强基线将等待优势由 3.92→0.80 pp；ModDrop、6 种终图前二重排、只学可挽回提前错 (rescue) 与 8-Layer CNN 128px (−6.23 pp) 均被证伪淘汰。纯课程与预训练、笔画成本与算力须严格分报。"),
     ]
     for i, (h, desc) in enumerate(right_f):
         yy = Inches(2.02 + i * 1.62)
@@ -1023,7 +1094,7 @@ def build():
 
     OUT_PPTX.parent.mkdir(parents=True, exist_ok=True)
     prs.save(str(OUT_PPTX))
-    print(f"Saved editable 10-slide vector PPTX to {OUT_PPTX} ({OUT_PPTX.stat().st_size} bytes, {len(prs.slides)} slides)")
+    print(f"Saved editable {len(prs.slides)}-slide vector PPTX to {OUT_PPTX} ({OUT_PPTX.stat().st_size} bytes, {len(prs.slides)} slides)")
     try:
         prs.save(str(OUT_PPTX_PRIMARY))
         print(f"Also updated primary {OUT_PPTX_PRIMARY}")

@@ -1,0 +1,222 @@
+{
+  "stats": {
+    "clean": {
+      "old": {
+        "correct": 69475,
+        "fixed": 65889,
+        "full": 84100
+      },
+      "current": {
+        "correct": 69959,
+        "fixed": 67093,
+        "full": 85116
+      },
+      "sorted": {
+        "correct": 69875,
+        "fixed": 67158,
+        "full": 84795
+      },
+      "same": {
+        "correct": 69877,
+        "fixed": 67140,
+        "full": 84781
+      },
+      "clean": {
+        "correct": 69824,
+        "fixed": 67086,
+        "full": 84704
+      },
+      "prior": {
+        "correct": 69884,
+        "fixed": 67164,
+        "full": 84806
+      }
+    },
+    "second": {
+      "old": {
+        "correct": 61547,
+        "fixed": 57432,
+        "full": 74321,
+        "robust": 5102,
+        "edited": 54604
+      },
+      "current": {
+        "correct": 61747,
+        "fixed": 57791,
+        "full": 74785,
+        "robust": 5059,
+        "edited": 54752
+      },
+      "sorted": {
+        "correct": 61697,
+        "fixed": 57904,
+        "full": 74564,
+        "robust": 5049,
+        "edited": 54712
+      },
+      "same": {
+        "correct": 61679,
+        "fixed": 57918,
+        "full": 74518,
+        "robust": 5051,
+        "edited": 54692
+      },
+      "clean": {
+        "correct": 61124,
+        "fixed": 57163,
+        "full": 73956,
+        "robust": 4886,
+        "edited": 54128
+      },
+      "prior": {
+        "correct": 61698,
+        "fixed": 57885,
+        "full": 74549,
+        "robust": 5046,
+        "edited": 54706
+      }
+    },
+    "third": {
+      "old": {
+        "correct": 61592,
+        "fixed": 56804,
+        "full": 73873,
+        "robust": 5074,
+        "edited": 54635
+      },
+      "current": {
+        "correct": 61775,
+        "fixed": 57233,
+        "full": 74432,
+        "robust": 5002,
+        "edited": 54764
+      },
+      "sorted": {
+        "correct": 61706,
+        "fixed": 57272,
+        "full": 74048,
+        "robust": 5002,
+        "edited": 54695
+      },
+      "same": {
+        "correct": 61681,
+        "fixed": 57252,
+        "full": 74048,
+        "robust": 4994,
+        "edited": 54665
+      },
+      "clean": {
+        "correct": 61056,
+        "fixed": 56533,
+        "full": 73479,
+        "robust": 4821,
+        "edited": 54056
+      },
+      "prior": {
+        "correct": 61685,
+        "fixed": 57221,
+        "full": 74074,
+        "robust": 4991,
+        "edited": 54667
+      }
+    },
+    "iid": {
+      "old": {
+        "correct": 61500,
+        "fixed": 56937,
+        "full": 74278,
+        "robust": 5096,
+        "edited": 54530
+      },
+      "current": {
+        "correct": 61544,
+        "fixed": 57133,
+        "full": 74772,
+        "robust": 5011,
+        "edited": 54533
+      },
+      "sorted": {
+        "correct": 61483,
+        "fixed": 57220,
+        "full": 74528,
+        "robust": 5010,
+        "edited": 54482
+      },
+      "same": {
+        "correct": 61452,
+        "fixed": 57201,
+        "full": 74476,
+        "robust": 4998,
+        "edited": 54455
+      },
+      "clean": {
+        "correct": 60914,
+        "fixed": 56433,
+        "full": 73973,
+        "robust": 4836,
+        "edited": 53912
+      },
+      "prior": {
+        "correct": 61457,
+        "fixed": 57149,
+        "full": 74487,
+        "robust": 5016,
+        "edited": 54462
+      }
+    },
+    "cluster": {
+      "old": {
+        "correct": 61885,
+        "fixed": 57827,
+        "full": 74992,
+        "robust": 5315,
+        "edited": 54915
+      },
+      "current": {
+        "correct": 62117,
+        "fixed": 58399,
+        "full": 75738,
+        "robust": 5265,
+        "edited": 55106
+      },
+      "sorted": {
+        "correct": 62055,
+        "fixed": 58473,
+        "full": 75457,
+        "robust": 5257,
+        "edited": 55054
+      },
+      "same": {
+        "correct": 62030,
+        "fixed": 58459,
+        "full": 75425,
+        "robust": 5252,
+        "edited": 55033
+      },
+      "clean": {
+        "correct": 61720,
+        "fixed": 57986,
+        "full": 75132,
+        "robust": 5141,
+        "edited": 54718
+      },
+      "prior": {
+        "correct": 62026,
+        "fixed": 58429,
+        "full": 75431,
+        "robust": 5260,
+        "edited": 55031
+      }
+    }
+  },
+  "files": {
+    "calibration.npz": "c704ba49d5fc975954ef89c24a3f810c2958af07b2de7349640c9e52123a4bbb",
+    "clean.npz": "cf6479e4e621ebc066a6a6f9bdd4401d48945707303c0d2cb88aa85aacfe87e8",
+    "third.npz": "1c9ec6fa3b7aa3fb2154295d8acebfe9693b13aa618006a6355a0674c687303d",
+    "iid.npz": "155b8192f4987c55c23671b63fb7b3dbb37852d43dae1f87a2c4837ad4488b11",
+    "second.npz": "a39184221d93efb093e482beccadd35c3de2a68e8daf65f162c10001c172e3ea",
+    "cluster.npz": "c1226431e86c1c08c8574057221eb688628680b0dab13ba15c4bdc4378d0abf9",
+    "validation.npz": "dc2f6ebe5b66ff7c1c4b72b6fe827e4355abab5992fae0b6e607478095185ead"
+  },
+  "seconds": 29.25521731376648
+}

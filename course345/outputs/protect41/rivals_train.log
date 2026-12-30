@@ -1,0 +1,35 @@
+{"tag": "rivals", "epoch": 1, "step": 1, "of": 4313, "loss": 1.3217682157244002, "elapsed": 0.6117367744445801, "peak_MB": 3284}
+{"tag": "rivals", "epoch": 1, "step": 50, "of": 4313, "loss": 1.17364501953125, "elapsed": 3.7896335124969482, "peak_MB": 3479}
+{"tag": "rivals", "epoch": 1, "step": 600, "of": 4313, "loss": 1.2298065476190476, "elapsed": 39.1173152923584, "peak_MB": 3479}
+{"tag": "rivals", "epoch": 1, "step": 1200, "of": 4313, "loss": 1.2356126767113096, "elapsed": 77.72832798957825, "peak_MB": 3479}
+{"tag": "rivals", "epoch": 1, "step": 1800, "of": 4313, "loss": 1.2415779234871032, "elapsed": 116.42458963394165, "peak_MB": 3479}
+{"tag": "rivals", "epoch": 1, "step": 2400, "of": 4313, "loss": 1.2451824079241072, "elapsed": 155.09958410263062, "peak_MB": 3479}
+{"tag": "rivals", "epoch": 1, "step": 3000, "of": 4313, "loss": 1.2481436941964286, "elapsed": 193.74753665924072, "peak_MB": 3479}
+{"tag": "rivals", "epoch": 1, "step": 3600, "of": 4313, "loss": 1.2508577473958333, "elapsed": 232.41228532791138, "peak_MB": 3479}
+{"tag": "rivals", "epoch": 1, "step": 4200, "of": 4313, "loss": 1.2510295758928571, "elapsed": 271.19829201698303, "peak_MB": 3479}
+{"epoch": 1, "n": 483000, "views": 966000, "seconds": 278.47246050834656, "loss": 1.2512471532091098, "flips": 9606, "signature": "153509a372ace9b6ea7353eda5107f74bcdfa5b90491b0c13d777794d8f34820", "k3": 0.6474396135265701, "full": 0.803671497584541}
+{"tag": "rivals", "epoch": 2, "step": 1, "of": 4313, "loss": 1.1642622266496931, "elapsed": 0.09300470352172852, "peak_MB": 3479}
+{"tag": "rivals", "epoch": 2, "step": 50, "of": 4313, "loss": 1.2035900006975446, "elapsed": 3.258695602416992, "peak_MB": 3479}
+{"tag": "rivals", "epoch": 2, "step": 600, "of": 4313, "loss": 1.1985684058779762, "elapsed": 38.48647499084473, "peak_MB": 3479}
+{"tag": "rivals", "epoch": 2, "step": 1200, "of": 4313, "loss": 1.2054770042782739, "elapsed": 76.9580397605896, "peak_MB": 3479}
+{"tag": "rivals", "epoch": 2, "step": 1800, "of": 4313, "loss": 1.2054206194196428, "elapsed": 115.56633186340332, "peak_MB": 3479}
+{"tag": "rivals", "epoch": 2, "step": 2400, "of": 4313, "loss": 1.2051967075892858, "elapsed": 154.304851770401, "peak_MB": 3479}
+{"tag": "rivals", "epoch": 2, "step": 3000, "of": 4313, "loss": 1.2055349702380953, "elapsed": 192.86680364608765, "peak_MB": 3479}
+{"tag": "rivals", "epoch": 2, "step": 3600, "of": 4313, "loss": 1.2038663349454366, "elapsed": 231.36270928382874, "peak_MB": 3479}
+{"tag": "rivals", "epoch": 2, "step": 4200, "of": 4313, "loss": 1.2029505474064626, "elapsed": 269.9629120826721, "peak_MB": 3479}
+{"epoch": 2, "n": 483000, "views": 966000, "seconds": 277.1577637195587, "loss": 1.202700439958592, "flips": 8965, "signature": "5c34cafc1108ffe4b59ff28ead67b7805270c59b6a7570eecd389d516e4e756e", "k3": 0.6462801932367149, "full": 0.8063768115942029}
+{"tag": "rivals", "epoch": 3, "step": 1, "of": 4313, "loss": 1.2017605645315987, "elapsed": 0.09071516990661621, "peak_MB": 3479}
+{"tag": "rivals", "epoch": 3, "step": 50, "of": 4313, "loss": 1.1708244105747767, "elapsed": 3.2477848529815674, "peak_MB": 3479}
+{"tag": "rivals", "epoch": 3, "step": 600, "of": 4313, "loss": 1.1624211774553572, "elapsed": 38.476030588150024, "peak_MB": 3479}
+{"tag": "rivals", "epoch": 3, "step": 1200, "of": 4313, "loss": 1.1618252418154762, "elapsed": 76.92977261543274, "peak_MB": 3479}
+{"tag": "rivals", "epoch": 3, "step": 1800, "of": 4313, "loss": 1.1609222315228174, "elapsed": 113.314786195755, "peak_MB": 3479}
+{"tag": "rivals", "epoch": 3, "step": 2400, "of": 4313, "loss": 1.1583725120907737, "elapsed": 146.24644422531128, "peak_MB": 3479}
+{"tag": "rivals", "epoch": 3, "step": 3000, "of": 4313, "loss": 1.1561898251488094, "elapsed": 178.63820052146912, "peak_MB": 3479}
+{"tag": "rivals", "epoch": 3, "step": 3600, "of": 4313, "loss": 1.1562169053819444, "elapsed": 211.01211524009705, "peak_MB": 3479}
+{"tag": "rivals", "epoch": 3, "step": 4200, "of": 4313, "loss": 1.1552160395408164, "elapsed": 243.38816118240356, "peak_MB": 3479}
+{"epoch": 3, "n": 483000, "views": 966000, "seconds": 249.44703435897827, "loss": 1.1554866718426502, "flips": 8081, "signature": "6008c0cebfdffa931ec64b19ce6bac5471b63f3825dbf16f3ed5fd8d9da5ee1a", "k3": 0.6471497584541063, "full": 0.8066666666666666}
+{"split": "val", "step": 0}
+{"split": "val", "step": 500}
+{"split": "val", "step": 1000}
+{"split": "val", "step": 1500}
+{"split": "val", "step": 2000}

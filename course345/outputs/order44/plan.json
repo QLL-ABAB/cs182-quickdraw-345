@@ -1,0 +1,20 @@
+{
+  "ids": "ea5173d1fb41823f7c018d02419613448557aeceb0bcc8bf0e11c0ff95c59c90",
+  "proxy": "0e39970f864395a4c0461180a43bb3276f22c68472188f6976c2219f4f9c4ee2",
+  "sources": [
+    "203324bea1c8ccf34259905bfa8a62dc13d3fcc04d1cde2a6716738113fba12b",
+    "ccfbe08317b41b4acd48be4f352b2219405eaded27ca138932b1c89368bc3f0a"
+  ],
+  "primary": "5_paired minus 5_clean for each of iid and clustered. Original-level any earlier incorrect conditional on common original correctness; all nine correct, actual cost, compare paired vs fake. Within-candidate change in errors. No selection.",
+  "rules": [
+    "plain",
+    "clean",
+    "paired",
+    "fake",
+    "mass",
+    "prior",
+    "cleanrate",
+    "editrate"
+  ],
+  "script": "1e432cba93b6b1ad183f9faf5ec8f249bb1b5ac0fcaf3e316d40f1795a35ae1c"
+}

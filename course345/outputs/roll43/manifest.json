@@ -1,0 +1,8 @@
+{
+  "frozen.json": "b109c21c65e4be00444b79e8bb487492b954d0225ddf8251fa26ee9d73586ec7",
+  "results.json": "819a942603d1bdfcb445c44620da4e55d14efe7bf7e61e9c6cacad6e26827f0e",
+  "model.pt": "f4b4e1aa6665e1a6836aefa73841a249b0c369c84575b6df8c5927b9fe43435c",
+  "cal.npz": "7655dad2aa31597cfed13af8527d79f3c4ecf428146d327de6be58eac05a61ce",
+  "test.npz": "75f1e80936f8632af7bbfac20a7a7a75781566bed14041ccee98b3f17cd7a4b6",
+  "train.log": "550e79c836cd2059d4c4733aa9ec42c1a1b14caf4aa800f669c032d0d3761ebc"
+}

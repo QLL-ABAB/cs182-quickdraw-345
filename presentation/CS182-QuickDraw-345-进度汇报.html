@@ -229,24 +229,24 @@ code{font-family:var(--mono);font-size:0.9em;background:#F1EDE5;padding:2px 6px;
           <!-- 右：4块与后5页一一对应的核心成果砖 -->
           <div class="kpi-2x2">
             <div class="kpi">
-              <span class="label">基本实验 · 纯课程 Top-1</span>
-              <div class="num" style="font-size:32px">82.69% / 83.36%</div>
-              <div class="desc">升级 3M / 8M 全纯课程（Top-5 97.12%）<br>单模 0.80M Coord Trans. 达 <strong>80.73%</strong></div>
+              <span class="label">纯课程 Top-1 · Track A (0 预训练)</span>
+              <div class="num" style="font-size:31px">83.36% / 84.46%</div>
+              <div class="desc">在线 8M (Top-5 97.1%) / 终图专用 84.46%<br>单模 0.80M 达 <strong>80.73%</strong> · 3M 82.69%</div>
             </div>
             <div class="kpi">
-              <span class="label" style="color:var(--rust)">BONUS 1 · 跨视角 + 先验早停</span>
-              <div class="num" style="font-size:32px">71.05% / 71.40%</div>
-              <div class="desc">平均 2.56 笔（3 籽）；仅单 0.80M+笔数先验<br>即达 <strong>68.67%</strong>（零视觉算力超旧 3M）</div>
+              <span class="label" style="color:var(--rust)">BONUS 1 · 早停与 EOF 级联</span>
+              <div class="num" style="font-size:31px">71.40% / 73.99%</div>
+              <div class="desc">纯课程 8M 71.40%（0.80M+先验 68.67%）<br>预训练 25 路 72.89% → <strong>EOF 4.4% 级联 73.99%</strong></div>
             </div>
             <div class="kpi">
-              <span class="label" style="color:var(--indigo)">BONUS 2 · 盲测提前误判率</span>
-              <div class="num indigo" style="font-size:32px">12.0% → 6.2%</div>
-              <div class="desc">n=10,350 零重叠盲测 ±8（+RiskHead）<br>准度 48.8% → <strong>58.6%</strong> · <strong>83.2%</strong> 真救回</div>
+              <span class="label" style="color:var(--indigo)">BONUS 2 · 盲测防提前误判</span>
+              <div class="num indigo" style="font-size:31px">12.0% → 6.2%</div>
+              <div class="desc">零重叠盲测 ±8（+RiskHead），<strong>83.2%</strong> 真救回<br>同节奏强对照审计仍净降 <strong>−2.56 ~ −2.96 pp</strong></div>
             </div>
             <div class="kpi">
-              <span class="label" style="color:var(--sand-dark)">通用轨迹预处理 · 4/4 架构</span>
-              <div class="num rust" style="font-size:32px">+5.5 ~ +11.6 pp</div>
-              <div class="desc">Coord/GRU/ResNet/ViT 强偏滑全线大涨<br>103.5k 干净完整图 <strong>4/4 全部正向</strong></div>
+              <span class="label" style="color:var(--sand-dark)">含 ImageNet 预训练独立对照</span>
+              <div class="num rust" style="font-size:31px">85.30% (终图)</div>
+              <div class="desc">39 目录 plus (Top-5 97.9%，无外部草图)<br>轨迹双机制预处理 4 架构偏滑 <strong>+5.5 ~ +11.6 pp</strong></div>
             </div>
           </div>
         </div>
@@ -468,8 +468,8 @@ code{font-family:var(--mono);font-size:0.9em;background:#F1EDE5;padding:2px 6px;
               </defs>
             </svg>
           </div>
-          <div style="background:var(--sand-soft);border-radius:10px;padding:11px 15px;font-size:14.8px;color:var(--ink)">
-            <strong>第一版树模型（HistGBDT）前置验证：</strong>8-Layer CNN (灰度) 上三笔参照从置信度 59.07% → <strong>61.32%</strong>（+2.25 pp）；7 分箱实测净改善严格单调（−0.35% → +35.05%）。
+          <div style="background:var(--sand-soft);border-radius:10px;padding:11px 15px;font-size:14.2px;color:var(--ink)">
+            <strong>强基线与流式 EOF 级联（Round 40/48）：</strong>Mori 线性强基线（分差+0.2×追加笔）达 <strong>66.44%</strong>（校准等待净优为 +0.80 pp）；含预训练 25 路在线 <strong>72.89%</strong>，请求落空（18.2%）仅复用已有分数重排达 <strong>73.82%</strong>，仅 4.4% 条件转交 <code>plus</code>（省 75.8% 调用）达 <strong>73.99%</strong>。
           </div>
         </div>
 
@@ -576,8 +576,8 @@ code{font-family:var(--mono);font-size:0.9em;background:#F1EDE5;padding:2px 6px;
             </table>
           </div>
 
-          <div style="background:var(--sand-soft);border-radius:10px;padding:11px 14px;font-size:14px;color:var(--ink)">
-            <strong>单模型六级防线一致验证：</strong>单模 <code>L0→L5</code> 盲测 <code>k=3</code> ±8 从 <strong>16.21% → 7.74%</strong>（准度 44.09% → 54.72%），未见 ±12 从 <strong>19.93% → 10.00%</strong>。
+          <div style="background:var(--sand-soft);border-radius:10px;padding:10px 14px;font-size:13.8px;color:var(--ink)">
+            <strong>反事实与同节奏审计（Round 40/42/45）：</strong>逐笔对齐校准交卷人数后风险头仍降提前误判 <strong>−2.56 ~ −2.96 pp</strong>；同位移集重排为平滑聚集令图像准度回升 <strong>+3.81 pp</strong>（反向印证两机制正交）。单模 <code>L0→L5</code> 盲测 ±8 <strong>16.21% → 7.74%</strong>。
           </div>
         </div>
 
@@ -714,11 +714,11 @@ code{font-family:var(--mono);font-size:0.9em;background:#F1EDE5;padding:2px 6px;
               </tbody>
             </table>
 
-            <div style="background:#FAF0EC;border:1px solid #E8CFC6;border-radius:9px;padding:10px 12px;margin-top:11px;font-size:13.6px;line-height:1.45;color:var(--ink2)">
-              <strong style="color:var(--rust)">诚实反例（Where It Fails）：</strong>无监督平滑 <code>TTA-Stability</code> 仅在干净单模微涨 +0.10 pp，叠先验饱和；塞入干净等待网面对 ±8 偏滑反而使 k=2 提前误判上升 <strong>+1.5 ~ +2.6 pp</strong>，必须用显式 <code>RiskHead</code>。
+            <div style="background:#FAF0EC;border:1px solid #E8CFC6;border-radius:9px;padding:9px 11px;margin-top:10px;font-size:13.0px;line-height:1.42;color:var(--ink2)">
+              <strong style="color:var(--rust)">双线诚实反例（Where It Fails）：</strong>① 平滑 <code>TTA-Stab</code> 在 ±8 偏滑下使 k=2 误判反升 <strong>+1.5~+2.6 pp</strong>；② ±12 下图像连续两笔一致仍有 <strong>54.9%</strong> 持续犯错（升权反跌 −1.01 pp）；③ <code>ModDrop</code>、6 种终图前二重排与只学可挽回提前错 (<code>rescue</code>) 均经验证淘汰。
             </div>
           </div>
-          <div class="foot">温度缩放校准（<i>T</i>=1.087，ECE 3.76% → 2.14%）；纯课程升级 4M 达 83.12%、8M 达 <strong>83.36%</strong>。</div>
+          <div class="foot">温度校准 ECE 3.76%→2.14%；纯课程终图专用 <strong>84.46%</strong>，外部预训练另列 <strong>85.30%</strong>（严分轨道）。</div>
         </div>
       </div>
     </section>

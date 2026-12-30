@@ -1,0 +1,50 @@
+{
+  "code": "836a0016713625a10aebb38282366cda86f5eca60d228902e8780992a0b5c9bb",
+  "sources": [
+    "runs/aug29/geometry",
+    "long50/runs/resnet18",
+    "long50/runs/vit",
+    "long50/runs/densenet",
+    "long50/runs/gru",
+    "long50/runs/convnext",
+    "runs/stroke29/mixed",
+    "runs/mirror30/transformer",
+    "runs/mirror30/gru",
+    "runs/mirror30/resnet18",
+    "runs/mirror30/vit",
+    "runs/neighbors30",
+    "runs/phase30/e58",
+    "runs/phase30/e66",
+    "runs/kd30/student",
+    "runs/joint30/learned",
+    "runs/joint30/logits",
+    "runs/joint30/e2e",
+    "runs/sx30/tiny",
+    "runs/sx30/base",
+    "runs/ink32/gray",
+    "runs/ink32/latest",
+    "runs/ink32/previous",
+    "runs/imagevit30",
+    "runs/sx30/matched"
+  ],
+  "parent": "210ed4d02e5ada3cde2d6e39fe5a4b14302f0ea6d3806e34c29600306d959de6",
+  "stats": {
+    "current": [
+      20491,
+      8770
+    ],
+    "change": [
+      20517,
+      8780
+    ],
+    "prior": [
+      20516,
+      8794
+    ]
+  },
+  "digest": "051073333fac87c239eb9526a5139be40cd2f44ad9913ce8230f2a6718a0a381",
+  "selected": "prior",
+  "model": "ab61d4fba046bbc0423ffef16c895590efc069652427742025f2915a1e8de5b5",
+  "seconds": 14.381280183792114,
+  "primary": "3_future, frozen calls, only at failed reads. Compare original, chosen end readout using 25 cached streams, and top1_qd47 plus."
+}

@@ -1,0 +1,115 @@
+{
+  "code": "f038fb507554df9e4930219349211033484829e3769d9e183e014978a25b844e",
+  "core": "210ed4d02e5ada3cde2d6e39fe5a4b14302f0ea6d3806e34c29600306d959de6",
+  "stats": {
+    "calibration": {
+      "old": {
+        "correct": 16247,
+        "fixed": 15401,
+        "full": 19674
+      },
+      "current": {
+        "correct": 16384,
+        "fixed": 15673,
+        "full": 19913
+      },
+      "sorted": {
+        "correct": 16376,
+        "fixed": 15663,
+        "full": 19817
+      },
+      "same": {
+        "correct": 16373,
+        "fixed": 15657,
+        "full": 19822
+      },
+      "clean": {
+        "correct": 16332,
+        "fixed": 15666,
+        "full": 19784
+      },
+      "prior": {
+        "correct": 16380,
+        "fixed": 15658,
+        "full": 19837
+      }
+    },
+    "validation": {
+      "old": {
+        "correct": 20402,
+        "fixed": 19009,
+        "full": 24748,
+        "robust": 1690,
+        "edited": 18113
+      },
+      "current": {
+        "correct": 20412,
+        "fixed": 19075,
+        "full": 24730,
+        "robust": 1675,
+        "edited": 18107
+      },
+      "sorted": {
+        "correct": 20389,
+        "fixed": 19153,
+        "full": 24620,
+        "robust": 1672,
+        "edited": 18078
+      },
+      "same": {
+        "correct": 20377,
+        "fixed": 19136,
+        "full": 24595,
+        "robust": 1667,
+        "edited": 18069
+      },
+      "clean": {
+        "correct": 20189,
+        "fixed": 18907,
+        "full": 24414,
+        "robust": 1621,
+        "edited": 17895
+      },
+      "prior": {
+        "correct": 20383,
+        "fixed": 19120,
+        "full": 24605,
+        "robust": 1671,
+        "edited": 18075
+      }
+    }
+  },
+  "selected": "old",
+  "eligible": [
+    "old",
+    "current",
+    "sorted",
+    "same",
+    "prior"
+  ],
+  "meta": {
+    "current": {
+      "prefix": 613850,
+      "covered": 493880
+    },
+    "sorted": {
+      "prefix": 613850,
+      "covered": 493880
+    },
+    "same": {
+      "prefix": 613850,
+      "covered": 493880
+    },
+    "prior": {
+      "prefix": 613850,
+      "covered": 493880
+    },
+    "clean": {
+      "prefix": 613850,
+      "covered": 501547
+    }
+  },
+  "sha": "36fbd7d99ad2f6d6ab0bb9b7fd7fef4d2a752ba0d7fa2f51d46949712f28e5c0",
+  "seconds": 133.172269821167,
+  "primary": "Same minus sorted and clean at original 3_paired times, common clean-correct drawings; diagnostic fourth group."
+}
