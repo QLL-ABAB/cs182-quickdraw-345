@@ -1,0 +1,4 @@
+[START] Ours-resnet50-160px (warm-start from best.pt) | params=24,214,937 | epochs=1
+  [resnet50] ep 1/1 step 300/546 | loss=1.0179 | 555 img/s
+[EP 1/1 resnet50-160] loss=0.9181 | raw=81.58% | ema=81.57% | 2.8m *BEST(raw)*
+[DONE Ours-resnet50-160px] TEST 1v=81.474% (Top5=96.652%) | 2v-Flip=81.733% (Top5=96.796%) | 8.6m

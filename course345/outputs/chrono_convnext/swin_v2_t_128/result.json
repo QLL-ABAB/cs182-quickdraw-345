@@ -1,0 +1,47 @@
+{
+  "model": "Ours-ChronoSwinV2-T-128px",
+  "params": 28680772,
+  "side": 128,
+  "epochs": 1,
+  "best_epoch": 1,
+  "best_kind": "raw",
+  "best_sha256": "d85ee85a8d9667933ba3e494f27755597dd9bf92255e07c58d442e608aa42da4",
+  "total_sec": 245.2,
+  "val_1view": {
+    "n": 103500,
+    "top1_correct": 80572,
+    "top5_correct": 99163,
+    "top1": 0.7784734299516908,
+    "top5": 0.9580966183574879
+  },
+  "val_2view": {
+    "n": 103500,
+    "top1_correct": 80638,
+    "top5_correct": 99172,
+    "top1": 0.7791111111111111,
+    "top5": 0.958183574879227
+  },
+  "test_1view": {
+    "n": 103500,
+    "top1_correct": 80415,
+    "top5_correct": 99074,
+    "top1": 0.7769565217391304,
+    "top5": 0.9572367149758454
+  },
+  "test_2view": {
+    "n": 103500,
+    "top1_correct": 80501,
+    "top5_correct": 99109,
+    "top1": 0.7777874396135266,
+    "top5": 0.9575748792270531
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 2.12012,
+      "val_raw": 0.77971,
+      "val_ema": 0.777826,
+      "sec": 139.7
+    }
+  ]
+}

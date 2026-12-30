@@ -1,0 +1,47 @@
+{
+  "model": "Ours-convnext_tiny-160px",
+  "params": 28085433,
+  "side": 160,
+  "epochs": 1,
+  "best_epoch": 1,
+  "best_kind": "ema",
+  "best_sha256": "32f4a9a609e62da8a88f4ab35baf6483600df641db81a6e4dea85b981c35aa8d",
+  "total_sec": 535.7,
+  "val_1view": {
+    "n": 103500,
+    "top1_correct": 85791,
+    "top5_correct": 100340,
+    "top1": 0.8288985507246377,
+    "top5": 0.9694685990338164
+  },
+  "val_2view": {
+    "n": 103500,
+    "top1_correct": 85979,
+    "top5_correct": 100454,
+    "top1": 0.8307149758454107,
+    "top5": 0.9705700483091787
+  },
+  "test_1view": {
+    "n": 103500,
+    "top1_correct": 85713,
+    "top5_correct": 100304,
+    "top1": 0.8281449275362319,
+    "top5": 0.9691207729468599
+  },
+  "test_2view": {
+    "n": 103500,
+    "top1_correct": 85852,
+    "top5_correct": 100361,
+    "top1": 0.829487922705314,
+    "top5": 0.9696714975845411
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.80477,
+      "val_raw": 0.827536,
+      "val_ema": 0.828116,
+      "sec": 170.5
+    }
+  ]
+}

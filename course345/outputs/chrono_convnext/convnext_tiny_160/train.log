@@ -1,0 +1,4 @@
+[START] Ours-convnext_tiny-160px (warm-start from best.pt) | params=28,085,433 | epochs=1
+  [convnext_tiny] ep 1/1 step 300/543 | loss=0.8887 | 515 img/s
+[EP 1/1 convnext_tiny-160] loss=0.8048 | raw=82.75% | ema=82.81% | 2.8m *BEST(ema)*
+[DONE Ours-convnext_tiny-160px] TEST 1v=82.814% (Top5=96.912%) | 2v-Flip=82.949% (Top5=96.967%) | 8.9m

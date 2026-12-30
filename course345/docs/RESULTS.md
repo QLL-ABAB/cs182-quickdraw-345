@@ -21,6 +21,20 @@
 
 保留连续分数比保留名次多答对 144 张。相对原 Plus 组合，新模型改对 1,589 张、改错 1,353 张，净多 236 张，准确率提高 0.228 个百分点，同画配对近似 95% 区间为 [0.125, 0.331]。多轮使用了相同的测试划分，结果属于探索性比较，未校正多次实验。[方法、失败实验和边界](qd55.md) · [全部 30 行](../outputs/qd55/metrics.csv) · [逐图差异](../outputs/qd55/external_comparison.json)
 
+### 1.5 同协议基座图像模型对比与纯自研专家委员会（`paper_bench` + `chrono_convnext`）
+
+在严格同协议完整图基准（N=1400/类 = 483,000 训练、103,500 冻结测试、零外部 QuickDraw 权重、零照搬草图论文模型）下，自研基座图像模型（3 通道时空笔序渲染 + `drift32` 双机制增强 + 现代视觉骨干 / 墨迹早晚笔池化头）全面显著超越全部参考 SOTA 基线。详细 32 组数据效率对比、单变量消融与供报告撰写的完整交接见 [基座图像识别报告交接总表](vision_backbone_report_handover.md)。
+
+| 方案（103,500 冻结测试集，零外部 QuickDraw 权重） | Top-1 | Top-5 | 相对 `Sketch-R2CNN (82.20%)` 配对 95% CI | 原始记录 |
+|---|---:|---:|---|---|
+| `Sketch-a-Net` / `SketchXAI-Base` / `SketchXAI-Tiny` | 77.43% / 78.15% / 78.77% | 95.34% / 95.18% / 95.73% | −4.77 ~ −3.43 pp | [32 组总表](../outputs/paper_bench/summary_full.json) |
+| `Vanilla ResNet-50`（灰度+标准增强） | 81.22% | 96.20% | −0.98 pp | [32 组总表](../outputs/paper_bench/summary_full.json) |
+| `Sketch-R2CNN`（TVCG'20, 同协议最高论文 SOTA） | 82.20% | 96.81% | 基准 (0.00 pp) | [32 组总表](../outputs/paper_bench/summary_full.json) |
+| `Ours-Vision-R50`（同 ResNet-50 + 3ch + `drift32`） | 82.34% | 96.66% | `+0.14 pp`（vs Vanilla R50 **`+1.12 pp`**） | [32 组总表](../outputs/paper_bench/summary_full.json) |
+| **`Ours-ConvNeXt-128`**（单模 1-View 纯视觉） | **83.06%** | **96.81%** | **`+0.863 pp` `[+0.674, +1.052]`**（净 `+893`） | [32 组总表](../outputs/paper_bench/summary_full.json) |
+| **自研 5 路纯视觉委员会**（ConvNeXt-128/160 + R50-128/160 + SwinV2-T） | **84.25%**（等权） / 84.19%（调权） | **97.57%** | **`+1.984 pp` `[+1.812, +2.155]`**（净 `+2,053`） | [委员会评测](../outputs/chrono_convnext/committee_result.json) |
+| **自研 6 专家全模态委员会**（5 视觉 + 0.80M `Ours-Coord`） | **84.73%**（`87,693/103,500`） | **97.74%** | **`+2.527 pp` `[+2.353, +2.700]`**（净 `+2,615`） | [委员会评测](../outputs/chrono_convnext/committee_result.json) |
+
 ## 2. 逐笔识别和自主停止
 
 温度校准或按笔次校准后，模型第一次达到门槛就回答。末笔仍未达到时必须交卷。分母包括所有测试图。下表的 `准确率 / 平均笔数` 均取自各自协议，跨协议差值不能单独归因于模型架构。

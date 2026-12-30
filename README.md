@@ -28,6 +28,7 @@
 
 | 用途 | 文件路径 | 说明 |
 |---|---|---|
+| **🔥 基座图像识别报告交接总表（供 Codex / 报告撰写）** | [`course345/docs/vision_backbone_report_handover.md`](course345/docs/vision_backbone_report_handover.md) | 同协议 32 组 `paper_bench`（8 架构 × 4 预算）公平对照与 `chrono_convnext` 纯自研多架构视觉/6 专家委员会（单模 `83.06%` / 5 视觉 `84.25%` / 6 专家 `84.73%` vs `Sketch-R2CNN 82.20%`，配对 95% CI 与高清图索引） |
 | **🔥 主线纠偏与时序早停终版报告（最先读）** | [`course345/docs/temporal51_report.md`](course345/docs/temporal51_report.md) | 100% 回归纯课程 345 类零外部预训练：**固定置信度主评价标准（原始 + Guo 2017 温度校准）**、`128px 3 通道时序笔序 ResNet-18 & ViT-6L`、`1D-TCN (50ep)`、`2-Layer LSTM`、`笔画 Causal-GRU`、**真·因果时序早停家族与多架构早停融合（`StopEns`）**，及盲测**风险门控 `τ=0.80`** |
 | **原题必交图 & 最新主线前沿图（`fig5–fig8`）** | [`fig5`](course345/outputs/temporal51/fig5_class_early_difficulty.png) · [`fig6`](course345/outputs/temporal51/fig6_early_prediction_cases.png) · [`fig7`](course345/outputs/temporal51/fig7_fixed_confidence_pareto.png) · [`fig8`](course345/outputs/temporal51/fig8_stopper_ensemble_and_blind_risk.png) | 345 类早猜难度全景、6 组真实草图逐笔演进案例、固定置信度停笔前沿、早停策略架构谱系与盲测风险门控 |
 | **课堂 Pre 矢量 PPT（可直接编辑）** | [`presentation/CS182-QuickDraw-345-Pre.pptx`](presentation/CS182-QuickDraw-345-Pre.pptx) | **11 页**极简学术风格（已完全对齐纯课程早期识别与因果早停主线，原生 PowerPoint 可编辑图表 + 真实案例图） |

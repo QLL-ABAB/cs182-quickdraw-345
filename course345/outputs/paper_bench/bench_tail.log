@@ -1,0 +1,46 @@
+Loaded train/val/test to GPU in 1.1s
+
+[START] ours_coord | n=1400/cls (483,000 total) | epochs=24 | params=797,273
+  ep  1/24 | loss=3.6802 | val_top1=47.8841% | 12.0s *BEST*
+  ep  2/24 | loss=2.0898 | val_top1=60.7884% | 11.6s *BEST*
+  ep  3/24 | loss=1.6660 | val_top1=67.1536% | 11.6s *BEST*
+  ep  4/24 | loss=1.4660 | val_top1=71.2812% | 11.7s *BEST*
+  ep  5/24 | loss=1.3628 | val_top1=73.3971% | 11.6s *BEST*
+  ep  6/24 | loss=1.2922 | val_top1=74.9217% | 11.6s *BEST*
+  ep  7/24 | loss=1.2421 | val_top1=75.7043% | 11.6s *BEST*
+  ep  8/24 | loss=1.1975 | val_top1=76.1739% | 11.5s *BEST*
+  ep  9/24 | loss=1.1589 | val_top1=76.9971% | 11.6s *BEST*
+  ep 10/24 | loss=1.1264 | val_top1=77.8667% | 11.6s *BEST*
+  ep 11/24 | loss=1.0958 | val_top1=77.9652% | 11.6s *BEST*
+  ep 12/24 | loss=1.0667 | val_top1=78.6899% | 11.5s *BEST*
+  ep 13/24 | loss=1.0392 | val_top1=79.1014% | 11.6s *BEST*
+  ep 14/24 | loss=1.0114 | val_top1=79.2754% | 11.6s *BEST*
+  ep 15/24 | loss=0.9865 | val_top1=79.5826% | 11.6s *BEST*
+  ep 16/24 | loss=0.9638 | val_top1=80.1101% | 14.7s *BEST*
+  ep 18/24 | loss=0.9203 | val_top1=80.5623% | 22.3s *BEST*
+  ep 20/24 | loss=0.8859 | val_top1=80.8696% | 33.4s *BEST*
+  ep 21/24 | loss=0.8720 | val_top1=81.1014% | 34.0s *BEST*
+  ep 24/24 | loss=0.8490 | val_top1=81.0145% | 22.6s 
+[DONE] ours_coord n=1400 | best_ep=21/24 | val=81.1014% | TEST_TOP1=80.7266% (Top5=96.7053%) | 421.2s
+
+[START] sketchanet | n=1400/cls (483,000 total) | epochs=18 | params=3,346,329
+  ep  1/18 | loss=3.1522 | val_top1=50.6029% | 47.4s *BEST*
+  ep  2/18 | loss=2.0686 | val_top1=61.3275% | 42.9s *BEST*
+  ep  3/18 | loss=1.8633 | val_top1=65.5826% | 29.6s *BEST*
+  ep  4/18 | loss=1.7638 | val_top1=68.8290% | 35.4s *BEST*
+  ep  5/18 | loss=1.6908 | val_top1=70.5565% | 38.1s *BEST*
+  ep  6/18 | loss=1.6336 | val_top1=72.3884% | 38.3s *BEST*
+  ep  7/18 | loss=1.5846 | val_top1=73.4551% | 50.8s *BEST*
+  ep  8/18 | loss=1.5418 | val_top1=73.6232% | 47.8s *BEST*
+  ep  9/18 | loss=1.4987 | val_top1=73.9942% | 38.2s *BEST*
+  ep 10/18 | loss=1.4630 | val_top1=75.4899% | 51.8s *BEST*
+  ep 12/18 | loss=1.3988 | val_top1=76.3304% | 85.8s *BEST*
+  ep 13/18 | loss=1.3699 | val_top1=76.7478% | 67.8s *BEST*
+  ep 14/18 | loss=1.3439 | val_top1=77.2464% | 66.3s *BEST*
+  ep 15/18 | loss=1.3240 | val_top1=77.3681% | 65.6s *BEST*
+  ep 16/18 | loss=1.3072 | val_top1=77.3913% | 59.3s *BEST*
+  ep 17/18 | loss=1.2982 | val_top1=77.7275% | 61.3s *BEST*
+  ep 18/18 | loss=1.2903 | val_top1=77.6116% | 67.0s 
+[DONE] sketchanet n=1400 | best_ep=17/18 | val=77.7275% | TEST_TOP1=77.4329% (Top5=95.3449%) | 979.5s
+
+[START] sketchxai_base | n=1400/cls (483,000 total) | epochs=12 | params=90,218,073

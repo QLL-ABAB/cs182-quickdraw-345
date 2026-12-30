@@ -1,0 +1,4 @@
+[START] Ours-ChronoSwinV2-T (128px) | params=28,680,772 | epochs=1
+  [SwinV2-T] ep 1/1 step 500/969 | loss=2.6955 | 1750 img/s
+[EP 1/1 SwinV2-T] loss=2.1201 | raw=77.97% | ema=77.78% | 2.3m *BEST(raw)*
+[DONE SwinV2-T] TEST 1v=77.696% (Top5=95.724%) | 2v-Flip=77.779% (Top5=95.757%) | 4.1m

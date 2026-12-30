@@ -1,0 +1,68 @@
+{
+  "resnet50_imagenet1k_v2": {
+    "source": "torchvision.models.ResNet50_Weights.IMAGENET1K_V2",
+    "params": 25557032
+  },
+  "convnext_tiny_imagenet1k_v1": {
+    "source": "torchvision.models.ConvNeXt_Tiny_Weights.IMAGENET1K_V1",
+    "params": 28589128
+  },
+  "vit_tiny_patch16_224": {
+    "source": "hf://WinKawaks/vit-tiny-patch16-224",
+    "path": "runs/paper_bench/weights/vit-tiny-patch16-224.bin",
+    "bytes": 33617713,
+    "sha256": "7a1d85957bc2aec480b393968779d567f7f548f7418fad700c94b9e129aac5b8",
+    "n_keys": 200,
+    "sample_keys": [
+      "vit.embeddings.cls_token",
+      "vit.embeddings.position_embeddings",
+      "vit.embeddings.patch_embeddings.projection.weight",
+      "vit.embeddings.patch_embeddings.projection.bias",
+      "vit.encoder.layer.0.attention.attention.query.weight",
+      "vit.encoder.layer.0.attention.attention.query.bias",
+      "vit.encoder.layer.0.attention.attention.key.weight",
+      "vit.encoder.layer.0.attention.attention.key.bias",
+      "vit.encoder.layer.0.attention.attention.value.weight",
+      "vit.encoder.layer.0.attention.attention.value.bias",
+      "vit.encoder.layer.0.attention.output.dense.weight",
+      "vit.encoder.layer.0.attention.output.dense.bias"
+    ],
+    "tail_keys": [
+      "vit.encoder.layer.11.layernorm_after.weight",
+      "vit.encoder.layer.11.layernorm_after.bias",
+      "vit.layernorm.weight",
+      "vit.layernorm.bias",
+      "classifier.weight",
+      "classifier.bias"
+    ]
+  },
+  "vit_base_patch16_224": {
+    "source": "hf://google/vit-base-patch16-224",
+    "path": "runs/paper_bench/weights/vit-base-patch16-224.bin",
+    "bytes": 346351599,
+    "sha256": "5f17067668129d23b52524f90a805e7d9914c276d90a59a13ebe81a09e40ceca",
+    "n_keys": 200,
+    "sample_keys": [
+      "vit.embeddings.cls_token",
+      "vit.embeddings.position_embeddings",
+      "vit.embeddings.patch_embeddings.projection.weight",
+      "vit.embeddings.patch_embeddings.projection.bias",
+      "vit.encoder.layer.0.attention.attention.query.weight",
+      "vit.encoder.layer.0.attention.attention.query.bias",
+      "vit.encoder.layer.0.attention.attention.key.weight",
+      "vit.encoder.layer.0.attention.attention.key.bias",
+      "vit.encoder.layer.0.attention.attention.value.weight",
+      "vit.encoder.layer.0.attention.attention.value.bias",
+      "vit.encoder.layer.0.attention.output.dense.weight",
+      "vit.encoder.layer.0.attention.output.dense.bias"
+    ],
+    "tail_keys": [
+      "vit.encoder.layer.11.layernorm_after.weight",
+      "vit.encoder.layer.11.layernorm_after.bias",
+      "vit.layernorm.weight",
+      "vit.layernorm.bias",
+      "classifier.weight",
+      "classifier.bias"
+    ]
+  }
+}
