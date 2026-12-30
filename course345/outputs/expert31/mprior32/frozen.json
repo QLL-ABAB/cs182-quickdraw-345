@@ -1,0 +1,173 @@
+{
+  "paths": [
+    "runs/aug29/geometry",
+    "long50/runs/resnet18",
+    "long50/runs/vit",
+    "long50/runs/densenet",
+    "long50/runs/gru",
+    "long50/runs/convnext",
+    "runs/stroke29/mixed",
+    "runs/mirror30/transformer",
+    "runs/mirror30/gru",
+    "runs/mirror30/resnet18",
+    "runs/mirror30/vit",
+    "runs/neighbors30",
+    "runs/phase30/e58",
+    "runs/phase30/e66",
+    "runs/kd30/student",
+    "runs/joint30/learned",
+    "runs/joint30/logits",
+    "runs/joint30/e2e",
+    "runs/sx30/tiny",
+    "runs/sx30/base",
+    "runs/ink32/previous",
+    "runs/imagevit30",
+    "runs/sx30/matched"
+  ],
+  "fit_per_class": 200,
+  "hold_per_class": 100,
+  "seed": 3042,
+  "models": {
+    "change42": {
+      "seed": 42,
+      "epoch": 14,
+      "curve": [
+        [
+          8,
+          29345
+        ],
+        [
+          14,
+          29366
+        ],
+        [
+          19,
+          29347
+        ],
+        [
+          22,
+          29352
+        ]
+      ]
+    },
+    "change73": {
+      "seed": 73,
+      "epoch": 14,
+      "curve": [
+        [
+          8,
+          29346
+        ],
+        [
+          14,
+          29379
+        ],
+        [
+          19,
+          29344
+        ],
+        [
+          22,
+          29328
+        ]
+      ]
+    },
+    "change91": {
+      "seed": 91,
+      "epoch": 19,
+      "curve": [
+        [
+          8,
+          29322
+        ],
+        [
+          14,
+          29330
+        ],
+        [
+          19,
+          29343
+        ],
+        [
+          22,
+          29333
+        ]
+      ]
+    },
+    "specialist42": {
+      "seed": 42,
+      "epoch": 22,
+      "curve": [
+        [
+          8,
+          29359
+        ],
+        [
+          14,
+          29372
+        ],
+        [
+          19,
+          29379
+        ],
+        [
+          22,
+          29388
+        ]
+      ]
+    },
+    "specialist73": {
+      "seed": 73,
+      "epoch": 14,
+      "curve": [
+        [
+          8,
+          29342
+        ],
+        [
+          14,
+          29373
+        ],
+        [
+          19,
+          29368
+        ],
+        [
+          22,
+          29361
+        ]
+      ]
+    },
+    "specialist91": {
+      "seed": 91,
+      "epoch": 19,
+      "curve": [
+        [
+          8,
+          29350
+        ],
+        [
+          14,
+          29321
+        ],
+        [
+          19,
+          29367
+        ],
+        [
+          22,
+          29363
+        ]
+      ]
+    }
+  },
+  "validation": {
+    "baseline": 0.8512753623188406,
+    "change": 0.8513333333333334,
+    "blend_change": 0.8513913043478261,
+    "specialist": 0.8513623188405797,
+    "blend_specialist": 0.8523478260869565
+  },
+  "selected": "blend_specialist",
+  "sha256": "e0829ffa62978a49bcbee38ec5f13dd08dc68af781f4fc3de5425cfb71af837a"
+}

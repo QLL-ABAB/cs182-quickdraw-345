@@ -1,0 +1,187 @@
+{
+  "seconds": 12.650224924087524,
+  "stats": {
+    "clean": {
+      "global_one": [
+        69667,
+        265276
+      ],
+      "time_one": [
+        69673,
+        265302
+      ],
+      "global_adjust": [
+        69663,
+        265219
+      ],
+      "time_adjust": [
+        69651,
+        265168
+      ],
+      "global_fixed": [
+        69749,
+        265344
+      ],
+      "time_fixed": [
+        69714,
+        265094
+      ],
+      "global_guide": [
+        69689,
+        265382
+      ],
+      "time_guide": [
+        69707,
+        265283
+      ],
+      "global_uncorrected": [
+        69729,
+        265423
+      ],
+      "time_uncorrected": [
+        69764,
+        265395
+      ],
+      "global_ratio": [
+        69730,
+        265558
+      ],
+      "time_ratio": [
+        69704,
+        265300
+      ],
+      "global_ratio_raw": [
+        69751,
+        265372
+      ],
+      "time_ratio_raw": [
+        69755,
+        265528
+      ]
+    },
+    "third": {
+      "global_one": [
+        61592,
+        250147
+      ],
+      "time_one": [
+        61596,
+        250173
+      ],
+      "global_adjust": [
+        61573,
+        249737
+      ],
+      "time_adjust": [
+        61615,
+        249753
+      ],
+      "global_fixed": [
+        61811,
+        251346
+      ],
+      "time_fixed": [
+        61777,
+        250717
+      ],
+      "global_guide": [
+        61795,
+        250900
+      ],
+      "time_guide": [
+        61742,
+        250381
+      ],
+      "global_uncorrected": [
+        61857,
+        251398
+      ],
+      "time_uncorrected": [
+        61774,
+        250663
+      ],
+      "global_ratio": [
+        61445,
+        249339
+      ],
+      "time_ratio": [
+        61517,
+        249953
+      ],
+      "global_ratio_raw": [
+        61504,
+        249649
+      ],
+      "time_ratio_raw": [
+        61595,
+        250389
+      ]
+    },
+    "second": {
+      "global_one": [
+        61597,
+        248874
+      ],
+      "time_one": [
+        61600,
+        248903
+      ],
+      "global_adjust": [
+        61575,
+        248361
+      ],
+      "time_adjust": [
+        61580,
+        248323
+      ],
+      "global_fixed": [
+        61786,
+        249942
+      ],
+      "time_fixed": [
+        61720,
+        249308
+      ],
+      "global_guide": [
+        61652,
+        249207
+      ],
+      "time_guide": [
+        61653,
+        248737
+      ],
+      "global_uncorrected": [
+        61707,
+        249712
+      ],
+      "time_uncorrected": [
+        61680,
+        249058
+      ],
+      "global_ratio": [
+        61488,
+        248257
+      ],
+      "time_ratio": [
+        61522,
+        248732
+      ],
+      "global_ratio_raw": [
+        61516,
+        248506
+      ],
+      "time_ratio_raw": [
+        61601,
+        249066
+      ]
+    }
+  },
+  "files": {
+    "calibration.npz": "0dcab96623e0a7ebe0332cbdeb0935bdaf9e0804d3142f38d1422bbeac0a9d2f",
+    "folds.npz": "f480acdcc702b67123f353bc10924bab288164eca7220212b2261a6a15bd74b1",
+    "clean.npz": "099cbd9b5e2ac45b256e6763f3d1f46c1268f05bbc9595ce1712e78fb05985d3",
+    "third.npz": "bd8c193d3d65dc8365fc029939f9b694b8a9ac5c0ccd96af8767c2e5a5a5e721",
+    "second.npz": "88c2d5973827ee15c672636c0f16e7d040212e588248ad47904609dff11cab37",
+    "validation.npz": "644232ab3d9203f990d87c691e0469a7ba4f82e676374158c3247b23942457a2"
+  }
+}

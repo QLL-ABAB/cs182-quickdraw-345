@@ -1,0 +1,35 @@
+{"tag": "monotone", "epoch": 1, "step": 1, "of": 4313, "loss": 1.3131074905395508, "elapsed": 0.6237790584564209, "peak_MB": 3284}
+{"tag": "monotone", "epoch": 1, "step": 50, "of": 4313, "loss": 1.1576674107142857, "elapsed": 3.5293633937835693, "peak_MB": 3479}
+{"tag": "monotone", "epoch": 1, "step": 600, "of": 4313, "loss": 1.2130926804315476, "elapsed": 36.09817981719971, "peak_MB": 3479}
+{"tag": "monotone", "epoch": 1, "step": 1200, "of": 4313, "loss": 1.2189883277529763, "elapsed": 72.37182235717773, "peak_MB": 3479}
+{"tag": "monotone", "epoch": 1, "step": 1800, "of": 4313, "loss": 1.2247117590525793, "elapsed": 108.6100378036499, "peak_MB": 3479}
+{"tag": "monotone", "epoch": 1, "step": 2400, "of": 4313, "loss": 1.2282648577008928, "elapsed": 144.7377097606659, "peak_MB": 3479}
+{"tag": "monotone", "epoch": 1, "step": 3000, "of": 4313, "loss": 1.2312232142857142, "elapsed": 180.8529863357544, "peak_MB": 3479}
+{"tag": "monotone", "epoch": 1, "step": 3600, "of": 4313, "loss": 1.2339102802579365, "elapsed": 217.01397562026978, "peak_MB": 3479}
+{"tag": "monotone", "epoch": 1, "step": 4200, "of": 4313, "loss": 1.234058912627551, "elapsed": 253.1093246936798, "peak_MB": 3479}
+{"epoch": 1, "n": 483000, "views": 966000, "seconds": 259.9269230365753, "loss": 1.234282867494824, "flips": 9548, "signature": "153509a372ace9b6ea7353eda5107f74bcdfa5b90491b0c13d777794d8f34820", "k3": 0.6464734299516908, "full": 0.8043478260869565}
+{"tag": "monotone", "epoch": 2, "step": 1, "of": 4313, "loss": 1.1670641217912947, "elapsed": 0.08799290657043457, "peak_MB": 3479}
+{"tag": "monotone", "epoch": 2, "step": 50, "of": 4313, "loss": 1.1875714111328124, "elapsed": 3.0223958492279053, "peak_MB": 3479}
+{"tag": "monotone", "epoch": 2, "step": 600, "of": 4313, "loss": 1.1805215308779762, "elapsed": 36.02566337585449, "peak_MB": 3479}
+{"tag": "monotone", "epoch": 2, "step": 1200, "of": 4313, "loss": 1.1876106770833332, "elapsed": 72.09179973602295, "peak_MB": 3479}
+{"tag": "monotone", "epoch": 2, "step": 1800, "of": 4313, "loss": 1.1876149398561509, "elapsed": 108.15633296966553, "peak_MB": 3479}
+{"tag": "monotone", "epoch": 2, "step": 2400, "of": 4313, "loss": 1.18747802734375, "elapsed": 144.18424487113953, "peak_MB": 3479}
+{"tag": "monotone", "epoch": 2, "step": 3000, "of": 4313, "loss": 1.1878792782738095, "elapsed": 179.89464473724365, "peak_MB": 3479}
+{"tag": "monotone", "epoch": 2, "step": 3600, "of": 4313, "loss": 1.1862952628968253, "elapsed": 214.3721513748169, "peak_MB": 3479}
+{"tag": "monotone", "epoch": 2, "step": 4200, "of": 4313, "loss": 1.1853508981717686, "elapsed": 249.401469707489, "peak_MB": 3479}
+{"epoch": 2, "n": 483000, "views": 966000, "seconds": 256.1512224674225, "loss": 1.1850979554865424, "flips": 8897, "signature": "5c34cafc1108ffe4b59ff28ead67b7805270c59b6a7570eecd389d516e4e756e", "k3": 0.6468599033816426, "full": 0.808695652173913}
+{"tag": "monotone", "epoch": 3, "step": 1, "of": 4313, "loss": 1.1952694484165736, "elapsed": 0.09191107749938965, "peak_MB": 3479}
+{"tag": "monotone", "epoch": 3, "step": 50, "of": 4313, "loss": 1.1558503069196429, "elapsed": 3.08992338180542, "peak_MB": 3479}
+{"tag": "monotone", "epoch": 3, "step": 600, "of": 4313, "loss": 1.1443327985491072, "elapsed": 36.15309810638428, "peak_MB": 3479}
+{"tag": "monotone", "epoch": 3, "step": 1200, "of": 4313, "loss": 1.1438784644717261, "elapsed": 71.82159900665283, "peak_MB": 3479}
+{"tag": "monotone", "epoch": 3, "step": 1800, "of": 4313, "loss": 1.1430295913938493, "elapsed": 106.79987812042236, "peak_MB": 3479}
+{"tag": "monotone", "epoch": 3, "step": 2400, "of": 4313, "loss": 1.1405001395089285, "elapsed": 141.6966586112976, "peak_MB": 3479}
+{"tag": "monotone", "epoch": 3, "step": 3000, "of": 4313, "loss": 1.1383823474702381, "elapsed": 176.9697949886322, "peak_MB": 3479}
+{"tag": "monotone", "epoch": 3, "step": 3600, "of": 4313, "loss": 1.1382841176835317, "elapsed": 211.97830319404602, "peak_MB": 3479}
+{"tag": "monotone", "epoch": 3, "step": 4200, "of": 4313, "loss": 1.137216198979592, "elapsed": 246.91022276878357, "peak_MB": 3479}
+{"epoch": 3, "n": 483000, "views": 966000, "seconds": 253.4658727645874, "loss": 1.1374963768115942, "flips": 8039, "signature": "6008c0cebfdffa931ec64b19ce6bac5471b63f3825dbf16f3ed5fd8d9da5ee1a", "k3": 0.6484057971014493, "full": 0.8089855072463769}
+{"split": "val", "step": 0}
+{"split": "val", "step": 500}
+{"split": "val", "step": 1000}
+{"split": "val", "step": 1500}
+{"split": "val", "step": 2000}

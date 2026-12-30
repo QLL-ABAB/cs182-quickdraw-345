@@ -25,3 +25,17 @@
 {"arm": "resnet18", "k": "full", "original": 0.7860869565217391, "mirror": 0.7611594202898551, "pooled": 0.7862801932367149, "match": 0.8577777777777778}
 {"arm": "vit", "k": "full", "original": 0.7753623188405797, "mirror": 0.7626086956521739, "pooled": 0.7745893719806763, "match": 0.8968115942028986}
 {"models": ["resnet18", "vit"], "step": 0, "seconds": 0.2395098010019865, "peak": 880}
+{"models": ["resnet18", "vit"], "step": 300, "seconds": 73.87372793501709, "peak": 880}
+{"models": ["resnet18", "vit"], "step": 600, "seconds": 161.50743689201772, "peak": 880}
+{"models": ["resnet18", "vit"], "step": 900, "seconds": 253.00448082599905, "peak": 880}
+{"models": ["resnet18", "vit"], "step": 1200, "seconds": 339.81975016201613, "peak": 880}
+{"model": "resnet18", "split": "val", "n": 513035}
+{"model": "vit", "split": "val", "n": 513035}
+{"models": ["resnet18", "vit"], "step": 0, "seconds": 0.26158623897936195, "peak": 880}
+{"models": ["resnet18", "vit"], "step": 300, "seconds": 85.952556283999, "peak": 880}
+{"models": ["resnet18", "vit"], "step": 600, "seconds": 171.97522972599836, "peak": 880}
+{"models": ["resnet18", "vit"], "step": 900, "seconds": 262.42184521397576, "peak": 880}
+{"models": ["resnet18", "vit"], "step": 1200, "seconds": 352.7132597739983, "peak": 880}
+{"model": "resnet18", "split": "test", "n": 511602}
+{"model": "vit", "split": "test", "n": 511602}
+{"done": true}

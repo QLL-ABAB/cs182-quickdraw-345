@@ -1,0 +1,81 @@
+{
+  "bins": 16,
+  "source": [
+    "runs/aug29/geometry",
+    "long50/runs/resnet18",
+    "long50/runs/vit",
+    "long50/runs/densenet",
+    "long50/runs/gru",
+    "long50/runs/convnext",
+    "runs/stroke29/mixed",
+    "runs/mirror30/transformer",
+    "runs/mirror30/gru",
+    "runs/mirror30/resnet18",
+    "runs/mirror30/vit",
+    "runs/neighbors30",
+    "runs/phase30/e58",
+    "runs/phase30/e66",
+    "runs/kd30/student",
+    "runs/joint30/learned",
+    "runs/joint30/logits",
+    "runs/sx30/base"
+  ],
+  "selected": "with_geometry",
+  "summary": {
+    "history": {
+      "training_candidates": 68133,
+      "epoch": 20,
+      "curve": [
+        {
+          "epoch": 7,
+          "val_correct": 29172,
+          "val_acc": 0.8455652173913043
+        },
+        {
+          "epoch": 11,
+          "val_correct": 29198,
+          "val_acc": 0.8463188405797102
+        },
+        {
+          "epoch": 17,
+          "val_correct": 29221,
+          "val_acc": 0.8469855072463768
+        },
+        {
+          "epoch": 20,
+          "val_correct": 29227,
+          "val_acc": 0.847159420289855
+        }
+      ],
+      "acc": 0.847159420289855
+    },
+    "with_geometry": {
+      "training_candidates": 68133,
+      "epoch": 17,
+      "curve": [
+        {
+          "epoch": 7,
+          "val_correct": 29199,
+          "val_acc": 0.8463478260869565
+        },
+        {
+          "epoch": 11,
+          "val_correct": 29187,
+          "val_acc": 0.846
+        },
+        {
+          "epoch": 17,
+          "val_correct": 29230,
+          "val_acc": 0.8472463768115942
+        },
+        {
+          "epoch": 20,
+          "val_correct": 29226,
+          "val_acc": 0.8471304347826087
+        }
+      ],
+      "acc": 0.8472463768115942
+    }
+  },
+  "sha256": "0d0e73e58e68569696d2d24329a74894fc23f9bed16ef97ba7744e5adfa30b69"
+}

@@ -1,0 +1,9 @@
+{
+  "train.log": "c45a5a1c8bd8a6b7e187af8bed72f839c825044ef2298fdbe6f24e35f09a4fe4",
+  "clean.npz": "963d51e782c1a5065ff0cf2d397cd76238cda379c7d8f1a6be08ba8601569ac5",
+  "third.npz": "473d727c7ed3753c6b22fddc2d49b5cfed4154facda83dd11f946293a273ab65",
+  "second.npz": "01ad84fb71c67a9ab26d6bfd40da4273a2e36b2d1e43ceb6340b235736d28934",
+  "results.json": "6a3b49e1ce5d81361210d19bfbe778dfad76463b5b70c4dbf93b28371bfdd65b",
+  "frozen.json": "9d98a7539cb6b2af0ecc6d64937f3d7d53829819960fe62ecacbe041e4d25873",
+  "validation.npz": "122e11a40668ce83f132f74ade51e4978cda9ce189981aa6d7b69b9e20583b48"
+}

@@ -1,0 +1,2 @@
+locked excess [('independent', 0.0, 29386), ('shuffled', 0.0, 29386), ('paired', 0.025, 29392), ('excess', 0.025, 29381), ('excess_shuffle', 0.0, 29386)]
+tested [('independent', 88031), ('shuffled', 88031), ('paired', 88034), ('excess', 88030), ('excess_shuffle', 88031)]

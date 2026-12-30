@@ -1,0 +1,10 @@
+{
+  "seconds": 7.911173582077026,
+  "files": {
+    "calibration.npz": "fcae1564c2f28156906aee1acfb351c779bf3cfbad0fbf791a1568bad8f10705",
+    "clean.npz": "9be888907a894d0e5eb9a9cee20364b18cd9b917c796f01a30f88eb6a5f4dfc5",
+    "third.npz": "3082bc600269abc49ae74e9d17a0c5c67ee2be5331f9050ed66299a46397da78",
+    "second.npz": "e3ac3b22e23d3c74f19162e322fcde95704f0c9cadcbc347a98f36e93fa9c194",
+    "validation.npz": "d07be9e26a42363360b2300e38191f3cab54558e7a98a4f731b3de5145749a33"
+  }
+}

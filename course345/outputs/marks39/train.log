@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "~/cs182_work/study/marks39.py", line 5, in <module>
+    from study.rival36_data import torch,np,time,sys,read,write,sha
+ImportError: cannot import name 'sys' from 'study.rival36_data' (~/cs182_work/study/rival36_data.py)
+count 11.94108510017395
+shape 20.891690015792847
+random 29.951575994491577
+edges 38.89630842208862
+end 47.80563998222351
+locked end [('count', 490, 0.05, 29383), ('shape', 9219, 0.05, 29376), ('random', 11950, 0.05, 29389), ('edges', 13894, 0.05, 29384), ('end', 11489, 0.05, 29380)]
+tested [('count', 1443, 88016), ('shape', 27387, 87998), ('random', 35403, 88018), ('edges', 41494, 88020), ('end', 34390, 88019)]

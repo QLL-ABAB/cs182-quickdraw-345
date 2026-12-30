@@ -1,0 +1,12 @@
+grouped 0 [61808, 2694, 852, 614]
+grouped 1 [61519, 2543, 774, 549]
+grouped 2 [60886, 2088, 771, 366]
+trained one 20.044629335403442
+trained adjust 30.787311792373657
+trained fixed 41.334367990493774
+trained guide 51.930137157440186
+trained uncorrected 62.501018047332764
+locked global_ratio_raw {'global_one': [16307, 61944], 'time_one': [16307, 61944], 'global_adjust': [16315, 61944], 'time_adjust': [16316, 61931], 'global_fixed': [16313, 61944], 'time_fixed': [16323, 61905], 'global_guide': [16313, 61943], 'time_guide': [16300, 61905], 'global_uncorrected': [16313, 61944], 'time_uncorrected': [16307, 61916], 'global_ratio': [16315, 61945], 'time_ratio': [16323, 61902], 'global_ratio_raw': [16318, 61944], 'time_ratio_raw': [16336, 61904]}
+clean [69751, 265372]
+third [61504, 249649]
+second [61516, 248506]

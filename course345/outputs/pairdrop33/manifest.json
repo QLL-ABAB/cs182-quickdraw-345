@@ -1,0 +1,11 @@
+{
+  "train.log": "87febf957a2bc2ddebbe422ace11f4fc824dd6abb16588d12c6058f9509ffb03",
+  "mgroup32/decisions.npz": "bcc5c4f2a87c39b65ed1cdf4e4d01e026c86326eb6e0ce72f984c1638f3fc6bf",
+  "mgroup32/model.pt": "78ee5a1b42c2146489454a3d305cb2ae6838b3e9f283c257980a4eb5631b2683",
+  "mgroup32/results.json": "70afb9ab29f57dc2998ad46c5472baacd6683755324f16bcee32f80d7a22d40e",
+  "mgroup32/frozen.json": "748c33226fa401a5262853bf5d0bcb2457aa048877e77104b8d847566388a84b",
+  "mgray32/decisions.npz": "f66fbb462268f19bdd1eccb2bf50213ee469e6bdc2a33ebc02c8d28c344739cd",
+  "mgray32/model.pt": "96710114490cd7e4e81d11e76b933012cf4a40e556345e3d08355d24ddba55b8",
+  "mgray32/results.json": "e5f1ef73551c2f4e39bb67da71709f6e5d0162de7f5bf5f1d570423be19830b6",
+  "mgray32/frozen.json": "8ad3c5573cc661bed737938f7c0166602f1586b3402e5077766163e9959f8c18"
+}

@@ -1,0 +1,11 @@
+{
+  "seed": 3101,
+  "amplitudes": [
+    8,
+    4,
+    12
+  ],
+  "drawings_per_class": 30,
+  "sha256": "60eee419123b517b40343b87a59f982d380266ab9e16f5d7c9763f76bb830125",
+  "criterion": "fixed original clean population and stop, no refit, secondary same edit as amplitude 8"
+}

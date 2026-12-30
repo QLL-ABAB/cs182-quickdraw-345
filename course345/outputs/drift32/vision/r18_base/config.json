@@ -1,0 +1,12 @@
+{
+  "kind": "r18_base",
+  "model": "resnet18",
+  "side": 128,
+  "seed": 42,
+  "batch": 256,
+  "from_epoch": 50,
+  "until": 58,
+  "parent_sha256": "ccfbe08317b41b4acd48be4f352b2219405eaded27ca138932b1c89368bc3f0a",
+  "lr_max": 0.00018,
+  "lr_min": 1.5e-05
+}

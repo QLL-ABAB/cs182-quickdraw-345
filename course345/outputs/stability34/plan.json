@@ -1,0 +1,15 @@
+{
+  "seed_offsets": [
+    0,
+    1000,
+    2000
+  ],
+  "arms": [
+    "point",
+    "point_s",
+    "pool",
+    "pool_s"
+  ],
+  "primary": "pool_s_risk minus point_risk. Repeat without reselection. Same fixed clean anchor across every seed. Evaluate equal-weight paired differences averaged by original. Exploratory repeated test data.",
+  "parent": "d059c480a1c806bd4c92044b492a56145f525e2ac0aedf1073b8262dbce3fbaf"
+}

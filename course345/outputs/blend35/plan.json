@@ -1,0 +1,14 @@
+{
+  "primary": "On third group, focus + quarter vs clean + quarter; all nine correct and earlier wrong. Compare stability gate to quarter separately. Clean ordinary wait is the common reference. No winner picked by test.",
+  "arms": [
+    "clean",
+    "js",
+    "focus"
+  ],
+  "answers": [
+    "point",
+    "quarter",
+    "half",
+    "persist"
+  ]
+}

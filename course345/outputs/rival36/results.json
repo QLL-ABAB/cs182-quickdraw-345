@@ -1,0 +1,15 @@
+{
+  "counts": {
+    "cosine_fixed": 88003,
+    "cosine_best": 88020,
+    "shared_fixed": 87985,
+    "shared_best": 88023,
+    "shuffle_fixed": 87983,
+    "shuffle_best": 88006,
+    "length_fixed": 88002,
+    "length_best": 88022,
+    "deviation_fixed": 88021,
+    "deviation_best": 88021
+  },
+  "seconds": 13.731043815612793
+}

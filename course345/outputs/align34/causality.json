@@ -1,0 +1,19 @@
+{
+  "drawings": 2048,
+  "truncated": 1318,
+  "prefixes": 6300,
+  "max_error": {
+    "point0": 0.0,
+    "point_s0": 0.0,
+    "pool0": 0.0,
+    "pool_s0": 0.0,
+    "point1000": 0.0,
+    "point_s1000": 0.0,
+    "pool1000": 0.0,
+    "pool_s1000": 0.0,
+    "point2000": 0.0,
+    "point_s2000": 0.0,
+    "pool2000": 0.0,
+    "pool_s2000": 0.0
+  }
+}

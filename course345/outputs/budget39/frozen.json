@@ -1,0 +1,12 @@
+{
+  "sha": "116256bdd655f6cdd12f8edf6b78d9140bc1acaa4157085d54fb79937ffd7acd",
+  "seconds": 1.2845149040222168,
+  "group": 64,
+  "seed": 3939,
+  "budget": [
+    2.0,
+    2.5625,
+    3.0
+  ],
+  "primary": "at 2.5625 clean choose max clean validation; compare selected vs one and gap, ratio_raw vs one. For edits compare ratio_raw vs one on same eight edits. No use of future lengths to set total budget."
+}

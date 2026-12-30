@@ -1,0 +1,8 @@
+{
+  "kind": "static2x",
+  "model": "transformer",
+  "seed": 42,
+  "batch": 384,
+  "epochs": 24,
+  "lr": 0.002
+}

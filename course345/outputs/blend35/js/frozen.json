@@ -1,0 +1,86 @@
+{
+  "validation": {
+    "point_wait": {
+      "clean": 0.6568115942028986,
+      "clean_t": 2.571014492753623,
+      "robust": 0.4498550724637681,
+      "edit": 0.6494202898550725,
+      "edit_t": 2.7109782608695654,
+      "early": 0.18358340688437777,
+      "utility": 1.570856810506927
+    },
+    "point_risk": {
+      "clean": 0.6591304347826087,
+      "clean_t": 2.5831884057971015,
+      "robust": 0.4817391304347826,
+      "edit": 0.6478985507246376,
+      "edit_t": 2.689673913043478,
+      "early": 0.12886142983230361,
+      "utility": 1.6599066861097254
+    },
+    "quarter_wait": {
+      "clean": 0.6666666666666666,
+      "clean_t": 2.5820289855072462,
+      "robust": 0.4666666666666667,
+      "edit": 0.6566666666666666,
+      "edit_t": 2.704746376811594,
+      "early": 0.16019417475728157,
+      "utility": 1.6290938687209795
+    },
+    "quarter_risk": {
+      "clean": 0.6666666666666666,
+      "clean_t": 2.5802898550724636,
+      "robust": 0.48869565217391303,
+      "edit": 0.654963768115942,
+      "edit_t": 2.6857246376811594,
+      "early": 0.12709620476610767,
+      "utility": 1.683229882190414
+    },
+    "half_wait": {
+      "clean": 0.6689855072463768,
+      "clean_t": 2.577391304347826,
+      "robust": 0.45362318840579713,
+      "edit": 0.6532246376811595,
+      "edit_t": 2.712789855072464,
+      "early": 0.16637246248896734,
+      "utility": 1.6075423925834964
+    },
+    "half_risk": {
+      "clean": 0.6655072463768116,
+      "clean_t": 2.5669565217391304,
+      "robust": 0.4826086956521739,
+      "edit": 0.653768115942029,
+      "edit_t": 2.697753623188406,
+      "early": 0.12312444836716681,
+      "utility": 1.6787596096038477
+    },
+    "persist_wait": {
+      "clean": 0.6681159420289855,
+      "clean_t": 2.5820289855072462,
+      "robust": 0.46202898550724636,
+      "edit": 0.6576811594202898,
+      "edit_t": 2.7103623188405797,
+      "early": 0.15975286849073256,
+      "utility": 1.6265188706397022
+    },
+    "persist_risk": {
+      "clean": 0.6646376811594202,
+      "clean_t": 2.568695652173913,
+      "robust": 0.487536231884058,
+      "edit": 0.6563768115942029,
+      "edit_t": 2.691376811594203,
+      "early": 0.12180052956751986,
+      "utility": 1.6867501950701613
+    }
+  },
+  "selected": "persist_risk",
+  "sha256": {
+    "point": "3bf247bb823cc7c40b26da9f172bb3f623b101295779db90935481170dc0314c",
+    "quarter": "b3a97e31ba7ab4d4d55cd41fac7a170153f6c210da2a9c732883b427353929d7",
+    "half": "07cdd79bd9ed5e1b49bdda7fb20a643f856ec47972328e9e84800bbd60eca7c3",
+    "persist": "96acfe740f98bcf1da77e2a324f4d2888319385fce87fc3c2363650b99eba5d7"
+  },
+  "seconds": 23.058452367782593,
+  "primary": "At 12, persistence gate vs constant quarter, risk policy, fraction correct on all nine. Compare with 4 on identical originals. Reverse gate only a diagnostic. Same x, thresholds recalibrated per model.",
+  "seed": 42
+}

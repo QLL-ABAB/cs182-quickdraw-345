@@ -1,0 +1,98 @@
+{
+  "q": {
+    "shuffle": {
+      "2": {
+        "confidence": [
+          0,
+          0.2918685881793499
+        ],
+        "two": [
+          0,
+          -0.25680325075984
+        ],
+        "risk": [
+          3.0,
+          -0.16754783973097806
+        ]
+      },
+      "3": {
+        "confidence": [
+          0,
+          0.4960172140598297
+        ],
+        "two": [
+          0,
+          -0.14910892486572264
+        ],
+        "risk": [
+          1.0,
+          -0.13959625244140628
+        ]
+      },
+      "5": {
+        "confidence": [
+          0,
+          0.7782179474830628
+        ],
+        "two": [
+          0,
+          -0.03852315977215767
+        ],
+        "risk": [
+          0.1,
+          -0.04151247024536133
+        ]
+      }
+    },
+    "alltime": {
+      "2": {
+        "confidence": [
+          0,
+          0.29014565944671644
+        ],
+        "two": [
+          0,
+          -0.25690851166844364
+        ],
+        "risk": [
+          3.0,
+          -0.16788600206375126
+        ]
+      },
+      "3": {
+        "confidence": [
+          0,
+          0.493086719661951
+        ],
+        "two": [
+          0,
+          -0.1493150971829891
+        ],
+        "risk": [
+          1.0,
+          -0.14001406028866767
+        ]
+      },
+      "5": {
+        "confidence": [
+          0,
+          0.7752697239816191
+        ],
+        "two": [
+          0,
+          -0.038783708363771444
+        ],
+        "risk": [
+          0.1,
+          -0.041758043915033335
+        ]
+      }
+    }
+  },
+  "primary": "third group, 3 reference, frozen risk policy, focus vs shuffled early weights and focus vs alltime (exploratory same drawing pool); average over 8 and all 8 plus original correct",
+  "cost": "post-edit mean pen lifts",
+  "sources": {
+    "shuffle": "e76929df51d5ee6acd272c8a8e8496685619d002dbe574b12365558a3acb5ff4",
+    "alltime": "6f07dcffcc375570e2485522581a416f5820c478d307acef54d0b47a403bcdee"
+  }
+}

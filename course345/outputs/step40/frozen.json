@@ -1,0 +1,91 @@
+{
+  "seconds": 4.741438865661621,
+  "cfg": {
+    "repeat_flat": {
+      "weights": [
+        5
+      ],
+      "score": 0.6218701086503402
+    },
+    "repeat_step": {
+      "weights": [
+        5,
+        3,
+        2,
+        1,
+        5,
+        0
+      ],
+      "score": 0.6217410855541075
+    },
+    "schedule_flat": {
+      "weights": [
+        5
+      ],
+      "score": 0.6233320839092765
+    },
+    "schedule_step": {
+      "weights": [
+        7,
+        3,
+        7,
+        8,
+        3,
+        0
+      ],
+      "score": 0.6224911177079528
+    },
+    "half_flat": {
+      "weights": [
+        5
+      ],
+      "score": 0.6231588333474302
+    },
+    "half_step": {
+      "weights": [
+        5,
+        4,
+        4,
+        2,
+        5,
+        0
+      ],
+      "score": 0.6230419823072763
+    },
+    "prior": {
+      "weights": [
+        4
+      ],
+      "score": 0.6237713021812064
+    }
+  },
+  "choice": "prior",
+  "grid": [
+    0.0,
+    0.1,
+    0.2,
+    0.3,
+    0.4,
+    0.5,
+    0.65,
+    0.8,
+    1.0,
+    1.25,
+    1.6,
+    2.0,
+    3.0,
+    5.0
+  ],
+  "hashes": {
+    "teacher": "18221dbc17c746a7820a7fd8b12e0c5092ca53404028b7eaefeab1a927b8c8d0",
+    "tr50_scratch/tr_base": "d69a4b9fc4358edb61898c9b4cd100c6c88ff159dd591b0413b6fcc11d1dfb33",
+    "tr50_scratch/tr_static3x": "6b63d0a52381d0796da5be0ce51df389a28287cdfe3ed35cd98771228d9c22c9",
+    "tr50_scratch/tr_online_combo": "d7e2c92d081bff1fc9913b4c5f1afe29aa20df2382b1e8cbf7fca95626e50a03",
+    "vision/r18_base": "d2f37921b0c56e4ef38353a8cb25c2ade59074313865780d2694fe1460961af4",
+    "vision/r18_smooth": "d26ed24208e82bcd2bc312049c168b504e006ed5a8885e1003f1c877d1cad4bd",
+    "vision/r18_combo": "bf31f9a27ef560e0c849d562ff03a4146cf9e1d52a8f9b2d48731cdae176f293",
+    "vit/vit_base": "1313bb7f3be39257da5ae3291acf921830b1ccbc407b0713fec2a605ad8da735",
+    "vit/vit_combo": "7e23e5235e73697817227575e79abe840b538ed9da6346a8758d586e0e3240ac"
+  },
+  "primary": "selected vs prior and selected vs repeat_flat on same family_history stops, 3 stroke target. Compare schedule at fixed .4 with repeat. Used same calibration set as earlier experiments, exploratory."
+}

@@ -12,3 +12,14 @@
 {"step": 0, "cached": 384, "peakMiB": 1020, "seconds": 0.17571496963500977}
 {"step": 350, "cached": 134503, "peakMiB": 1020, "seconds": 52.71662354469299}
 {"step": 700, "cached": 268903, "peakMiB": 1020, "seconds": 114.96893310546875}
+{"step": 1050, "cached": 403205, "peakMiB": 1020, "seconds": 184.7822597026825}
+{"step": 1400, "cached": 511435, "peakMiB": 1020, "seconds": 246.3712282180786}
+{"cache": "val", "source": [{"checkpoint": "runs/aug29/base/model.pt", "sha256": "23c38ab41d0d66938fd531416384652a93ae31f18925df1d7d81944d453e914e"}, {"checkpoint": "long50/runs/resnet18/model.pt", "sha256": "ccfbe08317b41b4acd48be4f352b2219405eaded27ca138932b1c89368bc3f0a"}], "n": 513035, "drawings": 103500, "seconds": 247.84185409545898}
+{"cache": "test", "n": 511602}
+{"step": 0, "cached": 384, "peakMiB": 1020, "seconds": 0.21419954299926758}
+{"step": 350, "cached": 134576, "peakMiB": 1020, "seconds": 72.69190859794617}
+{"step": 700, "cached": 268976, "peakMiB": 1020, "seconds": 138.30267071723938}
+{"step": 1050, "cached": 403351, "peakMiB": 1020, "seconds": 203.59797978401184}
+{"step": 1400, "cached": 510596, "peakMiB": 1020, "seconds": 262.30791425704956}
+{"cache": "test", "source": [{"checkpoint": "runs/aug29/base/model.pt", "sha256": "23c38ab41d0d66938fd531416384652a93ae31f18925df1d7d81944d453e914e"}, {"checkpoint": "long50/runs/resnet18/model.pt", "sha256": "ccfbe08317b41b4acd48be4f352b2219405eaded27ca138932b1c89368bc3f0a"}], "n": 511602, "drawings": 103500, "seconds": 263.31515097618103}
+done

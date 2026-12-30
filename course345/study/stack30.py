@@ -15,7 +15,17 @@ L=Path('long50/runs')
 V=Path('runs')
 src=[V/'aug29/geometry',L/'resnet18',L/'vit',L/'densenet',L/'gru',L/'convnext',V/'stroke29/mixed']
 BUD=(2,3,5,7)
-def load(split,paths):
+def history_input(c,p,n,mode):
+    # Causal: gather only the current row and immediately preceding visible prefix of the same ID.
+    start=n.cumsum()-n
+    prev=np.arange(len(c))
+    if mode=='history':
+        prev-=1
+        prev[start]=start
+    elif mode!='repeat':raise ValueError(mode)
+    return np.concatenate((c,c[prev]),1),np.concatenate((p,p[prev]),1)
+
+def load(split,paths,mode='single'):
     tops=[];probs=[];ref=None
     for path in paths:
         with np.load(path/(split+'.npz')) as z:
@@ -25,7 +35,10 @@ def load(split,paths):
             tops.append(z['top'].astype('int16'));probs.append(z['prob'].astype('f'))
             assert tops[-1].shape==(ref[1].sum(),5) and np.isfinite(probs[-1]).all()
     assert len(np.unique(ref[0]))==103500
-    return *ref,np.stack(tops,1),np.stack(probs,1)
+    c,p=np.stack(tops,1),np.stack(probs,1)
+    if mode!='single':
+        c,p=history_input(c,p,ref[1],mode)
+    return *ref,c,p
 
 def feats(c,p,t):
     # At most 12 distinct candidates. Missing probability mass gets a separate training target.
@@ -50,11 +63,13 @@ class Rank(nn.Module):
         return k,torch.cat((a,self.misc(context)),1),total
 
 def chunks(d):
-    ids,n,y,c,p=d
+    ids,n,y,c,p=d[:5]
     t=np.arange(len(c))-np.repeat(n.cumsum()-n,n)+1
+    if len(d)==6:t=np.column_stack((t,d[5]))
     return [torch.as_tensor(z,device='cuda') for z in (c.astype('int64'),p,t,np.repeat(y,n))]
-def train(d):
-    net=Rank(d[3].shape[1]).cuda()
+def train(d,net=None):
+    if net is None:net=Rank(d[3].shape[1])
+    net=net.cuda()
     opt=torch.optim.AdamW(net.parameters(),lr=.004,weight_decay=.01,fused=True)
     c,p,t,y=chunks(d)
     for ep in range(14):
@@ -112,21 +127,21 @@ def evalsplit(d,net,m,params=None):
                  policies=[dict(**u,**r.measure(i)) for u,i in zip(params,acts)])
     return metrics,params,r,p,acts
 
-def main():
+def main(mode="single"):
     out=Path(sys.argv[1]);out.mkdir(exist_ok=True,parents=True)
     torch.set_num_threads(2);torch.manual_seed(42);torch.cuda.set_per_process_memory_fraction(.067)
     paths=src+[Path(p) for p in sys.argv[2:]]
-    val=load('val',paths)
+    val=load('val',paths,mode)
     idx=np.random.default_rng(3042).random((345,300)).argsort(1)+300*np.arange(345)[:,None]
     assert len(np.unique(idx))==103500
     net=train(subset(val,idx[:,:150].ravel()))
     m=trainwait(subset(val,idx[:,150:230].ravel()),net)
     a,params,*_=evalsplit(subset(val,idx[:,230:].ravel()),net,m)
     save(dict(net=net.state_dict(),wait=m.state_dict()),out/'model.pt')
-    write(dict(seed=42,split_seed=3042,models=list(map(str,paths)),thresholds=params,calibration=a,
+    write(dict(seed=42,split_seed=3042,mode=mode,models=list(map(str,paths)),thresholds=params,calibration=a,
         sha256=hashlib.sha256((out/'model.pt').read_bytes()).hexdigest()),out/'frozen.json')
     log(calibration=a['curves'][-1])
-    test=load('test',paths)
+    test=load('test',paths,mode)
     assert not np.intersect1d(test[0],val[0]).size
     result,_,r,p,acts=evalsplit(test,net,m,params)
     with np.load(V/'aug29_fusion/geometry/test.npz') as z:

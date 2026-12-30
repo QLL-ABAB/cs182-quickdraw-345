@@ -1,0 +1,71 @@
+{
+  "selected": "history",
+  "summary": {
+    "single": {
+      "curve": [
+        {
+          "epoch": 8,
+          "val_acc": 0.8466956521739131
+        },
+        {
+          "epoch": 14,
+          "val_acc": 0.8477971014492753
+        },
+        {
+          "epoch": 19,
+          "val_acc": 0.8464927536231884
+        },
+        {
+          "epoch": 22,
+          "val_acc": 0.8469855072463768
+        }
+      ],
+      "epoch": 14,
+      "acc": 0.8477971014492753
+    },
+    "history": {
+      "curve": [
+        {
+          "epoch": 8,
+          "val_acc": 0.848
+        },
+        {
+          "epoch": 14,
+          "val_acc": 0.8490144927536232
+        },
+        {
+          "epoch": 19,
+          "val_acc": 0.8486086956521739
+        },
+        {
+          "epoch": 22,
+          "val_acc": 0.8484347826086956
+        }
+      ],
+      "epoch": 14,
+      "acc": 0.8490144927536232
+    }
+  },
+  "paths": [
+    "runs/aug29/geometry",
+    "long50/runs/resnet18",
+    "long50/runs/vit",
+    "long50/runs/densenet",
+    "long50/runs/gru",
+    "long50/runs/convnext",
+    "runs/stroke29/mixed",
+    "runs/mirror30/transformer",
+    "runs/mirror30/gru",
+    "runs/mirror30/resnet18",
+    "runs/mirror30/vit",
+    "runs/phase30/e58",
+    "runs/phase30/e66",
+    "runs/kd30/student",
+    "runs/joint30/learned",
+    "runs/sx30/tiny",
+    "runs/sx30/base",
+    "runs/transfer30"
+  ],
+  "seed": 3042,
+  "sha256": "e79fdedc3e253920d72226fd9dd90fcf534e82538b352bd1520ec608b0bdc8e0"
+}

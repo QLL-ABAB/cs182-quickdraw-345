@@ -1,0 +1,12 @@
+{
+  "kind": "vit_base",
+  "model": "vit",
+  "side": 128,
+  "seed": 42,
+  "batch": 256,
+  "from_epoch": 50,
+  "until": 58,
+  "parent_sha256": "5c1eda4e87fb8b28799621afa88aef2582775d9bc887c1e73b01e9b5ba884422",
+  "lr_max": 0.00018,
+  "lr_min": 1.5e-05
+}

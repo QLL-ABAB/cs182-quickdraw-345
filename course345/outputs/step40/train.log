@@ -1,0 +1,2 @@
+locked prior {'repeat_flat': {'weights': [5], 'score': 0.6218701086503402}, 'repeat_step': {'weights': [5, 3, 2, 1, 5, 0], 'score': 0.6217410855541075}, 'schedule_flat': {'weights': [5], 'score': 0.6233320839092765}, 'schedule_step': {'weights': [7, 3, 7, 8, 3, 0], 'score': 0.6224911177079528}, 'half_flat': {'weights': [5], 'score': 0.6231588333474302}, 'half_step': {'weights': [5, 4, 4, 2, 5, 0], 'score': 0.6230419823072763}, 'prior': {'weights': [4], 'score': 0.6237713021812064}}
+done

@@ -1,0 +1,9 @@
+validation 34500 correct 29386 second 3055 3-5 1342 missing 392
+0 0.05 920 347 306
+0.05 0.15 1607 707 508
+0.15 0.4 3638 2051 959
+0.4 1.1 28335 26281 1282
+bank Wed Dec 30 05:50:52 2026 483000 0.00015799097309354693
+locked deviation {'cosine': {'scale': 0.25417426228523254, 'counts': [29386, 29390, 29390, 29381, 29380, 29362, 29304], 'best': 0.025}, 'shared': {'scale': 84.0248794555664, 'counts': [29386, 29390, 29389, 29381, 29376, 29361, 29325], 'best': 0.025}, 'shuffle': {'scale': 84.21619415283203, 'counts': [29386, 29389, 29390, 29384, 29374, 29365, 29328], 'best': 0.05}, 'length': {'scale': 87.30902862548828, 'counts': [29386, 29390, 29389, 29390, 29384, 29379, 29332], 'best': 0.025}, 'deviation': {'scale': 17.92682647705078, 'counts': [29386, 29392, 29395, 29404, 29366, 29287, 29105], 'best': 0.1}}
+cpu baseline mismatches 0
+done {'cosine_fixed': 88003, 'cosine_best': 88020, 'shared_fixed': 87985, 'shared_best': 88023, 'shuffle_fixed': 87983, 'shuffle_best': 88006, 'length_fixed': 88002, 'length_best': 88022, 'deviation_fixed': 88021, 'deviation_best': 88021}

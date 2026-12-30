@@ -1,0 +1,1 @@
+{"arms": ["ce", "monotone", "capped"], "epochs": 3, "seed": 3636, "primary": "capped vs monotone. Mean per-drawing fraction of consecutive prefixes changing correct to wrong, among drawings with >=2 strokes. Also track wrong to correct, full, fixed3, and calibrated confidence accuracy and cost.", "selection": "sum of full and confidence at three on validation"}

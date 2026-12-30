@@ -1,0 +1,11 @@
+{
+  "primary": "t=2, half remaining, wait minus confidence and margin",
+  "thresholds": {
+    "conf": 0.4542440748214722,
+    "gap": 0.3018455132842065
+  },
+  "validation": {
+    "conf": 0.5585144927536232,
+    "gap": 0.5602898550724638
+  }
+}

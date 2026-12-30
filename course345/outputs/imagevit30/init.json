@@ -1,0 +1,7 @@
+{
+  "source": "https://dl.fbaipublicfiles.com/deit/deit_tiny_patch16_224-a1311bcf.pth",
+  "sha256": "a1311bcf4f24e3c95adaa75535db67bc4412d95535b98f7c1dfd1164dda41c97",
+  "retained": "12 blocks, cls+position, norm, patch embedding, interpolated patch positions 14x14 to 8x8",
+  "new": "345-class output",
+  "parameters": 5565465
+}

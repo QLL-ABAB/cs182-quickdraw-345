@@ -1,0 +1,57 @@
+{
+  "val": {
+    "quarter": {
+      "clean": 0.6663768115942029,
+      "robust": 0.4895652173913044,
+      "edit": 0.6548550724637681,
+      "early": 0.10917790343627665,
+      "utility": 1.7016191980129989
+    },
+    "half": {
+      "clean": 0.6695652173913044,
+      "robust": 0.48289855072463767,
+      "edit": 0.6517028985507246,
+      "early": 0.10917790343627665,
+      "utility": 1.69498876323039
+    },
+    "persist": {
+      "clean": 0.6678260869565218,
+      "robust": 0.4901449275362319,
+      "edit": 0.6555434782608696,
+      "early": 0.10917790343627665,
+      "utility": 1.7043365893173466
+    },
+    "reverse": {
+      "clean": 0.6666666666666666,
+      "robust": 0.4852173913043478,
+      "edit": 0.6536231884057971,
+      "early": 0.10917790343627665,
+      "utility": 1.696329342940535
+    },
+    "single": {
+      "clean": 0.6707246376811594,
+      "robust": 0.48695652173913045,
+      "edit": 0.6534057971014493,
+      "early": 0.10917790343627665,
+      "utility": 1.7019090530854624
+    },
+    "shuffled": {
+      "clean": 0.6707246376811594,
+      "robust": 0.4852173913043478,
+      "edit": 0.6531521739130435,
+      "early": 0.10917790343627665,
+      "utility": 1.699916299462274
+    },
+    "siblings": {
+      "clean": 0.6704347826086956,
+      "robust": 0.4855072463768116,
+      "edit": 0.6530434782608696,
+      "early": 0.10917790343627665,
+      "utility": 1.6998076038101
+    }
+  },
+  "selected": "persist",
+  "seconds": 8.059638977050781,
+  "sha": "dcd456c4603f82d61f28bd307b5354a898cf2ec518f9106c57e5cc6d760d8565",
+  "primary": "third group at 8: all-nine correctness paired siblings minus shuffled. Frozen stop, same instantaneous evidence and compute. Secondary: across amplitudes, only compare within each protocol."
+}

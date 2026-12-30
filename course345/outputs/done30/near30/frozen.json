@@ -1,0 +1,61 @@
+{
+  "selected": "history",
+  "summary": {
+    "single": {
+      "curve": [
+        {
+          "epoch": 8,
+          "val_acc": 0.8376231884057971
+        },
+        {
+          "epoch": 14,
+          "val_acc": 0.8379710144927536
+        },
+        {
+          "epoch": 19,
+          "val_acc": 0.8373333333333334
+        },
+        {
+          "epoch": 22,
+          "val_acc": 0.8379130434782609
+        }
+      ],
+      "epoch": 14,
+      "acc": 0.8379710144927536
+    },
+    "history": {
+      "curve": [
+        {
+          "epoch": 8,
+          "val_acc": 0.8398260869565217
+        },
+        {
+          "epoch": 14,
+          "val_acc": 0.8401449275362319
+        },
+        {
+          "epoch": 19,
+          "val_acc": 0.8400869565217391
+        },
+        {
+          "epoch": 22,
+          "val_acc": 0.8403768115942029
+        }
+      ],
+      "epoch": 22,
+      "acc": 0.8403768115942029
+    }
+  },
+  "paths": [
+    "runs/aug29/geometry",
+    "long50/runs/resnet18",
+    "long50/runs/vit",
+    "long50/runs/densenet",
+    "long50/runs/gru",
+    "long50/runs/convnext",
+    "runs/stroke29/mixed",
+    "runs/neighbors30"
+  ],
+  "seed": 3042,
+  "sha256": "bac817ee792f75b2f7f46e04a1c563c69f12a5abf2132f42a7e116ecd159f94d"
+}

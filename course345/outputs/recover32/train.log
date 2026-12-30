@@ -1,0 +1,32 @@
+val 3 [41484, 21480, 5198] [0.0, 0.3, 1.0, 1.0]
+val 2 [19662, 13080, 5198] [0.0, 0.3, 1.0, 1.0]
+val 5 [71777, 29604, 5198] [0.0, 1.0, 1.0, 1.0]
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "~/cs182_work/study/recover32.py", line 120, in <module>
+    if not (D/'results.json').exists():main()
+                                       ^^^^^^
+  File "~/cs182_work/study/recover32.py", line 100, in main
+    d=unpack(folder)
+      ^^^^^^^^^^^^^^
+  File "~/cs182_work/study/risk31.py", line 13, in unpack
+    with np.load('runs/stroke29/'+key+'/replay.npz') as z:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniconda3/envs/sim311/lib/python3.11/site-packages/numpy/lib/npyio.py", line 427, in load
+    fid = stack.enter_context(open(os_fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'runs/stroke29/stroke29/stress/replay.npz'
+Reusing frozen configuration 358dc30050d4a642884c6971c305d758d69705f8f650cee2daa06730a71fe993
+first 3 wait 0.49922705314009663 2.681642512077295 0.09086969084079746
+first 3 harm 0.5008695652173913 2.687826086956522 0.08509101415775787
+first 3 repair 0.4991304347826087 2.678743961352657 0.08523548107483386
+first 3 net 0.5026086956521739 2.70743961352657 0.07945680439179428
+second 3 wait 0.4973913043478261 2.674589371980676 0.09571678321678322
+second 3 harm 0.497487922705314 2.679806763285024 0.08726689976689976
+second 3 repair 0.4954589371980676 2.6705314009661834 0.087995337995338
+second 3 net 0.5010628019323672 2.7024154589371983 0.08056526806526806
+new 3 wait 0.49816425120772945 2.6953623188405795 0.08730273635442305
+new 3 harm 0.49719806763285024 2.700966183574879 0.08165629071955986
+new 3 repair 0.4936231884057971 2.690338164251208 0.08339365860721008
+new 3 net 0.49922705314009663 2.719033816425121 0.07687852902852178

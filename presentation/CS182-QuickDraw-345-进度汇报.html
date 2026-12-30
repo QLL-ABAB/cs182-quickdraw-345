@@ -229,105 +229,95 @@ code{font-family:var(--mono);font-size:0.9em;background:#F1EDE5;padding:2px 6px;
           <!-- 右：4块与后5页一一对应的核心成果砖 -->
           <div class="kpi-2x2">
             <div class="kpi">
-              <span class="label">基本实验 · 完整图 Top-1</span>
-              <div class="num">82.14%</div>
-              <div class="desc">Transformer+ResNet18+ViT (4∶4∶2)<br>单模冠军 Coord Transformer 79.42%</div>
+              <span class="label">基本实验 · 纯课程 Top-1</span>
+              <div class="num" style="font-size:32px">82.69% / 83.36%</div>
+              <div class="desc">升级 3M / 8M 全纯课程（Top-5 97.12%）<br>单模 0.80M Coord Trans. 达 <strong>80.73%</strong></div>
             </div>
             <div class="kpi">
-              <span class="label" style="color:var(--rust)">BONUS 1 · 跨视角早停</span>
-              <div class="num">68.22%</div>
-              <div class="desc">2-Layer Wait-MLP（平均 2.56 笔）<br>同成本比固定三笔（65.10%）<strong>+3.12 pp</strong></div>
+              <span class="label" style="color:var(--rust)">BONUS 1 · 跨视角 + 先验早停</span>
+              <div class="num" style="font-size:32px">71.05% / 71.40%</div>
+              <div class="desc">平均 2.56 笔（3 籽）；仅单 0.80M+笔数先验<br>即达 <strong>68.67%</strong>（零视觉算力超旧 3M）</div>
             </div>
             <div class="kpi">
-              <span class="label" style="color:var(--indigo)">BONUS 2 · 提前误判率</span>
-              <div class="num indigo">15.8% → 7.9%</div>
-              <div class="desc">首笔 ±8 定向扰动腰斩过早误判<br>扰动后准确率 44.2% → <strong>54.3%</strong></div>
+              <span class="label" style="color:var(--indigo)">BONUS 2 · 盲测提前误判率</span>
+              <div class="num indigo" style="font-size:32px">12.0% → 6.2%</div>
+              <div class="desc">n=10,350 零重叠盲测 ±8（+RiskHead）<br>准度 48.8% → <strong>58.6%</strong> · <strong>83.2%</strong> 真救回</div>
             </div>
             <div class="kpi">
-              <span class="label" style="color:var(--sand-dark)">增强 &amp; 消融核心收益</span>
-              <div class="num rust">+10.0 / +5.5</div>
-              <div class="desc">混合前缀三笔 <strong>+10.0 pp</strong>；局部扰动抗扰 <strong>+5.45 pp</strong>；ViT 升 128px +2.87 pp</div>
+              <span class="label" style="color:var(--sand-dark)">通用轨迹预处理 · 4/4 架构</span>
+              <div class="num rust" style="font-size:32px">+5.5 ~ +11.6 pp</div>
+              <div class="desc">Coord/GRU/ResNet/ViT 强偏滑全线大涨<br>103.5k 干净完整图 <strong>4/4 全部正向</strong></div>
             </div>
           </div>
         </div>
       </div>
 
       <div class="agenda" aria-label="汇报路线">
-        <a href="#data" data-part="1"><span class="label">02 · 数据处理</span><h3>在线增强与比例</h3><p>40/60 前缀、保角抽点、50×→66×。</p></a>
-        <a href="#cls" data-part="2"><span class="label">03 · 基本实验</span><h3>13 主干与结构消融</h3><p>ResNet/ViT/Coord 与 SketchXAI。</p></a>
-        <a href="#bonus1" data-part="3"><span class="label" style="color:var(--rust)">04 · BONUS 1</span><h3>跨视角等待网络</h3><p>Wait-MLP 解耦早停，达 68.22%。</p></a>
-        <a href="#bonus2" data-part="4"><span class="label" style="color:var(--rust)">05 · BONUS 2</span><h3>等幅扰动与误判</h3><p>首笔 ±8 扰动，提前误判率腰斩。</p></a>
-        <a href="#ablation" data-part="5"><span class="label">06 · 消融实验</span><h3>分辨率、轮数与增强</h3><p>单变量对照、适应轨迹与反例。</p></a>
+        <a href="#data" data-part="1"><span class="label">02 · 数据处理</span><h3>双机制轨迹预处理</h3><p>全图平滑 × 局部偏滑，4/4 架构受益。</p></a>
+        <a href="#cls" data-part="2"><span class="label">03 · 基本实验</span><h3>14 阶梯与纯课程帕累托</h3><p>单模 80.73%，3M/8M 达 83.36%。</p></a>
+        <a href="#bonus1" data-part="3"><span class="label" style="color:var(--rust)">04 · BONUS 1</span><h3>先验 + 跨视角等待</h3><p>零视觉先验 +1.49 pp，集成 71.40%。</p></a>
+        <a href="#bonus2" data-part="4"><span class="label" style="color:var(--rust)">05 · BONUS 2</span><h3>盲测与 RiskHead</h3><p>独立盲测 12.0%→6.2%，83% 真救回。</p></a>
+        <a href="#ablation" data-part="5"><span class="label">06 · 消融实验</span><h3>分辨率、静态扩容与边界</h3><p>静态 3× vs 在线、无免费午餐与反例。</p></a>
       </div>
     </section>
 
-    <!-- ==================== 02 数据处理（只聚焦数据增强方法） ==================== -->
+    <!-- ==================== 02 数据处理（通用双机制轨迹预处理） ==================== -->
     <section class="slide" id="data" data-part="1">
-      <div class="kicker">一 · 数据处理：在线数据增强方法与相对原数据比例</div>
-      <h2>不增加新原画，靠四层贴合草图特性的在线增强提升早猜与抗扰</h2>
-      <div class="lead">全部采用<strong>按轮在线动态生成</strong>（原画始终 48.3 万张）：主训 50 轮累计生成 <strong>50× 原画（2,415 万）</strong>在线视图，增强续训 16 轮再增 <strong>+16×（+32%）</strong>。</div>
+      <div class="kicker">一 · 数据处理：通用矢量轨迹预处理（全图平滑手抖 × 单位置局部偏滑）</div>
+      <h2>把真实手绘偏差拆成两类正交机制，跨 4 类异构架构全线提效</h2>
+      <div class="lead">在矢量轨迹层先做预处理再进序列模型或光栅化进 CNN/ViT：<strong>Coord Transformer / 2-Layer GRU / ResNet-18 / ViT</strong> 干净全图 <strong>4/4 正向</strong>，偏滑抗扰大涨 <strong>+5.5 ~ +11.6 pp</strong>。</div>
 
       <div class="g2-n mt-sm" style="flex:1">
-        <!-- 左栏：进度增强 + 图像分支增强 -->
         <div style="display:flex;flex-direction:column;gap:14px;justify-content:space-between">
           <div class="card top" style="flex:1;display:flex;flex-direction:column;justify-content:space-between;padding:18px 22px">
             <div>
               <span class="label">1. 进度增强 · 混合前缀采样（全模型通用）</span>
               <div style="font-family:var(--serif);font-size:28px;font-weight:700;color:var(--rust);margin:4px 0 6px">40% 完整图 + 60% 随机前缀</div>
-              <p style="font-size:15.8px;margin-bottom:8px">每轮对每张原画抽取 1 个可见进度：40% 固定留全图，60% 在第 1 笔到末笔间均匀截断，所有进度同用原画类别监督。</p>
+              <p style="font-size:15.5px;margin-bottom:8px">每轮对每张原画抽取 1 个可见进度，全部用原画类别监督；绝不访问未来笔画与总笔数 <i>T</i>。</p>
             </div>
-            <div style="background:var(--rust-soft);border-radius:10px;padding:9px 14px;font-size:14.5px;color:var(--rust);font-weight:700">
+            <div style="background:var(--rust-soft);border-radius:10px;padding:9px 14px;font-size:14.2px;color:var(--rust);font-weight:700">
               专治“只看全图不会早猜”（SketchXAI 三笔直接 +10.0 pp）
             </div>
           </div>
 
           <div class="card top" style="padding:18px 22px">
-            <span class="label">2. 图像分支 · 随机仿射 &amp; 8-Layer CNN 预生成扰动</span>
-            <h3 style="margin-bottom:5px;font-size:19.5px">100% 在线仿射 · 局部扰动 1∶1（50% 替换）</h3>
-            <p style="font-size:15.5px;margin:0">光栅图每轮 100% 施加缩放 ±11%、旋转错切与平移 ±8.5%；<strong>8-Layer CNN (32px)</strong> 增强分支另配 <strong>1∶1</strong> 预生成局部扰动副本（训练时 50% 概率替换原图）。</p>
+            <span class="label">2. 物理发现 · 跨模态脆弱性不对称（等幅 L∞ ≤ 8）</span>
+            <h3 style="margin-bottom:5px;font-size:19px">序列惧高频偏滑，像素 CNN 更怕全图平滑</h3>
+            <p style="font-size:15px;margin:0">同预算 L∞≤8 下，Coord Transformer 遇全图平滑仅跌 <strong>−1.0 pp</strong>（偏滑 <strong>−20.6 pp</strong>）；而 ResNet-18 遇全图平滑跌幅达 <strong>−2.2 / −16.2 pp（超序列 2×）</strong>。栅格前轨迹增强可同时补齐视觉与序列短板。</p>
           </div>
         </div>
 
-        <!-- 右栏：坐标分支三层递进增强 + 直观 SVG 图解 + 相对原数据比例条 -->
         <div class="card top" style="display:flex;flex-direction:column;justify-content:space-between;padding:18px 22px">
           <div>
-            <span class="label">3. 坐标分支 · 三层递进在线增强（50 → 66 轮各新增 16× 原画视图）</span>
-            <svg viewBox="0 0 740 206" role="img" aria-label="坐标分支三层在线数据增强直观示意图" style="margin-top:6px">
+            <span class="label">3. 通用矢量轨迹双机制预处理（原画始终 48.3 万张，严守不翻转、不乱笔序）</span>
+            <svg viewBox="0 0 740 206" role="img" aria-label="基础旋转、全图平滑手抖与局部突发偏滑对比示意图" style="margin-top:6px">
               <rect x="0" y="0" width="740" height="206" rx="12" fill="#FAF8F3" stroke="#E3DDD2"/>
 
-              <!-- 盒1：基础旋转 -->
               <rect x="16" y="14" width="218" height="178" rx="10" fill="#FFFFFF" stroke="#CAC3B6"/>
-              <text x="125" y="37" text-anchor="middle" font-size="14.5" font-weight="700" fill="#6D6962">① 仅基础旋转</text>
+              <text x="125" y="37" text-anchor="middle" font-size="14.5" font-weight="700" fill="#6D6962">① 几何与保角抽点</text>
               <path d="M 54 126 L 106 68 L 166 72 L 194 120" fill="none" stroke="#CBC4B7" stroke-width="2.5" stroke-dasharray="5 4"/>
-              <path d="M 58 132 L 102 62 L 162 60 L 196 108" fill="none" stroke="#2B5353" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
-              <text x="125" y="158" text-anchor="middle" font-size="13.5" font-weight="700" fill="#181B1B">100% 触发 · 随机旋转 ±8°</text>
-              <text x="125" y="178" text-anchor="middle" font-size="12.5" fill="#6D6962">16 轮新增 16× 原画（772.8 万）</text>
+              <path d="M 58 130 L 102 62 L 162 60 L 196 110" fill="none" stroke="#567E7E" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+              <text x="125" y="158" text-anchor="middle" font-size="13.5" font-weight="700" fill="#181B1B">±8° 旋转 · 75% 缩放斜切</text>
+              <text x="125" y="178" text-anchor="middle" font-size="12.5" fill="#6D6962">余弦 &gt;0.90 才删点（抽 7.3%）</text>
 
               <path d="M 239 103 L 257 103" stroke="#8F8D84" stroke-width="2.4" marker-end="url(#m2)"/>
 
-              <!-- 盒2：几何 + 保拐角抽点 -->
-              <rect x="261" y="14" width="218" height="178" rx="10" fill="#FFFFFF" stroke="#2B5353" stroke-width="1.6"/>
-              <text x="370" y="37" text-anchor="middle" font-size="14.5" font-weight="700" fill="#2B5353">② 几何 + 保拐角抽点</text>
-              <path d="M 290 124 L 348 64 L 422 66 L 452 118" fill="none" stroke="#2B5353" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
-              <circle cx="290" cy="124" r="5" fill="#2B5353"/>
-              <circle cx="348" cy="64" r="5.5" fill="#2B5353"/>
-              <circle cx="422" cy="66" r="5.5" fill="#2B5353"/>
-              <circle cx="452" cy="118" r="5" fill="#2B5353"/>
-              <circle cx="319" cy="94" r="4.5" fill="#FAF8F3" stroke="#A34936" stroke-width="2"/>
-              <circle cx="385" cy="65" r="4.5" fill="#FAF8F3" stroke="#A34936" stroke-width="2"/>
-              <text x="370" y="158" text-anchor="middle" font-size="13.5" font-weight="700" fill="#181B1B">75% 缩放/斜切 · 留 25% 原比例</text>
-              <text x="370" y="178" text-anchor="middle" font-size="12.5" fill="#2B5353">16 轮 ≈ 12× 形变 · 抽 7.28% 点</text>
+              <rect x="261" y="14" width="218" height="178" rx="10" fill="#F0F7F7" stroke="#2B5353" stroke-width="1.8"/>
+              <text x="370" y="37" text-anchor="middle" font-size="14.5" font-weight="700" fill="#2B5353">② 全图平滑手抖 (通用)</text>
+              <path d="M 290 124 L 348 64 L 422 66 L 452 118" fill="none" stroke="#CBC4B7" stroke-width="2.3" stroke-dasharray="5 4"/>
+              <path d="M 294 128 Q 344 58 386 68 T 456 114" fill="none" stroke="#2B5353" stroke-width="3.6" stroke-linecap="round"/>
+              <text x="370" y="158" text-anchor="middle" font-size="13.5" font-weight="700" fill="#2B5353">逐笔 3 遍低通平滑 + 微平移</text>
+              <text x="370" y="178" text-anchor="middle" font-size="12.5" fill="#2B5353">零锯齿保形 · 24轮静态 3× 峰值</text>
 
               <path d="M 484 103 L 502 103" stroke="#8F8D84" stroke-width="2.4" marker-end="url(#m2)"/>
 
-              <!-- 盒3：局部笔迹扰动 -->
               <rect x="506" y="14" width="218" height="178" rx="10" fill="#FAF2EE" stroke="#A34936" stroke-width="1.8"/>
-              <text x="615" y="37" text-anchor="middle" font-size="14.5" font-weight="700" fill="#A34936">③ 再加局部笔迹扰动</text>
+              <text x="615" y="37" text-anchor="middle" font-size="14.5" font-weight="700" fill="#A34936">③ 局部突发偏滑 (高频)</text>
               <path d="M 534 124 L 584 68 L 664 70 L 694 118" fill="none" stroke="#CBC4B7" stroke-width="2.4" stroke-dasharray="5 4"/>
               <path d="M 534 124 L 578 76 L 594 59 L 614 78 L 634 62 L 664 70 L 694 118" fill="none" stroke="#A34936" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
               <rect x="572" y="50" width="70" height="36" rx="6" fill="none" stroke="#A34936" stroke-width="1.5" stroke-dasharray="3 2"/>
-              <text x="615" y="158" text-anchor="middle" font-size="13.5" font-weight="700" fill="#A34936">40% 扰动单笔 ≤8 点（±4/±8）</text>
-              <text x="615" y="178" text-anchor="middle" font-size="12.5" fill="#6D6962">16 轮 ≈ 6.4× 扰动（约 309 万）</text>
+              <text x="615" y="158" text-anchor="middle" font-size="13.5" font-weight="700" fill="#A34936">单笔连续 ≤8 点突变 (±4/±8)</text>
+              <text x="615" y="178" text-anchor="middle" font-size="12.5" fill="#6D6962">双机制 Combo 50轮单模 80.73%</text>
 
               <defs>
                 <marker id="m2" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto">
@@ -337,22 +327,21 @@ code{font-family:var(--mono);font-size:0.9em;background:#F1EDE5;padding:2px 6px;
             </svg>
           </div>
 
-          <!-- 底部：增强数据相对原数据比例速览（3列紧凑大数砖） -->
           <div class="g3" style="gap:12px;margin-top:12px">
             <div style="background:var(--sand-soft);border-radius:10px;padding:11px 14px">
-              <div style="font-size:12.5px;font-weight:700;color:var(--sand-dark)">总增强视图 / 原数据</div>
-              <div style="font-family:var(--serif);font-size:23px;font-weight:700;color:var(--ink);margin:2px 0">50× → 66×</div>
-              <div style="font-size:13px;color:var(--ink2)">2,415 万 → 3,188 万次（+32%）</div>
+              <div style="font-size:12.5px;font-weight:700;color:var(--sand-dark)">4 架构干净全图收益</div>
+              <div style="font-family:var(--serif);font-size:22px;font-weight:700;color:var(--ink);margin:2px 0">4 / 4 全部正向</div>
+              <div style="font-size:12.8px;color:var(--ink2)">Tr +0.14 / GRU +0.12 / R18 +0.15 / ViT +0.24</div>
             </div>
             <div style="background:#FAF8F3;border:1px solid var(--line);border-radius:10px;padding:11px 14px">
-              <div style="font-size:12.5px;font-weight:700;color:var(--teal-dark)">单轮几何 / 抽点占比</div>
-              <div style="font-family:var(--serif);font-size:23px;font-weight:700;color:var(--teal-dark);margin:2px 0">75% / 7.3%</div>
-              <div style="font-size:13px;color:var(--ink2)">余弦 &gt; 0.90 才删点，死保拐角</div>
+              <div style="font-size:12.5px;font-weight:700;color:var(--teal-dark)">4 架构偏滑 ±8 抗扰</div>
+              <div style="font-family:var(--serif);font-size:22px;font-weight:700;color:var(--teal-dark);margin:2px 0">+5.5 ~ +11.6 pp</div>
+              <div style="font-size:12.8px;color:var(--ink2)">Tr +10.1 / GRU +11.6 / R18 +7.1 / ViT +5.5</div>
             </div>
             <div style="background:#FAF2EE;border:1px solid #E8CFC6;border-radius:10px;padding:11px 14px">
-              <div style="font-size:12.5px;font-weight:700;color:var(--rust)">局部扰动比例</div>
-              <div style="font-family:var(--serif);font-size:23px;font-weight:700;color:var(--rust);margin:2px 0">40%（6.4×）</div>
-              <div style="font-size:13px;color:var(--ink2)">不翻转画布、不打乱真实笔序</div>
+              <div style="font-size:12.5px;font-weight:700;color:var(--rust)">静态扩容 vs 在线生成</div>
+              <div style="font-family:var(--serif);font-size:21px;font-weight:700;color:var(--rust);margin:2px 0">3× (24ep) / 在线 (50ep)</div>
+              <div style="font-size:12.8px;color:var(--ink2)">24轮静态3×峰 80.11%；50轮在线反超 80.73%</div>
             </div>
           </div>
         </div>
@@ -361,9 +350,9 @@ code{font-family:var(--mono);font-size:0.9em;background:#F1EDE5;padding:2px 6px;
 
     <!-- ==================== 03 算法（上）：基本实验 ==================== -->
     <section class="slide" id="cls" data-part="2">
-      <div class="kicker">二 · 学习算法（上）：基本实验（分类器谱系与结构消融）</div>
-      <h2>从经典基线到多模态融合：跨模态全概率融合达 82.14%</h2>
-      <div class="lead">全部模型在 345 类数据上<strong>从零独立实现与训练</strong>；点右侧按钮可一键切换「完整图」与「最多三笔」实测榜。</div>
+      <div class="kicker">二 · 学习算法（上）：基本实验（分类器谱系与纯课程升级帕累托）</div>
+      <h2>单模 0.80M 升至 80.73%，纯课程集成达 82.69% (3M) / 83.36% (8M)</h2>
+      <div class="lead">全部模型在官方 345 类数据上<strong>从零独立实现与训练（零外部预训练）</strong>；点右侧按钮可切换「完整图」与「最多三笔」实测榜。</div>
 
       <div class="g2-w mt" style="flex:1">
         <!-- 左：清爽 8 行核心阶梯柱状图 -->
@@ -407,8 +396,8 @@ code{font-family:var(--mono);font-size:0.9em;background:#F1EDE5;padding:2px 6px;
     <!-- ==================== 04 Bonus 1：解耦跨视角等待 ==================== -->
     <section class="slide" id="bonus1" data-part="3">
       <div class="kicker"><span class="bonus-badge">BONUS 1</span>二 · 学习算法（下）：Bonus 1（解耦跨视角等待策略）</div>
-      <h2>Bonus 1：把“答什么”与“何时答”解耦，跨视角一致将早猜推至 68.22%</h2>
-      <div class="lead"><strong>Bonus 1 核心方法贡献：</strong>用 <strong>2-Layer Wait-MLP (64→32→3)</strong> 预测多等一笔的净纠错收益，并引入 <strong>Coord Transformer 与 ResNet-18 的跨视角类别一致性</strong>，同成本大幅跑赢置信度阈值。</div>
+      <h2>Bonus 1：类别笔数先验（零视觉算力）+ 跨视角一致将早停推至 71.05% / 71.40%</h2>
+      <div class="lead"><strong>Bonus 1 深化突破：</strong>在 2-Layer Wait-MLP 引入<strong>训练集 345 类笔数分布先验（零视觉算力即 +1.49 pp）</strong>与跨视角一致性，单 0.80M 模型达 <strong>68.67%</strong>（超旧 3M），升级集成达 <strong>71.40%</strong>。</div>
 
       <!-- 顶部极简 3 步机制流 -->
       <div class="flow3">
@@ -484,185 +473,162 @@ code{font-family:var(--mono);font-size:0.9em;background:#F1EDE5;padding:2px 6px;
           </div>
         </div>
 
-        <!-- 右：直观阶梯柱状图（取代密集大表） -->
+        <!-- 右：直观阶梯柱状图（全量冻结 103,500 测试集 · 3 种子） -->
         <div class="card top" style="display:flex;flex-direction:column;justify-content:space-between;padding:18px 22px">
           <div>
-            <span class="label">同宽度严格控变实测（103,500 测试图 · 均值 ≈ 2.56 笔 · 3 种子）</span>
-            <div class="bars" style="gap:10px;margin-top:12px">
+            <span class="label">同宽度 3 种子控变 &amp; 纯课程帕累托（103,500 测试图 · 均值 ≈ 2.56 笔）</span>
+            <div class="bars" style="gap:9px;margin-top:10px">
               <div class="brow" style="grid-template-columns:235px 1fr 78px">
-                <div class="bname">坐标 · 固定最多 3 笔</div>
-                <div class="btrack" style="height:26px"><div class="bfill classic" style="width:74%">基准 · 2.566 笔</div></div>
-                <div class="bval">62.48%</div>
+                <div class="bname">单 0.80M · 固定 3 笔</div>
+                <div class="btrack" style="height:24px"><div class="bfill classic" style="width:72%">基准 · 2.566 笔</div></div>
+                <div class="bval">62.96%</div>
               </div>
               <div class="brow" style="grid-template-columns:235px 1fr 78px">
-                <div class="bname">坐标 · 置信度阈值</div>
-                <div class="btrack" style="height:26px"><div class="bfill sand" style="width:76%">+0.60 pp</div></div>
-                <div class="bval">63.08%</div>
+                <div class="bname">单 0.80M · 仅自身等待</div>
+                <div class="btrack" style="height:24px"><div class="bfill vision" style="width:78%">+2.73 pp</div></div>
+                <div class="bval">65.69%</div>
               </div>
               <div class="brow" style="grid-template-columns:235px 1fr 78px">
-                <div class="bname">坐标 · 单视角等待网</div>
-                <div class="btrack" style="height:26px"><div class="bfill vision" style="width:82%">+2.69 pp</div></div>
-                <div class="bval">65.17%</div>
+                <div class="bname">单 0.80M · + 笔数先验</div>
+                <div class="btrack" style="height:24px"><div class="bfill warn" style="width:84%">零视觉算力 +1.49 pp（超 CrossView）</div></div>
+                <div class="bval warn">67.18%</div>
               </div>
               <div class="brow" style="grid-template-columns:235px 1fr 78px">
-                <div class="bname">坐标 · + 图像模型分数</div>
-                <div class="btrack" style="height:26px"><div class="bfill vision" style="width:83%">仅 +0.10 pp</div></div>
-                <div class="bval">65.27%</div>
+                <div class="bname">单 0.80M · 跨视角+先验</div>
+                <div class="btrack" style="height:24px"><div class="bfill seq" style="width:88%">tr50_combo 单模+先验 68.67%</div></div>
+                <div class="bval good">68.32%</div>
+              </div>
+              <div style="border-top:1px dashed var(--line2);margin:2px 0"></div>
+              <div class="brow" style="grid-template-columns:235px 1fr 78px">
+                <div class="bname">旧 3M · 跨视角等待</div>
+                <div class="btrack" style="height:24px"><div class="bfill sand" style="width:87%">升级前基准</div></div>
+                <div class="bval">68.22%</div>
               </div>
               <div class="brow" style="grid-template-columns:235px 1fr 78px">
-                <div class="bname">坐标 · + 跨视角类别一致</div>
-                <div class="btrack" style="height:26px"><div class="bfill seq" style="width:89%">再跳 +1.08 pp（共 +3.87）</div></div>
-                <div class="bval good">66.35%</div>
-              </div>
-              <div style="border-top:1px dashed var(--line2);margin:3px 0"></div>
-              <div class="brow" style="grid-template-columns:235px 1fr 78px">
-                <div class="bname">三融合 · 固定最多 3 笔</div>
-                <div class="btrack" style="height:26px"><div class="bfill classic" style="width:81%">完整图 82.14%</div></div>
-                <div class="bval">65.10%</div>
+                <div class="bname">升级 3M · 跨视角+先验</div>
+                <div class="btrack" style="height:24px"><div class="bfill seq" style="width:94%">+2.83 pp · 2.560 笔</div></div>
+                <div class="bval good">71.05%</div>
               </div>
               <div class="brow" style="grid-template-columns:235px 1fr 78px">
-                <div class="bname">三融合 · 跨视角等待网</div>
-                <div class="btrack" style="height:26px"><div class="bfill best" style="width:96%">+3.12 pp · 2.559 笔</div></div>
-                <div class="bval good">68.22%</div>
+                <div class="bname">升级 4M / 8M 纯课程</div>
+                <div class="btrack" style="height:24px"><div class="bfill best" style="width:98%">4M 71.29% · 8M 71.40% (k=5 81.03%)</div></div>
+                <div class="bval good">71.40%</div>
               </div>
             </div>
           </div>
-          <div class="foot">注：3 次重训仅针对等待网；双视角带来额外图像计算，实验对齐的是<strong>笔画观察成本</strong>；二步目标未见显著增益（+0.05 pp）。</div>
+          <div class="foot">注：3 种子重训；单 0.80M + 笔数先验实现零视觉算力跃升；多模型集成对齐的是<strong>笔画观察成本</strong>。</div>
         </div>
       </div>
     </section>
 
-    <!-- ==================== 05 Bonus 2：等幅扰动与防提前误判 ==================== -->
+    <!-- ==================== 05 Bonus 2：独立盲测与 MultiShift-RiskHead ==================== -->
     <section class="slide" id="bonus2" data-part="4">
-      <div class="kicker"><span class="bonus-badge">BONUS 2</span>二 · 学习算法（下）：Bonus 2（等幅笔画扰动与防提前误判研究）</div>
-      <h2>Bonus 2：等幅首笔扰动下，双视角等待 + 局部扰动训练将提前误判腰斩</h2>
-      <div class="lead"><strong>Bonus 2 核心发现：</strong>在相同坐标扰动幅度（第一笔连续 ≤8 点，每轴 ±8）下对比干净、随机与定向扰动，<strong>跨视角等待 + 局部扰动增强</strong>联合把提前误判率从 15.84% 压降至 <strong>7.91%</strong>。</div>
+      <div class="kicker"><span class="bonus-badge">BONUS 2</span>二 · 学习算法（下）：Bonus 2（严格零重叠盲测与 MultiShift-RiskHead 制动）</div>
+      <h2>Bonus 2：独立盲测（n=10,350）下，三模型旗舰 + RiskHead 压半提前误判</h2>
+      <div class="lead"><strong>Bonus 2 深化突破：</strong>在与旧测集严格零重叠的 <strong>seed=32901 盲测集</strong>上横跨 4 扰动轴，外挂轻量 <strong>MultiShift-RiskHead</strong> 专治紧预算早停陷阱，三笔提前误判从 <strong>12.03% → 6.22%</strong>，<strong>83.2% 真救回</strong>。</div>
 
       <div class="g2-n mt" style="flex:1">
-        <!-- 左栏：等幅扰动示意 SVG + 随机/定向准度对比 -->
         <div class="card top" style="display:flex;flex-direction:column;justify-content:space-between;padding:16px 20px">
           <div>
-            <span class="label">1. 等幅首笔扰动示意与三笔准度对比（10,350 张测试画）</span>
-            <!-- 扰动三格直观对比 SVG -->
-            <svg viewBox="0 0 560 144" role="img" aria-label="干净原图、等幅随机扰动与等幅定向最难扰动三格对比示意图" style="margin:6px 0 8px">
-              <rect x="0" y="0" width="560" height="144" rx="10" fill="#FAF8F3" stroke="#E3DDD2"/>
+            <span class="label">1. 紧预算 k=2（≈1.9 笔）诚实发现与 RiskHead 救场（定向最难）</span>
+            <p style="font-size:14px;color:var(--muted);margin-bottom:8px">仅在干净数据训练的等待网在紧预算 k=2 易被首笔偏滑诱骗提前抢答；叠加轻量 <code>MultiShift-RiskHead</code> 以 <i>u − w·p_risk</i> 显式制动（阈值仍冻结在干净验证集）：</p>
 
-              <!-- 格1：干净原图 -->
-              <rect x="12" y="10" width="170" height="124" rx="8" fill="#FFFFFF" stroke="#CAC3B6"/>
-              <text x="97" y="29" text-anchor="middle" font-size="12.5" font-weight="700" fill="#373B3B">干净原图</text>
-              <!-- 草图：简单杯子/屋顶+轮廓，第1笔深色、第2-3笔浅灰 -->
-              <path d="M 46 86 Q 97 38 148 86" fill="none" stroke="#2B5353" stroke-width="3.6" stroke-linecap="round"/>
-              <path d="M 56 86 L 56 106 L 138 106 L 138 86" fill="none" stroke="#B7B3AA" stroke-width="2.4" stroke-linejoin="round"/>
-              <text x="97" y="125" text-anchor="middle" font-size="11.5" font-weight="700" fill="#2B5353">第1笔平滑 · 正常答对</text>
-
-              <!-- 格2：等幅随机扰动 -->
-              <rect x="195" y="10" width="170" height="124" rx="8" fill="#FFFFFF" stroke="#C7A87A" stroke-width="1.5"/>
-              <text x="280" y="29" text-anchor="middle" font-size="12.5" font-weight="700" fill="#86673A">随机扰动（±8）</text>
-              <path d="M 229 86 Q 280 38 331 86" fill="none" stroke="#D7D2C7" stroke-width="2" stroke-dasharray="4 3"/>
-              <path d="M 229 86 L 247 68 L 263 59 L 274 52 L 288 61 L 301 55 L 315 71 L 331 86" fill="none" stroke="#C7A87A" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
-              <path d="M 239 86 L 239 106 L 321 106 L 321 86" fill="none" stroke="#B7B3AA" stroke-width="2.4" stroke-linejoin="round"/>
-              <rect x="255" y="45" width="54" height="24" rx="5" fill="none" stroke="#C7A87A" stroke-width="1.3" stroke-dasharray="3 2"/>
-              <text x="280" y="125" text-anchor="middle" font-size="11.5" font-weight="700" fill="#86673A">仅抖第1笔≤8点（手抖）</text>
-
-              <!-- 格3：等幅定向最难 -->
-              <rect x="378" y="10" width="170" height="124" rx="8" fill="#FAF2EE" stroke="#A34936" stroke-width="1.7"/>
-              <text x="463" y="29" text-anchor="middle" font-size="12.5" font-weight="700" fill="#A34936">定向最难（同 ±8）</text>
-              <path d="M 412 86 Q 463 38 514 86" fill="none" stroke="#D7D2C7" stroke-width="2" stroke-dasharray="4 3"/>
-              <path d="M 412 86 L 430 74 L 444 50 L 458 66 L 472 46 L 486 67 L 500 72 L 514 86" fill="none" stroke="#A34936" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
-              <path d="M 422 86 L 422 106 L 504 106 L 504 86" fill="none" stroke="#B7B3AA" stroke-width="2.4" stroke-linejoin="round"/>
-              <rect x="438" y="42" width="54" height="30" rx="5" fill="none" stroke="#A34936" stroke-width="1.4" stroke-dasharray="3 2"/>
-              <text x="463" y="125" text-anchor="middle" font-size="11.5" font-weight="700" fill="#A34936">8候选中专挑最易骗错</text>
-            </svg>
-
-            <div class="bars" style="gap:8px;margin-top:6px">
-              <div class="brow" style="grid-template-columns:198px 1fr 70px">
-                <div class="bname">干净原图 <small>基准</small></div>
-                <div class="btrack" style="height:23px"><div class="bfill classic" style="width:94%">无扰动训练 62.53% / 有 62.31%</div></div>
-                <div class="bval">62.5%</div>
-              </div>
-              <div class="brow" style="grid-template-columns:198px 1fr 70px">
-                <div class="bname">随机扰动 <small>无增强</small></div>
-                <div class="btrack" style="height:23px"><div class="bfill sand" style="width:86%">第 1 候选（自然手抖）</div></div>
-                <div class="bval">57.87%</div>
-              </div>
-              <div class="brow" style="grid-template-columns:198px 1fr 70px">
-                <div class="bname">随机扰动 <small>+局部扰动</small></div>
-                <div class="btrack" style="height:23px"><div class="bfill vision" style="width:89%">+1.96 pp</div></div>
-                <div class="bval good">59.84%</div>
-              </div>
-              <div style="border-top:1px dashed var(--line2);margin:1px 0"></div>
-              <div class="brow" style="grid-template-columns:198px 1fr 70px">
-                <div class="bname">定向最难 <small>无增强</small></div>
-                <div class="btrack" style="height:23px"><div class="bfill warn" style="width:63%">8 候选挑最难</div></div>
-                <div class="bval warn">42.08%</div>
-              </div>
-              <div class="brow" style="grid-template-columns:198px 1fr 70px">
-                <div class="bname">定向最难 <small>+局部扰动</small></div>
-                <div class="btrack" style="height:23px"><div class="bfill indigo" style="width:72%">+5.45 pp（共同输入 50.41%）</div></div>
-                <div class="bval indigo">47.53%</div>
-              </div>
-            </div>
+            <table style="width:100%;border-collapse:collapse;font-size:14.2px;line-height:1.4;margin-top:6px">
+              <thead>
+                <tr style="border-bottom:1.8px solid var(--line2);color:var(--rust)">
+                  <th style="text-align:left;padding:7px 5px">独立盲测轴 (k=2)</th>
+                  <th style="text-align:right;padding:7px 5px">原3M置信</th>
+                  <th style="text-align:right;padding:7px 5px">原3M等待</th>
+                  <th style="text-align:right;padding:7px 5px">新3M等待</th>
+                  <th style="text-align:right;padding:7px 5px">+RiskHead</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr style="border-bottom:1px solid var(--line)">
+                  <td style="padding:8px 5px;font-weight:700">全图平滑手抖</td>
+                  <td style="text-align:right;padding:8px 5px;font-family:var(--mono)">8.41%</td>
+                  <td style="text-align:right;padding:8px 5px;font-family:var(--mono);color:var(--rust)">8.68%</td>
+                  <td style="text-align:right;padding:8px 5px;font-family:var(--mono)">8.18%</td>
+                  <td style="text-align:right;padding:8px 5px;font-family:var(--mono);color:var(--teal-dark);font-weight:700">5.40% (−2.8)</td>
+                </tr>
+                <tr style="border-bottom:1px solid var(--line);background:#FAF2EE">
+                  <td style="padding:8px 5px;font-weight:700">首笔局部偏滑 ±8</td>
+                  <td style="text-align:right;padding:8px 5px;font-family:var(--mono)">16.85%</td>
+                  <td style="text-align:right;padding:8px 5px;font-family:var(--mono);color:var(--rust);font-weight:700">17.47%</td>
+                  <td style="text-align:right;padding:8px 5px;font-family:var(--mono)">13.78%</td>
+                  <td style="text-align:right;padding:8px 5px;font-family:var(--mono);color:var(--teal-dark);font-weight:700">7.76% (−6.0)</td>
+                </tr>
+                <tr style="border-bottom:1px solid var(--line);background:#FAF2EE">
+                  <td style="padding:8px 5px;font-weight:700">未见强偏滑 ±12</td>
+                  <td style="text-align:right;padding:8px 5px;font-family:var(--mono)">17.55%</td>
+                  <td style="text-align:right;padding:8px 5px;font-family:var(--mono);color:var(--rust);font-weight:700">22.99%</td>
+                  <td style="text-align:right;padding:8px 5px;font-family:var(--mono)">18.56%</td>
+                  <td style="text-align:right;padding:8px 5px;font-family:var(--mono);color:var(--teal-dark);font-weight:700">11.40% (−7.2)</td>
+                </tr>
+                <tr>
+                  <td style="padding:8px 5px;font-weight:700">未见多笔偏滑 ±8</td>
+                  <td style="text-align:right;padding:8px 5px;font-family:var(--mono)">11.24%</td>
+                  <td style="text-align:right;padding:8px 5px;font-family:var(--mono)">11.10%</td>
+                  <td style="text-align:right;padding:8px 5px;font-family:var(--mono)">8.09%</td>
+                  <td style="text-align:right;padding:8px 5px;font-family:var(--mono);color:var(--teal-dark);font-weight:700">5.20% (−2.9)</td>
+                </tr>
+              </tbody>
+            </table>
           </div>
 
-          <div style="background:var(--sand-soft);border-radius:10px;padding:10px 14px;font-size:14.2px;color:var(--ink)">
-            <strong>为什么专测“提前误判”？</strong>对早停系统最危险的是微扰诱骗模型<strong>盲目自信、更早抢答并猜错</strong>。随机扰动下提前误判率同样从 <strong>9.14% 降至 4.66%</strong>。
+          <div style="background:var(--sand-soft);border-radius:10px;padding:11px 14px;font-size:14px;color:var(--ink)">
+            <strong>单模型六级防线一致验证：</strong>单模 <code>L0→L5</code> 盲测 <code>k=3</code> ±8 从 <strong>16.21% → 7.74%</strong>（准度 44.09% → 54.72%），未见 ±12 从 <strong>19.93% → 10.00%</strong>。
           </div>
         </div>
 
-        <!-- 右栏：大号提前误判率对比图 -->
         <div class="card top" style="display:flex;flex-direction:column;justify-content:space-between;padding:16px 22px">
           <div>
-            <span class="label" style="color:var(--rust)">2. 自主停止核心指标：定向扰动下的「提前误判率」（越短越好）</span>
-            <p style="font-size:14.5px;color:var(--muted);margin-bottom:8px">提前误判率 = 原图答对、受扰后反而<strong>更早停止且答错</strong>的比例（同由 Coord Transformer 报答案，冻结干净门槛）</p>
+            <span class="label" style="color:var(--rust)">2. 三模型旗舰盲测五级防线（k=3 首笔 ±8 定向最难 · 提前误判率越短越好）</span>
+            <p style="font-size:14px;color:var(--muted);margin-bottom:10px">在 <code>n=10,350</code> 零重叠盲测池上逐级验证训练端（Combo 3M）与决策端（Wait + RiskHead）联合效用：</p>
 
-            <!-- 两种停止策略的一句话简明说明 -->
-            <div class="g2" style="gap:10px;margin-bottom:10px">
-              <div style="background:#FAF2EE;border:1px solid #E8CFC6;border-radius:8px;padding:7px 11px;font-size:13.2px;line-height:1.38;color:var(--ink2)">
-                <strong style="color:var(--rust)">置信度（基线）：</strong>仅看主模型最高概率过阈值即停，单模型易被微扰骗着抢答。
-              </div>
-              <div style="background:#F0F7F7;border:1px solid #BCD7D7;border-radius:8px;padding:7px 11px;font-size:13.2px;line-height:1.38;color:var(--ink2)">
-                <strong style="color:var(--teal-dark)">双视角等待（Bonus 1）：</strong>Wait-MLP 结合 ResNet-18 一致性决策，有分歧就多等一笔。
-              </div>
-            </div>
-
-            <div class="bars" style="gap:11px;margin-top:8px">
+            <div class="bars" style="gap:10px;margin-top:8px">
               <div class="brow" style="grid-template-columns:235px 1fr 82px">
-                <div class="bname">置信度 · 无局部扰动</div>
-                <div class="btrack" style="height:31px"><div class="bfill warn" style="width:92%">1,038 / 6,552</div></div>
-                <div class="bval warn">15.84%</div>
+                <div class="bname">原 3M · 置信度基线</div>
+                <div class="btrack" style="height:29px"><div class="bfill warn" style="width:94%">准度 48.78%</div></div>
+                <div class="bval warn">12.03%</div>
               </div>
               <div class="brow" style="grid-template-columns:235px 1fr 82px">
-                <div class="bname">置信度 · +局部扰动增强</div>
-                <div class="btrack" style="height:31px"><div class="bfill sand" style="width:74%">836 / 6,556（−3.09 pp）</div></div>
-                <div class="bval">12.75%</div>
+                <div class="bname">原 3M · 跨视角等待</div>
+                <div class="btrack" style="height:29px"><div class="bfill sand" style="width:76%">准度 51.27%</div></div>
+                <div class="bval">9.76%</div>
               </div>
               <div class="brow" style="grid-template-columns:235px 1fr 82px">
-                <div class="bname">双视角等待 · 无局部扰动</div>
-                <div class="btrack" style="height:31px"><div class="bfill indigo" style="width:56%">658 / 6,861</div></div>
-                <div class="bval indigo">9.59%</div>
+                <div class="bname">新 3M(Combo) · 置信度</div>
+                <div class="btrack" style="height:29px"><div class="bfill vision" style="width:64%">准度 56.25%</div></div>
+                <div class="bval">8.17%</div>
               </div>
               <div class="brow" style="grid-template-columns:235px 1fr 82px">
-                <div class="bname">双视角等待 · +局部扰动</div>
-                <div class="btrack" style="height:31px"><div class="bfill best" style="width:46%">542 / 6,849（−1.68 pp）</div></div>
-                <div class="bval good">7.91%</div>
+                <div class="bname">新 3M(Combo) · 等待</div>
+                <div class="btrack" style="height:29px"><div class="bfill indigo" style="width:60%">准度 58.49%</div></div>
+                <div class="bval indigo">7.60%</div>
+              </div>
+              <div class="brow" style="grid-template-columns:235px 1fr 82px">
+                <div class="bname">新 3M + 等待 + RiskHead</div>
+                <div class="btrack" style="height:29px"><div class="bfill best" style="width:49%">准度 58.55% (−1.38)</div></div>
+                <div class="bval good">6.22%</div>
               </div>
             </div>
 
             <div class="g2 mt-sm" style="gap:14px">
-              <div class="card tint" style="padding:12px 16px">
-                <span class="label">定向扰动后实际准确率</span>
-                <div style="font-family:var(--serif);font-size:29px;font-weight:700;color:var(--indigo)">44.16% → 54.28%</div>
-                <div style="font-size:13.8px;color:var(--muted)">置信度无增强 → 双视角等待 + 局部扰动（+10.12 pp）</div>
+              <div class="card tint" style="padding:11px 15px">
+                <span class="label">被拦截误判的“真救回”占比</span>
+                <div style="font-family:var(--serif);font-size:28px;font-weight:700;color:var(--teal-dark)">83.2% (430/517)</div>
+                <div style="font-size:13.5px;color:var(--muted)">平滑手抖 <strong>86.3%</strong> · 多笔 <strong>79.5%</strong> · k=5 达 <strong>89.7%–93.0%</strong></div>
               </div>
-              <div class="card tint" style="padding:12px 16px">
-                <span class="label">8 候选至少一次提前误判</span>
-                <div style="font-family:var(--serif);font-size:29px;font-weight:700;color:var(--teal-dark)">31.17% → 15.71%</div>
-                <div style="font-size:13.8px;color:var(--muted)">共同答对子集同步腰斩（15.17% → 7.53%）</div>
+              <div class="card tint" style="padding:11px 15px">
+                <span class="label">未见强扰动 OOD (k=3)</span>
+                <div style="font-family:var(--serif);font-size:28px;font-weight:700;color:var(--indigo)">13.9% → 8.2%</div>
+                <div style="font-size:13.5px;color:var(--muted)">未见 ±12 准度 41.9% → <strong>50.8%</strong>；多笔 9.8% → <strong>5.9%</strong></div>
               </div>
             </div>
           </div>
 
-          <div class="foot">注：在 2 / 3 / 4 / 5 / 7 笔全部五档预算参照下，局部扰动增强 + 双视角等待均稳定压低提前误判率（5 笔档可压至 2.04%）。</div>
+          <div class="foot">注：所有停止阈值严格冻结在干净验证集；k=5 档下四轴提前误判率全部压降至 <strong>1.96% ~ 2.90%</strong>。</div>
         </div>
       </div>
     </section>
@@ -706,57 +672,53 @@ code{font-family:var(--mono);font-size:0.9em;background:#F1EDE5;padding:2px 6px;
           <div class="foot">同分辨率下续训收益极小，证实视觉主干 50 轮大涨来自 128px 分辨率而非单纯多训轮数。</div>
         </div>
 
-        <!-- 消融 3：同起跑线在线增强消融 -->
+        <!-- 消融 3：静态扩容 vs 在线 + 无免费午餐 + 诚实失效区 -->
         <div class="card top" style="display:flex;flex-direction:column;justify-content:space-between">
           <div>
-            <span class="label">3. 在线增强三分支消融（Coord · 50 → 66 轮）</span>
-            <h3>剥离轮数效应，拆解几何抽点与局部扰动</h3>
-            <p style="font-size:14px;color:var(--muted);margin-bottom:8px">同份第 50 轮权重与优化器分 3 路各续训 16 轮，同测干净图与首笔 ±8 定向扰动：</p>
-            <table style="width:100%;border-collapse:collapse;font-size:13.8px;line-height:1.35">
+            <span class="label">3. 静态扩容 vs 在线生成 &amp; 诚实边界 (Where It Fails)</span>
+            <h3>紧预算 3× 峰值，拉大平滑无法替偏滑</h3>
+            <table style="width:100%;border-collapse:collapse;font-size:13.4px;line-height:1.35">
               <thead>
                 <tr style="border-bottom:1.5px solid var(--line2);color:var(--indigo)">
-                  <th style="text-align:left;padding:5px 4px;font-weight:700">增强分支</th>
-                  <th style="text-align:right;padding:5px 4px;font-weight:700">干净全图</th>
-                  <th style="text-align:right;padding:5px 4px;font-weight:700">干净3笔</th>
-                  <th style="text-align:right;padding:5px 4px;font-weight:700">定向3笔</th>
+                  <th style="text-align:left;padding:5px 3px;font-weight:700">Coord Trans. 从零设置</th>
+                  <th style="text-align:right;padding:5px 3px;font-weight:700">24轮全图</th>
+                  <th style="text-align:right;padding:5px 3px;font-weight:700">50轮全图</th>
+                  <th style="text-align:right;padding:5px 3px;font-weight:700">偏滑±8</th>
                 </tr>
               </thead>
               <tbody>
                 <tr style="border-bottom:1px solid var(--line)">
-                  <td style="padding:7px 4px;font-weight:700">① 仅基础旋转</td>
-                  <td style="text-align:right;padding:7px 4px;font-family:var(--mono)">79.55%</td>
-                  <td style="text-align:right;padding:7px 4px;font-family:var(--mono)">62.97%</td>
-                  <td style="text-align:right;padding:7px 4px;font-family:var(--mono)">41.81%</td>
+                  <td style="padding:6px 3px;font-weight:700">1× 原数据 (Base)</td>
+                  <td style="text-align:right;padding:6px 3px;font-family:var(--mono)">79.94%</td>
+                  <td style="text-align:right;padding:6px 3px;font-family:var(--mono)">80.59%</td>
+                  <td style="text-align:right;padding:6px 3px;font-family:var(--mono)">40.19%</td>
                 </tr>
                 <tr style="border-bottom:1px solid var(--line)">
-                  <td style="padding:7px 4px;font-weight:700">② +几何抽点</td>
-                  <td style="text-align:right;padding:7px 4px;font-family:var(--mono);color:var(--indigo);font-weight:700">79.72%</td>
-                  <td style="text-align:right;padding:7px 4px;font-family:var(--mono);font-weight:700">62.62%</td>
-                  <td style="text-align:right;padding:7px 4px;font-family:var(--mono);font-weight:700">42.08%</td>
+                  <td style="padding:6px 3px;font-weight:700">静态 2× / 3× / 5×</td>
+                  <td style="text-align:right;padding:6px 3px;font-family:var(--mono);color:var(--indigo);font-weight:700">3× 80.11%</td>
+                  <td style="text-align:right;padding:6px 3px;font-family:var(--mono)">80.72%</td>
+                  <td style="text-align:right;padding:6px 3px;font-family:var(--mono)">41.40%</td>
+                </tr>
+                <tr style="border-bottom:1px solid var(--line)">
+                  <td style="padding:6px 3px;font-weight:700">在线平滑 amp=7.5</td>
+                  <td style="text-align:right;padding:6px 3px;font-family:var(--mono)">79.99%</td>
+                  <td style="text-align:right;padding:6px 3px;font-family:var(--mono)">—</td>
+                  <td style="text-align:right;padding:6px 3px;font-family:var(--mono);color:var(--rust)">43.06%</td>
                 </tr>
                 <tr style="background:#F3F8F8">
-                  <td style="padding:7px 4px;font-weight:700">③ +局部扰动</td>
-                  <td style="text-align:right;padding:7px 4px;font-family:var(--mono)">79.70%</td>
-                  <td style="text-align:right;padding:7px 4px;font-family:var(--mono);color:var(--rust);font-weight:700">62.42%</td>
-                  <td style="text-align:right;padding:7px 4px;font-family:var(--mono);color:var(--teal-dark);font-weight:700">47.53%</td>
+                  <td style="padding:6px 3px;font-weight:700">在线双机制 Combo</td>
+                  <td style="text-align:right;padding:6px 3px;font-family:var(--mono)">79.99%</td>
+                  <td style="text-align:right;padding:6px 3px;font-family:var(--mono);color:var(--teal-dark);font-weight:700">80.73%</td>
+                  <td style="text-align:right;padding:6px 3px;font-family:var(--mono);color:var(--teal-dark);font-weight:700">50.29%</td>
                 </tr>
               </tbody>
             </table>
 
-            <div class="trade-box" style="margin:12px 0 0">
-              <div class="t-cell cost" style="padding:10px">
-                <div class="t-lbl">③ 减 ② · 干净 3 笔</div>
-                <div class="t-big" style="font-size:28px">−0.20 pp</div>
-                <div class="t-sub">62.62% → 62.42%</div>
-              </div>
-              <div class="t-cell gain" style="padding:10px">
-                <div class="t-lbl">③ 减 ② · 定向 3 笔</div>
-                <div class="t-big" style="font-size:28px">+5.45 pp</div>
-                <div class="t-sub">42.08% → 47.53%</div>
-              </div>
+            <div style="background:#FAF0EC;border:1px solid #E8CFC6;border-radius:9px;padding:10px 12px;margin-top:11px;font-size:13.6px;line-height:1.45;color:var(--ink2)">
+              <strong style="color:var(--rust)">诚实反例（Where It Fails）：</strong>无监督平滑 <code>TTA-Stability</code> 仅在干净单模微涨 +0.10 pp，叠先验饱和；塞入干净等待网面对 ±8 偏滑反而使 k=2 提前误判上升 <strong>+1.5 ~ +2.6 pp</strong>，必须用显式 <code>RiskHead</code>。
             </div>
           </div>
-          <div class="foot">另附验证集定权（4∶4∶2）与温度校准（<i>T</i>=1.087，ECE 3.76% → 2.14%）；融合 66 轮全图达 <strong>82.24%</strong>。</div>
+          <div class="foot">温度缩放校准（<i>T</i>=1.087，ECE 3.76% → 2.14%）；纯课程升级 4M 达 83.12%、8M 达 <strong>83.36%</strong>。</div>
         </div>
       </div>
     </section>
@@ -778,21 +740,21 @@ code{font-family:var(--mono);font-size:0.9em;background:#F1EDE5;padding:2px 6px;
   const tabs = [...document.querySelectorAll('.parts a[data-slide]')];
   let current = 0;
 
-  /* 第3页全量具名主干模型对比（103,500 冻结测试集） */
+  /* 第3页全量具名主干模型对比（103,500 冻结测试集，零外部预训练） */
   const data = [
     { name: 'HOG + Ridge', sub: '传统', full: 30.10, k3: null, cls: 'classic' },
     { name: '52D Geometry + LR', sub: '传统', full: 42.42, k3: null, cls: 'classic' },
     { name: '8-Layer CNN (灰度)', sub: '32px', full: 74.63, k3: 58.56, cls: 'cnn' },
     { name: 'SketchXAI Tiny (混合)', sub: '20轮·笔画', full: 75.59, k3: 60.20, cls: 'cnn' },
-    { name: '8-Layer CNN (笔序)', sub: '32px', full: 75.77, k3: 59.57, cls: 'cnn' },
     { name: 'Sketch-R2CNN', sub: 'GRU+CNN', full: 75.99, k3: 60.46, cls: 'cnn' },
     { name: 'ConvNeXt', sub: '128px', full: 76.33, k3: 59.49, cls: 'vision' },
-    { name: '2-Layer GRU', sub: '坐标序列', full: 77.15, k3: 60.23, cls: 'seq' },
-    { name: 'ViT (6-Layer)', sub: '128px', full: 77.47, k3: 60.55, cls: 'vision' },
+    { name: 'ViT 6-Layer (Combo)', sub: '128px', full: 77.54, k3: 60.70, cls: 'vision' },
+    { name: '2-Layer GRU (Combo)', sub: '24轮·序列', full: 77.71, k3: 60.38, cls: 'seq' },
     { name: 'DenseNet-BC', sub: '128px', full: 78.04, k3: 60.41, cls: 'vision' },
-    { name: 'ResNet-18', sub: '128px', full: 78.84, k3: 62.15, cls: 'vision' },
-    { name: 'Coord Transformer', sub: '4层4头', full: 79.42, k3: 62.48, cls: 'seq' },
-    { name: 'Transformer+ResNet18+ViT', sub: '4∶4∶2', full: 82.14, k3: 65.10, cls: 'best' }
+    { name: 'ResNet-18 (Combo)', sub: '128px', full: 79.14, k3: 62.41, cls: 'vision' },
+    { name: 'Coord Trans. (Combo)', sub: '50轮·0.80M', full: 80.73, k3: 64.26, cls: 'seq' },
+    { name: '升级 3M Fusion', sub: '4∶4∶2', full: 82.69, k3: 65.98, cls: 'best' },
+    { name: '升级 4M / 8M 纯课程', sub: '8M 集成', full: 83.36, k3: 66.53, cls: 'best' }
   ];
 
   const barsEl = document.getElementById('bars');
@@ -802,7 +764,7 @@ code{font-family:var(--mono);font-size:0.9em;background:#F1EDE5;padding:2px 6px;
 
   function render(mode){
     const isFull = mode === 'full';
-    const cap = isFull ? 86 : 69;
+    const cap = isFull ? 87 : 70;
     barSub.textContent = isFull
       ? '完整图 Top-1（平均 4.94 笔）· 越长越好'
       : '固定最多三笔 Top-1（实均 2.57 笔，短图按终笔）· 越长越好';
@@ -811,7 +773,7 @@ code{font-family:var(--mono);font-size:0.9em;background:#F1EDE5;padding:2px 6px;
     barsEl.innerHTML = data.filter(d => isFull || d.k3 !== null).map(d => {
       const v = isFull ? d.full : d.k3;
       const w = Math.max(10, Math.min(100, (v / cap) * 100)).toFixed(1);
-      const tag = d.cls === 'best' ? (isFull ? 'Top-5 96.71%' : 'Top-5 87.76%') : '';
+      const tag = d.name.includes('8M') ? (isFull ? 'Top-5 97.12% · 4M 83.12%' : '4M 66.36%') : (d.name.includes('3M') ? (isFull ? 'Top-5 96.81%' : '') : '');
       return `<div class="brow">
         <div class="bname">${d.name}<small>${d.sub}</small></div>
         <div class="btrack"><div class="bfill ${d.cls}" style="width:${w}%">${tag}</div></div>

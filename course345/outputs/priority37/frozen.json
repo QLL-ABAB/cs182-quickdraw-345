@@ -1,0 +1,25 @@
+{
+  "thresholds": {
+    "wait": -0.15056417122483254,
+    "paired": -0.14402655676007273,
+    "terminal": -0.28275379717350013,
+    "both": -0.21445281699299812,
+    "ce": -0.15151398763060572,
+    "mixed": -0.16762664243578915,
+    "step": -0.16401211768388751
+  },
+  "sha": "4d57d5179c170b64fa21defed1a62101e987b8ccab3dc0d2d73a6e0530b70613",
+  "validation": {
+    "wait": 0.5582608695652174,
+    "paired": 0.5608695652173913,
+    "terminal": 0.5614130434782608,
+    "both": 0.5615217391304348,
+    "ce": 0.5621739130434783,
+    "mixed": 0.5618478260869565,
+    "step": 0.5621376811594203
+  },
+  "primary": "third panel, fixed t=2 plus one extra for half of eligible, step minus ce, edited mean. Matched compute. Also compare independent per-drawing threshold. No selection from tests.",
+  "seconds": 41.49563145637512,
+  "block": 64,
+  "order": 3737
+}

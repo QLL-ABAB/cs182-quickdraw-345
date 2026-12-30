@@ -1,0 +1,9 @@
+{
+  "arm": "previous",
+  "source": "b2b9af9e044ade6522c04bbbcadba013358656be65506d4fb594af355c126ea1",
+  "seed": 3200,
+  "batch": 224,
+  "epochs": 4,
+  "mark_strength": 0.5,
+  "lr": 0.0001
+}

@@ -1,0 +1,41 @@
+{
+  "sha": "bd0ccb94d0bbd33f17d33a2e4d30df30a78e19a0d16b7d06e19c52c959bf4cce",
+  "winner": "cross",
+  "base": {
+    "latest": 0.6753209109730849,
+    "maxconf": 0.6596687370600414,
+    "mix": 0.6574741200828157,
+    "current": 0.6753623188405797,
+    "history": 0.6756107660455487,
+    "cross": 0.6760248447204968
+  },
+  "edit": {
+    "latest": 0.6571014492753623,
+    "maxconf": 0.6428623188405798,
+    "mix": 0.6404347826086957,
+    "current": 0.6571014492753623,
+    "history": 0.6572826086956521,
+    "cross": 0.6581159420289855
+  },
+  "score": {
+    "latest": 0.6662111801242236,
+    "maxconf": 0.6512655279503106,
+    "mix": 0.6489544513457557,
+    "current": 0.6662318840579711,
+    "history": 0.6664466873706004,
+    "cross": 0.6670703933747412
+  },
+  "train_counts": [
+    81733,
+    91084,
+    11396
+  ],
+  "clean": 100484,
+  "edited": 83729,
+  "audit": {
+    "rows": 3264,
+    "truncated": 992
+  },
+  "seconds": 12.091250658035278,
+  "primary": "winner vs latest at identical global_wait times on third panel edits, selection by equally weighted clean and edited heldout means. Also cross minus history. Secondary fixed t and paired schedules."
+}

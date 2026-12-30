@@ -1,0 +1,70 @@
+{
+  "bins": 16,
+  "source": [
+    "runs/aug29/geometry",
+    "long50/runs/resnet18",
+    "long50/runs/vit",
+    "long50/runs/densenet",
+    "long50/runs/gru",
+    "long50/runs/convnext",
+    "runs/stroke29/mixed"
+  ],
+  "selected": "with_geometry",
+  "summary": {
+    "history": {
+      "training_candidates": 67938,
+      "epoch": 17,
+      "curve": [
+        {
+          "epoch": 7,
+          "val_correct": 28770,
+          "val_acc": 0.8339130434782609
+        },
+        {
+          "epoch": 11,
+          "val_correct": 28817,
+          "val_acc": 0.8352753623188406
+        },
+        {
+          "epoch": 17,
+          "val_correct": 28818,
+          "val_acc": 0.835304347826087
+        },
+        {
+          "epoch": 20,
+          "val_correct": 28814,
+          "val_acc": 0.8351884057971014
+        }
+      ],
+      "acc": 0.835304347826087
+    },
+    "with_geometry": {
+      "training_candidates": 67938,
+      "epoch": 20,
+      "curve": [
+        {
+          "epoch": 7,
+          "val_correct": 28871,
+          "val_acc": 0.8368405797101449
+        },
+        {
+          "epoch": 11,
+          "val_correct": 28892,
+          "val_acc": 0.8374492753623188
+        },
+        {
+          "epoch": 17,
+          "val_correct": 28891,
+          "val_acc": 0.8374202898550724
+        },
+        {
+          "epoch": 20,
+          "val_correct": 28896,
+          "val_acc": 0.8375652173913043
+        }
+      ],
+      "acc": 0.8375652173913043
+    }
+  },
+  "sha256": "aa6ca40a02d8b903ffa34038f7ce785a6a530da2fbe50799a4048fe1ad2f6b91"
+}

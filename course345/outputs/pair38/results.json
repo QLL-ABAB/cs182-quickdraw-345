@@ -1,0 +1,44 @@
+{
+  "results": {
+    "independent": {
+      "scale": 0.0501658171415329,
+      "weight": 0.0,
+      "loss": [],
+      "correct": 88031,
+      "fixed": 87968
+    },
+    "shuffled": {
+      "scale": 0.07093395292758942,
+      "weight": 0.0,
+      "loss": [],
+      "correct": 88031,
+      "fixed": 87970
+    },
+    "paired": {
+      "scale": 0.05112604796886444,
+      "weight": 0.025,
+      "loss": [],
+      "correct": 88034,
+      "fixed": 87970
+    },
+    "excess": {
+      "scale": 0.008436258882284164,
+      "weight": 0.025,
+      "loss": [],
+      "correct": 88030,
+      "fixed": 87962
+    },
+    "excess_shuffle": {
+      "scale": 0.03454969450831413,
+      "weight": 0.0,
+      "loss": [],
+      "correct": 88031,
+      "fixed": 87951
+    }
+  },
+  "files": {
+    "test.npz": "ec223589d61d7dd69ecd17385c9f9323c859d64adb3090aced3ee7384de9d659",
+    "val.npz": "34a13235e3d7591d513506f6e036a9c443dc9351a564453eed225001ed1c2bb5"
+  },
+  "seconds": 6.334545135498047
+}

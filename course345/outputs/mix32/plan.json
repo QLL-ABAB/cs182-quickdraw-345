@@ -1,0 +1,48 @@
+{
+  "sources": [
+    "runs/aug29/geometry",
+    "long50/runs/resnet18",
+    "long50/runs/vit",
+    "long50/runs/densenet",
+    "long50/runs/gru",
+    "long50/runs/convnext",
+    "runs/stroke29/mixed",
+    "runs/mirror30/transformer",
+    "runs/mirror30/gru",
+    "runs/mirror30/resnet18",
+    "runs/mirror30/vit",
+    "runs/neighbors30",
+    "runs/phase30/e58",
+    "runs/phase30/e66",
+    "runs/kd30/student",
+    "runs/joint30/learned",
+    "runs/joint30/logits",
+    "runs/joint30/e2e",
+    "runs/sx30/tiny",
+    "runs/sx30/base",
+    "runs/transfer30",
+    "runs/imagevit30",
+    "runs/sx30/matched"
+  ],
+  "arms": {
+    "mgray32": [
+      "gray"
+    ],
+    "mnew32": [
+      "latest"
+    ],
+    "mprior32": [
+      "previous"
+    ],
+    "mgroup32": [
+      "gray",
+      "latest",
+      "previous"
+    ]
+  },
+  "control": "mgray32",
+  "primary": "mnew32 minus mgray32",
+  "ordering": "mnew32 minus mprior32",
+  "exploratory": "mgroup32 adds two extra networks",
+  "selection": "Full classifier selected using 34500 validation cases per arm. Compare all arms; no selection on test."
+}

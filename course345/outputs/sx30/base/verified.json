@@ -1,0 +1,11 @@
+{
+  "n": 103500,
+  "prefixes": 511602,
+  "curves": 16,
+  "policies": 10,
+  "sha256": {
+    "model.pt": "ec72a42e49f6e1bc5860782ea85d37c4481f96f6ed4fd823ef9888f8a2f8e55d",
+    "test.npz": "f96911a5757a022ecb43f4da059f2096a1bbd1adbff22a54f773d17bf9f40fdb",
+    "val.npz": "94a52b446631ec755a844386f9d0b6f86fd75c87558ee388a942c21b2247dd81"
+  }
+}

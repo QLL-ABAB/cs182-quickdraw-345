@@ -1,0 +1,8 @@
+{
+  "kind": "gru_base",
+  "model": "gru",
+  "seed": 42,
+  "batch": 384,
+  "epochs": 24,
+  "lr": 0.002
+}

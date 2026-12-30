@@ -1,0 +1,11 @@
+{
+  "gray/model.pt": "ffc6c79acabe7dd86eb7bd68921c55350ce8d3216b954159975c43a29e802763",
+  "gray/test.npz": "e185925a4d4cc6639233a488d349a772365f90a1c4de50c6f5107638dd108064",
+  "gray/val.npz": "e127f4d69afea95dc7d1390378879c8a9b119ad9e212fe1cca3af336dabb1a07",
+  "previous/model.pt": "a85c07d75bd08ea76d77814106ab0761b59c4902d65808d8de2dd45ab4216b01",
+  "previous/test.npz": "a32e1b4f392e670f43b916a2b6155bf2a5ae0aa8553ef1d1f1f27db406066845",
+  "previous/val.npz": "4031653ae875062e0e2d72c0a8580daff7f40700a3ece693f24ca8f0c1bb019e",
+  "latest/model.pt": "aa5a1c26ba74c61187271d509bf567af60e667c9c5a764440682cc22fc883a07",
+  "latest/test.npz": "311fed85e6acfc6157e30f38a55f3175b4f392774bd0f0e4cdc528802eb4c7a0",
+  "latest/val.npz": "93b7e3f2f9ee2a1d9281e85838a2e868ce2fa783714e38baef29c3d01c0ea02e"
+}

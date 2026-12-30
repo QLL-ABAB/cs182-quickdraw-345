@@ -47,7 +47,7 @@ def replay(m,d,split):
     np.savez(D/(split+'.npz'),ids=d.ids,n=d.n,y=d.y,top=c,prob=p)
     return Replay(d.n,d.y,c,p)
 
-def main():
+def main(batch=224):
     torch.set_num_threads(2);torch.manual_seed(3042)
     torch.set_float32_matmul_precision('high')
     torch.cuda.set_per_process_memory_fraction(.135)
@@ -56,7 +56,7 @@ def main():
     assert not np.intersect1d(train.ids,val.ids).size
     body=[p for k,p in m.net.named_parameters() if not k.startswith('fc.')]
     opt=torch.optim.AdamW([{'params':body},{'params':m.net.fc.parameters()}],lr=.00025,weight_decay=.025,fused=True)
-    cfg=dict(batch=224,source=SHA,seed=3042,epochs=10,side=128,lr=[.00025,.002],validation='mean of k3 and full on fixed 10350',horizontal_flip=.25)
+    cfg=dict(batch=batch,source=SHA,seed=3042,epochs=10,side=128,lr=[.00025,.002],validation='mean of k3 and full on fixed 10350',horizontal_flip=.25)
     write(cfg,D/'config.json')
     ck=D/'state.pt';hist=[]
     if ck.exists():

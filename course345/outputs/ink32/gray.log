@@ -1,0 +1,42 @@
+{"arm": "gray", "epoch": 1, "step": 1, "steps": 2157, "loss": 1.4100378581455775, "seconds": 0.6, "peakMB": 3359}
+{"arm": "gray", "epoch": 1, "step": 50, "steps": 2157, "loss": 1.2146607317243303, "seconds": 7.3, "peakMB": 3562}
+{"arm": "gray", "epoch": 1, "step": 400, "steps": 2157, "loss": 1.250246320452009, "seconds": 67.0, "peakMB": 3562}
+{"arm": "gray", "epoch": 1, "step": 800, "steps": 2157, "loss": 1.2601453508649554, "seconds": 135.5, "peakMB": 3562}
+{"arm": "gray", "epoch": 1, "step": 1200, "steps": 2157, "loss": 1.2639442661830358, "seconds": 204.0, "peakMB": 3562}
+{"arm": "gray", "epoch": 1, "step": 1600, "steps": 2157, "loss": 1.267965087890625, "seconds": 271.4, "peakMB": 3562}
+{"arm": "gray", "epoch": 1, "step": 2000, "steps": 2157, "loss": 1.271945033482143, "seconds": 338.3, "peakMB": 3562}
+{"epoch": 1, "train_n": 483000, "seconds": 364.35847759246826, "loss": 1.272187370600414, "signature": "a0c1ab4937c885e870f0404e03e35716e46d50c8b9fe25025a649610d07ea81a", "k3": 0.6394202898550725, "full": 0.8039613526570049}
+{"arm": "gray", "epoch": 2, "step": 1, "steps": 2157, "loss": 1.0913567543029785, "seconds": 0.2, "peakMB": 3562}
+{"arm": "gray", "epoch": 2, "step": 50, "steps": 2157, "loss": 1.2504847063337055, "seconds": 8.2, "peakMB": 3562}
+{"arm": "gray", "epoch": 2, "step": 400, "steps": 2157, "loss": 1.2416282435825894, "seconds": 66.0, "peakMB": 3562}
+{"arm": "gray", "epoch": 2, "step": 800, "steps": 2157, "loss": 1.2427655901227679, "seconds": 132.7, "peakMB": 3562}
+{"arm": "gray", "epoch": 2, "step": 1200, "steps": 2157, "loss": 1.2438670712425595, "seconds": 199.7, "peakMB": 3562}
+{"arm": "gray", "epoch": 2, "step": 1600, "steps": 2157, "loss": 1.2419104875837053, "seconds": 266.7, "peakMB": 3562}
+{"arm": "gray", "epoch": 2, "step": 2000, "steps": 2157, "loss": 1.241568080357143, "seconds": 333.4, "peakMB": 3562}
+{"epoch": 2, "train_n": 483000, "seconds": 359.54375314712524, "loss": 1.241255046583851, "signature": "a4bd8177849c31d66d439d556090b4a2b5f7109d343eb28f78f90c0564b74be9", "k3": 0.645024154589372, "full": 0.8055072463768116}
+{"arm": "gray", "epoch": 3, "step": 1, "steps": 2157, "loss": 1.207373891557966, "seconds": 0.2, "peakMB": 3562}
+{"arm": "gray", "epoch": 3, "step": 50, "steps": 2157, "loss": 1.2064316231863839, "seconds": 8.4, "peakMB": 3562}
+{"arm": "gray", "epoch": 3, "step": 400, "steps": 2157, "loss": 1.2076399448939732, "seconds": 65.0, "peakMB": 3562}
+{"arm": "gray", "epoch": 3, "step": 800, "steps": 2157, "loss": 1.2084373256138392, "seconds": 131.8, "peakMB": 3562}
+{"arm": "gray", "epoch": 3, "step": 1200, "steps": 2157, "loss": 1.2084045991443453, "seconds": 222.7, "peakMB": 3562}
+{"arm": "gray", "epoch": 3, "step": 1600, "steps": 2157, "loss": 1.2094978550502231, "seconds": 335.1, "peakMB": 3562}
+{"arm": "gray", "epoch": 3, "step": 2000, "steps": 2157, "loss": 1.2081356026785715, "seconds": 445.5, "peakMB": 3562}
+{"epoch": 3, "train_n": 483000, "seconds": 489.9425811767578, "loss": 1.2079293478260869, "signature": "9b62fe2eecf28e29e2834e68cc529590e2175898c1d760d176ac2b5dfed05c77", "k3": 0.6463768115942029, "full": 0.8063768115942029}
+{"arm": "gray", "epoch": 4, "step": 1, "steps": 2157, "loss": 1.1463148934500558, "seconds": 0.3, "peakMB": 3562}
+{"arm": "gray", "epoch": 4, "step": 50, "steps": 2157, "loss": 1.1921405029296874, "seconds": 14.9, "peakMB": 3562}
+{"arm": "gray", "epoch": 4, "step": 400, "steps": 2157, "loss": 1.1845992606026785, "seconds": 118.2, "peakMB": 3562}
+{"arm": "gray", "epoch": 4, "step": 800, "steps": 2157, "loss": 1.1835498046875, "seconds": 234.3, "peakMB": 3562}
+{"arm": "gray", "epoch": 4, "step": 1200, "steps": 2157, "loss": 1.184670875186012, "seconds": 351.1, "peakMB": 3562}
+{"arm": "gray", "epoch": 4, "step": 1600, "steps": 2157, "loss": 1.1815587506975447, "seconds": 469.9, "peakMB": 3562}
+{"arm": "gray", "epoch": 4, "step": 2000, "steps": 2157, "loss": 1.1793465401785714, "seconds": 588.5, "peakMB": 3562}
+{"epoch": 4, "train_n": 483000, "seconds": 634.8681182861328, "loss": 1.1789725672877847, "signature": "098b87729efe2ff8e8d2f399c0a37a75fb20e7c8e6ffe1b4bdb25bf385d930a6", "k3": 0.6495652173913044, "full": 0.8085024154589372}
+{"split": "val", "step": 0}
+{"split": "val", "step": 500}
+{"split": "val", "step": 1000}
+{"split": "val", "step": 1500}
+{"split": "val", "step": 2000}
+{"split": "test", "step": 0}
+{"split": "test", "step": 500}
+{"split": "test", "step": 1000}
+{"split": "test", "step": 1500}
+{"done": true}

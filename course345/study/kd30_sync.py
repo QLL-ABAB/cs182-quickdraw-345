@@ -28,6 +28,10 @@ def history(folder):
 def verify():
     config=read(FOLDER/'config.json')
     teacher=read(DEST/'teacher.json')
+    manifest=read(FOLDER/'manifest.json')
+    for filename in ('model.pt','val.npz','test.npz'):
+        assert hashlib.sha256((FOLDER/filename).read_bytes()).hexdigest()==manifest[filename]
+    assert manifest['model.pt']==read(FOLDER/'frozen.json')['sha256']
     assert config['teacher']==teacher['cache_hash'] and teacher['train_n']==483000
     assert all(config[k]==read(REF/'config.json')[k] for k in ('seed','batch','optimizer_start_sha256','parent_sha256','lr_max','lr_min'))
     assert sorted(history(FOLDER))==list(range(51,67))
@@ -57,6 +61,10 @@ def verify():
             if row is not None:
                 assert row['new']==got.mean() and row['new_mean']==mean
                 assert row['gained']-row['lost']==round((row['new']-row['old'])*len(y))
+                if split=='test':
+                    b=read(REF/'results.json')
+                    ref=next(z for z in b['curves']+b['policies'] if z['k']==k and z.get('rule','fixed')==rule)
+                    assert (row['old'],row['old_mean'])==(ref['acc'],ref['mean'])
 
 def render(done):
     base=history(REF);kd=history(FOLDER)
@@ -72,6 +80,14 @@ def render(done):
         lines.append(f"|{ep}|{b['k3']:.2%}|{r['k3']:.2%}|{b['full']:.2%}|{r['full']:.2%}|")
     if done:
         verify()
+        test=read(FOLDER/'paired.json')['test']
+        changes=[f"{100*test['fixed'+str(k)]['delta']:+.2f}" for k in [1,2,3,5,7,'full']]
+        brief=['**独立测试结果**　蒸馏对短笔画预算更有帮助。第一、二、三、五、七笔和完整图准确率变化依次为 '+
+               '、'.join(changes)+' 个百分点。五笔时区间包含零，七笔和完整图均有下降。','']
+        if (FOLDER/'wait.json').exists():
+            w=read(FOLDER/'wait.json')
+            brief += [f"以三笔平均成本为参照，置信度停止提高 {100*test['confidence3']['delta']:.2f} 个百分点。固定原等待网络后，二笔参照提高 {100*w['2']['paired']['delta']:.2f} 个百分点，三笔参照仅提高 {100*w['3']['paired']['delta']:.2f} 个百分点且区间包含零。等待网络需要额外图像推理，比较控制了观察笔数，未控制运行时间。",'']
+        lines[2:2]=brief
         for split,title in [('val','全验证集'),('test','独立测试集')]:
             p=read(FOLDER/'paired.json')[split]
             lines+=['',f'## {title}，共 103,500 幅','',
@@ -93,7 +109,7 @@ def render(done):
     lines+=['','## 复现','',
         '从已有 fastdata、long50/runs、runs/aug29/base 的课程训练目录运行。最后一步还依赖原 runs/stroke29/wait 和 runs/aug29/wait.json、wait_thresholds.json。','',
         '```sh','python -m study.kd30_teacher','python -m study.kd30','python -m study.kd30_wait','```','',
-        '本机使用 python course345/study/kd30_sync.py --offline 核对已同步的逐笔预测。']
+        '本机保留 student/val.npz、student/test.npz 时，可使用 python course345/study/kd30_sync.py --offline 核对已同步的逐笔预测。']
     put(DEST/'README.md','\n'.join(lines)+'\n')
     print(time.ctime(),len(kd),'epochs',done,flush=True)
 

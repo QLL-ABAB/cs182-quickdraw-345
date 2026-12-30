@@ -1,0 +1,8 @@
+{
+  "bank": "joint30/train.npy",
+  "training_drawings": 483000,
+  "k": 16,
+  "temperature": 0.02,
+  "mean_stride": 10,
+  "source_sha": "9f730ccef1e65c59d689923dcb58e821b6eb4ae49e6a4c18424509717fc8c79a"
+}

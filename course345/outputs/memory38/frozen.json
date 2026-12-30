@@ -1,0 +1,33 @@
+{
+  "sha": "a8b0637452cc500bffe71c52f1e6558cc1dee86c11b0cbb8cc388a9c880ce4b8",
+  "counts": {
+    "latest": [
+      19893,
+      16226
+    ],
+    "history": [
+      19891,
+      16226
+    ],
+    "cross": [
+      19887,
+      16225
+    ],
+    "pooled": [
+      19902,
+      16239
+    ],
+    "random": [
+      19904,
+      16239
+    ],
+    "family": [
+      19897,
+      16234
+    ]
+  },
+  "choice": "random",
+  "changes": 36405,
+  "seconds": 9.582082033157349,
+  "primary": "selected vs latest on complete and fixed 3, identical stopping times in family_history and roll for 3 seeds. Also family vs random. No online threshold change."
+}

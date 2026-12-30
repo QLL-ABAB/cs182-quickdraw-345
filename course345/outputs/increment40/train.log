@@ -1,0 +1,2 @@
+locked residual [('repeat', 0.15, 29392), ('schedule', 0.15, 29400), ('augmented', 0.075, 29397), ('all', 0.2, 29401), ('residual', 0.4, 29411), ('matched', 0.05, 29388), ('spread', 0.15, 29408)]
+tested [('repeat', 88017), ('schedule', 88051), ('augmented', 88048), ('all', 88049), ('residual', 88042), ('matched', 88019), ('spread', 88075)]

@@ -1,0 +1,14 @@
+{
+  "focus/clean.npz": "1df8a722ee83d052bb45c56fe8d532e3a258074d73afa87482a4b67727e0b8d0",
+  "focus/third.npz": "fb6ee27559ce6f3435252aeb25ae60e0eeb7a08d92d9a55da54f8d2e88d19b07",
+  "focus/second.npz": "e9d86616bf8bf78ccc5c713247b8eb11742c8be1ff01fdd159fc1da635d835d5",
+  "focus/validation.npz": "8c1a37f207c1f1b7a0d6f6d5be57ead4b965b18b861bf4207d0f9f04f41941d2",
+  "clean/clean.npz": "c791625dab2157861a84eb4b17cdc375004f43264befaadd84ef3d0ffc341763",
+  "clean/third.npz": "c079d072edda9bfb186bc13c447a6172f8682a0e1c7098ae772a0afc6bd7b97b",
+  "clean/second.npz": "052477ae0b5cb614762568996409f9d5a5193272a16d1846fa681dc8f5f4a5a4",
+  "clean/validation.npz": "e174ba82495d5c6b56a6c495ab00c7a9f857507e33c628db3edf88595ab96873",
+  "js/clean.npz": "2e4d58eb15925f455961a8c8f5122847975edbbcc72b1b5658e010b39f00dbd9",
+  "js/third.npz": "51578f155f607b4fb2e8d600b7d6c4ada38c687959673d137692316625e082ab",
+  "js/second.npz": "6765c8108196db8e7f95e63066c5eff50cf2fe6b8d9f75ec41a1cdf35b1706bd",
+  "js/validation.npz": "039c84cce5cdccdf3a454a869e526ced85ea140993828e66cee79f10f91fac3f"
+}

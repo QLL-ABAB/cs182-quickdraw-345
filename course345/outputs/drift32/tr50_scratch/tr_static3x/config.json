@@ -1,0 +1,8 @@
+{
+  "kind": "tr_static3x",
+  "model": "transformer",
+  "seed": 42,
+  "batch": 384,
+  "epochs": 50,
+  "lr": 0.002
+}

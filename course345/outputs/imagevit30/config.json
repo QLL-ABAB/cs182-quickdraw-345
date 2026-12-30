@@ -1,0 +1,13 @@
+{
+  "batch": 448,
+  "source": "a1311bcf4f24e3c95adaa75535db67bc4412d95535b98f7c1dfd1164dda41c97",
+  "seed": 3042,
+  "epochs": 10,
+  "side": 128,
+  "lr": [
+    0.00025,
+    0.002
+  ],
+  "validation": "mean of k3 and full on fixed 10350",
+  "horizontal_flip": 0.25
+}

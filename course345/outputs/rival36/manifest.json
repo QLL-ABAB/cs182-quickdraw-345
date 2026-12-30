@@ -1,0 +1,9 @@
+{
+  "bank.pt": "8b3f02d28cba100c9043e9c8bd43fc28779fde97944a7576bf5f9f087d49ab70",
+  "train.log": "15980026789c98f9bd55efdbf9a78eb52a6e818eb3b771102d21d367fcc5fd46",
+  "held.npz": "134aac27ca0312662828cf921bee9efd470f761ebbc3a451403f6abca22a9b03",
+  "results.json": "49d645cc6deccb689fb330b88ba59c0ffae0586f515385a93c7685b3c12df7fb",
+  "test_features.npz": "3ffb4b95b764bfcdb4fccc74875f5ff0d107b69352d45f9bec126369608d555b",
+  "frozen.json": "e4daab866ca45c50da4be6170ea6215cd3c95cca1fa05d60f62c0c16a78414e0",
+  "val_features.npz": "328aaf7ad055d9612eec81d7f3d526b988a37434b8da94b24269d560f2e5a5c1"
+}

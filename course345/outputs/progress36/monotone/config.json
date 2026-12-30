@@ -1,0 +1,9 @@
+{
+  "tag": "monotone",
+  "start": "ffc6c79acabe7dd86eb7bd68921c55350ce8d3216b954159975c43a29e802763",
+  "seed": 3636,
+  "batch": 112,
+  "epochs": 3,
+  "lr": 8e-05,
+  "source": "ImageNet ResNet-50 via transfer30 and ink32/gray"
+}

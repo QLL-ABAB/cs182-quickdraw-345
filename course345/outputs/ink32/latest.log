@@ -1,0 +1,42 @@
+{"arm": "latest", "epoch": 1, "step": 1, "steps": 2157, "loss": 1.4233927045549666, "seconds": 0.9, "peakMB": 3359}
+{"arm": "latest", "epoch": 1, "step": 50, "steps": 2157, "loss": 1.2218080357142858, "seconds": 9.4, "peakMB": 3562}
+{"arm": "latest", "epoch": 1, "step": 400, "steps": 2157, "loss": 1.252420131138393, "seconds": 70.2, "peakMB": 3562}
+{"arm": "latest", "epoch": 1, "step": 800, "steps": 2157, "loss": 1.2604754638671876, "seconds": 139.6, "peakMB": 3562}
+{"arm": "latest", "epoch": 1, "step": 1200, "steps": 2157, "loss": 1.263277064732143, "seconds": 209.0, "peakMB": 3562}
+{"arm": "latest", "epoch": 1, "step": 1600, "steps": 2157, "loss": 1.2670391845703124, "seconds": 278.0, "peakMB": 3562}
+{"arm": "latest", "epoch": 1, "step": 2000, "steps": 2157, "loss": 1.2706877790178572, "seconds": 346.6, "peakMB": 3562}
+{"epoch": 1, "train_n": 483000, "seconds": 373.21003794670105, "loss": 1.2708084886128364, "signature": "a0c1ab4937c885e870f0404e03e35716e46d50c8b9fe25025a649610d07ea81a", "k3": 0.6418357487922706, "full": 0.8059903381642513}
+{"arm": "latest", "epoch": 2, "step": 1, "steps": 2157, "loss": 1.0857763290405273, "seconds": 0.2, "peakMB": 3562}
+{"arm": "latest", "epoch": 2, "step": 50, "steps": 2157, "loss": 1.2494568743024554, "seconds": 8.6, "peakMB": 3562}
+{"arm": "latest", "epoch": 2, "step": 400, "steps": 2157, "loss": 1.2384044538225447, "seconds": 68.6, "peakMB": 3562}
+{"arm": "latest", "epoch": 2, "step": 800, "steps": 2157, "loss": 1.2398432268415178, "seconds": 137.2, "peakMB": 3562}
+{"arm": "latest", "epoch": 2, "step": 1200, "steps": 2157, "loss": 1.2410570126488096, "seconds": 205.7, "peakMB": 3562}
+{"arm": "latest", "epoch": 2, "step": 1600, "steps": 2157, "loss": 1.2389795793805805, "seconds": 274.2, "peakMB": 3562}
+{"arm": "latest", "epoch": 2, "step": 2000, "steps": 2157, "loss": 1.2386413225446429, "seconds": 342.7, "peakMB": 3562}
+{"epoch": 2, "train_n": 483000, "seconds": 369.1260542869568, "loss": 1.238427536231884, "signature": "a4bd8177849c31d66d439d556090b4a2b5f7109d343eb28f78f90c0564b74be9", "k3": 0.6464734299516908, "full": 0.8083091787439614}
+{"arm": "latest", "epoch": 3, "step": 1, "steps": 2157, "loss": 1.2095016751970564, "seconds": 0.1, "peakMB": 3562}
+{"arm": "latest", "epoch": 3, "step": 50, "steps": 2157, "loss": 1.2045342145647322, "seconds": 8.6, "peakMB": 3562}
+{"arm": "latest", "epoch": 3, "step": 400, "steps": 2157, "loss": 1.2054127720424108, "seconds": 68.5, "peakMB": 3562}
+{"arm": "latest", "epoch": 3, "step": 800, "steps": 2157, "loss": 1.2059649658203124, "seconds": 139.7, "peakMB": 3562}
+{"arm": "latest", "epoch": 3, "step": 1200, "steps": 2157, "loss": 1.2059385463169643, "seconds": 246.4, "peakMB": 3562}
+{"arm": "latest", "epoch": 3, "step": 1600, "steps": 2157, "loss": 1.20701171875, "seconds": 359.2, "peakMB": 3562}
+{"arm": "latest", "epoch": 3, "step": 2000, "steps": 2157, "loss": 1.2055528738839285, "seconds": 470.5, "peakMB": 3562}
+{"epoch": 3, "train_n": 483000, "seconds": 516.9237380027771, "loss": 1.2053313923395446, "signature": "9b62fe2eecf28e29e2834e68cc529590e2175898c1d760d176ac2b5dfed05c77", "k3": 0.6483091787439613, "full": 0.8081159420289855}
+{"arm": "latest", "epoch": 4, "step": 1, "steps": 2157, "loss": 1.1592241014753069, "seconds": 0.3, "peakMB": 3562}
+{"arm": "latest", "epoch": 4, "step": 50, "steps": 2157, "loss": 1.1877559116908483, "seconds": 14.8, "peakMB": 3562}
+{"arm": "latest", "epoch": 4, "step": 400, "steps": 2157, "loss": 1.1809705461774553, "seconds": 119.0, "peakMB": 3562}
+{"arm": "latest", "epoch": 4, "step": 800, "steps": 2157, "loss": 1.1802355085100447, "seconds": 232.3, "peakMB": 3562}
+{"arm": "latest", "epoch": 4, "step": 1200, "steps": 2157, "loss": 1.1813978794642856, "seconds": 351.9, "peakMB": 3562}
+{"arm": "latest", "epoch": 4, "step": 1600, "steps": 2157, "loss": 1.178342546735491, "seconds": 470.6, "peakMB": 3562}
+{"arm": "latest", "epoch": 4, "step": 2000, "steps": 2157, "loss": 1.176195033482143, "seconds": 589.2, "peakMB": 3562}
+{"epoch": 4, "train_n": 483000, "seconds": 635.526650428772, "loss": 1.1759239130434782, "signature": "098b87729efe2ff8e8d2f399c0a37a75fb20e7c8e6ffe1b4bdb25bf385d930a6", "k3": 0.6534299516908213, "full": 0.8085024154589372}
+{"split": "val", "step": 0}
+{"split": "val", "step": 500}
+{"split": "val", "step": 1000}
+{"split": "val", "step": 1500}
+{"split": "val", "step": 2000}
+{"split": "test", "step": 0}
+{"split": "test", "step": 500}
+{"split": "test", "step": 1000}
+{"split": "test", "step": 1500}
+{"done": true}

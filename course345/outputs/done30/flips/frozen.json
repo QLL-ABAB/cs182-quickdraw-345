@@ -1,0 +1,64 @@
+{
+  "selected": "history",
+  "summary": {
+    "single": {
+      "curve": [
+        {
+          "epoch": 8,
+          "val_acc": 0.8335072463768116
+        },
+        {
+          "epoch": 14,
+          "val_acc": 0.8335072463768116
+        },
+        {
+          "epoch": 19,
+          "val_acc": 0.8331884057971014
+        },
+        {
+          "epoch": 22,
+          "val_acc": 0.8333333333333334
+        }
+      ],
+      "epoch": 8,
+      "acc": 0.8335072463768116
+    },
+    "history": {
+      "curve": [
+        {
+          "epoch": 8,
+          "val_acc": 0.8349855072463768
+        },
+        {
+          "epoch": 14,
+          "val_acc": 0.8353333333333334
+        },
+        {
+          "epoch": 19,
+          "val_acc": 0.835304347826087
+        },
+        {
+          "epoch": 22,
+          "val_acc": 0.8360289855072464
+        }
+      ],
+      "epoch": 22,
+      "acc": 0.8360289855072464
+    }
+  },
+  "paths": [
+    "runs/aug29/geometry",
+    "long50/runs/resnet18",
+    "long50/runs/vit",
+    "long50/runs/densenet",
+    "long50/runs/gru",
+    "long50/runs/convnext",
+    "runs/stroke29/mixed",
+    "runs/mirror30/transformer",
+    "runs/mirror30/gru",
+    "runs/mirror30/resnet18",
+    "runs/mirror30/vit"
+  ],
+  "seed": 3042,
+  "sha256": "29592da804def8e08e52953a22ae896b1a2a138689db9e0cb597b3af8dcdf270"
+}

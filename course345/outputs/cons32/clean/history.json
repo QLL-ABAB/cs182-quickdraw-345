@@ -1,0 +1,50 @@
+[
+  {
+    "epoch": 1,
+    "train_n": 483000,
+    "views": 966000,
+    "signature": "236e09f037da8ffbb3340a6c4711cb62ffd13ddc63268a8a39631d504f3b1442",
+    "seconds": 121.06016397476196,
+    "eligible": 0,
+    "penalizable": 0,
+    "loss": 1.544467132505176,
+    "k3": 0.6280193236714976,
+    "full": 0.797487922705314
+  },
+  {
+    "epoch": 2,
+    "train_n": 483000,
+    "views": 966000,
+    "signature": "bc815114f351bd71d98568d28f6648cfda25d04cca8be315117f6c56e62e1855",
+    "seconds": 135.4049551486969,
+    "eligible": 0,
+    "penalizable": 0,
+    "loss": 1.5381471273291925,
+    "k3": 0.6306280193236715,
+    "full": 0.7991304347826087
+  },
+  {
+    "epoch": 3,
+    "train_n": 483000,
+    "views": 966000,
+    "signature": "84fda7ef6b16bfc0751571a6ad6b050976e29f3b5b4b9550b2930a5e18e8c6bb",
+    "seconds": 136.42645144462585,
+    "eligible": 0,
+    "penalizable": 0,
+    "loss": 1.5309726966873707,
+    "k3": 0.6332367149758454,
+    "full": 0.8015458937198068
+  },
+  {
+    "epoch": 4,
+    "train_n": 483000,
+    "views": 966000,
+    "signature": "8f34ac7f9bc864e1d12c94f757b5b789af95f29b90db238fba90b06330743871",
+    "seconds": 142.39049339294434,
+    "eligible": 0,
+    "penalizable": 0,
+    "loss": 1.5239378881987578,
+    "k3": 0.6323671497584541,
+    "full": 0.8000966183574879
+  }
+]

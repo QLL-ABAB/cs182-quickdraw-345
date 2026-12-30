@@ -1,0 +1,49 @@
+{
+  "stats": {
+    "count": {
+      "norm": 0.8307091593742371,
+      "w": 0.05,
+      "loss": [],
+      "standalone": 1443,
+      "count": 88016,
+      "fixed": 87982
+    },
+    "shape": {
+      "norm": 1.9266070127487183,
+      "w": 0.05,
+      "loss": [],
+      "standalone": 27387,
+      "count": 87998,
+      "fixed": 87987
+    },
+    "random": {
+      "norm": 2.0568974018096924,
+      "w": 0.05,
+      "loss": [],
+      "standalone": 35403,
+      "count": 88018,
+      "fixed": 87970
+    },
+    "edges": {
+      "norm": 2.140737295150757,
+      "w": 0.05,
+      "loss": [],
+      "standalone": 41494,
+      "count": 88020,
+      "fixed": 88012
+    },
+    "end": {
+      "norm": 2.118779182434082,
+      "w": 0.05,
+      "loss": [],
+      "standalone": 34390,
+      "count": 88019,
+      "fixed": 87998
+    }
+  },
+  "seconds": 1.406465768814087,
+  "files": {
+    "test.npz": "e8bed27826e60b69433f50eacbf7bb4010e741e3e3ce904fdb62215fb2ff2d34",
+    "val.npz": "8abe84297c2462be92e38e1e58b42cfc448749fdb43b862217ab7d652d74fdfd"
+  }
+}
