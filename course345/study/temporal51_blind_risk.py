@@ -19,7 +19,7 @@ import numpy as np
 import torch
 from torch.nn import functional as F
 
-from study.bonus32_robust import metrics_for_stop
+from study.bonus32_robust import clean_dict, metrics_for_stop, pair_rate_diff
 from study.bonus32_unified_risk import gen_shift_pool, load_disjoint_sketches
 from study.drift32_eval import pack_samples
 from study.fast_eval import write
@@ -159,6 +159,7 @@ def main():
 
     cal_u["Confidence"] = r_cal.prob[:, 0].astype(np.float32)
     cal_u["GRU_plus_GRURisk"] = cal_u["Causal_GRU"] - 1.6 * cal_r_gru
+    cal_u["StopEns_RiskGentle"] = cal_u["StopEns_Temp3"] - 0.6 * cal_r_ens
     cal_u["StopEns_RiskFusion"] = cal_u["StopEns_Temp3"] - 1.6 * cal_r_ens
     # Direction C: Risk-Penalized Confidence score (conf - 0.55 * P_risk)
     cal_u["Conf_RiskGated"] = r_cal.prob[:, 0].astype(np.float32) - 0.55 * cal_r_ens
@@ -201,31 +202,41 @@ def main():
         br_gru = score_risk(risk_nets["GRU"], x_b_pad, bb, bt)
         br_ens = (br_gru + score_risk(risk_nets["TCN"], x_b_pad, bb, bt) + score_risk(risk_nets["MLP"], x_b_pad, bb, bt)) / 3.0
         ub["GRU_plus_GRURisk"] = ub["Causal_GRU"] - 1.6 * br_gru
+        ub["StopEns_RiskGentle"] = ub["StopEns_Temp3"] - 0.6 * br_ens
         ub["StopEns_RiskFusion"] = ub["StopEns_Temp3"] - 1.6 * br_ens
         ub["Conf_RiskGated"] = r_b.prob[:, 0].astype(np.float32) - 0.55 * br_ens
 
         ax_res = {}
+        raw_k3_worst = {}
         for mname, u_arr in ub.items():
             ax_res[mname] = {}
             for k in (2, 3):
                 j = stop_with_urgency(r_b, u_arr, q_all[mname][k])
+                m_c = metrics_for_stop(r_b, j, ref, ref)
+                m_r = metrics_for_stop(r_b, j, ref, ref + 1)
+                m_w = metrics_for_stop(r_b, j, ref, own_idx)
+                if k == 3:
+                    raw_k3_worst[mname] = m_w
                 ax_res[mname][f"k{k}"] = dict(
-                    clean=metrics_for_stop(r_b, j, ref, ref),
-                    random=metrics_for_stop(r_b, j, ref, ref + 1),
-                    worst=metrics_for_stop(r_b, j, ref, own_idx),
+                    clean=clean_dict(m_c),
+                    random=clean_dict(m_r),
+                    worst=clean_dict(m_w),
                 )
         # Fixed tau=0.80 vs Risk-Gated tau=0.80 (same clean mean strokes!)
         j_c80 = stop_with_urgency(r_b, ub["Confidence"], 0.80)
         j_rg80 = stop_with_urgency(r_b, ub["Conf_RiskGated"], q_conf80_rg)
-        ax_res["FixedConf_0.80"] = dict(
-            clean=metrics_for_stop(r_b, j_c80, ref, ref),
-            random=metrics_for_stop(r_b, j_c80, ref, ref + 1),
-            worst=metrics_for_stop(r_b, j_c80, ref, own_idx),
-        )
-        ax_res["RiskGatedConf_0.80"] = dict(
-            clean=metrics_for_stop(r_b, j_rg80, ref, ref),
-            random=metrics_for_stop(r_b, j_rg80, ref, ref + 1),
-            worst=metrics_for_stop(r_b, j_rg80, ref, own_idx),
+        c80_c, c80_r, c80_w = metrics_for_stop(r_b, j_c80, ref, ref), metrics_for_stop(r_b, j_c80, ref, ref + 1), metrics_for_stop(r_b, j_c80, ref, own_idx)
+        rg80_c, rg80_r, rg80_w = metrics_for_stop(r_b, j_rg80, ref, ref), metrics_for_stop(r_b, j_rg80, ref, ref + 1), metrics_for_stop(r_b, j_rg80, ref, own_idx)
+        ax_res["FixedConf_0.80"] = dict(clean=clean_dict(c80_c), random=clean_dict(c80_r), worst=clean_dict(c80_w))
+        ax_res["RiskGatedConf_0.80"] = dict(clean=clean_dict(rg80_c), random=clean_dict(rg80_r), worst=clean_dict(rg80_w))
+        ax_res["paired_worst"] = dict(
+            Conf80_vs_RiskGated80=pair_rate_diff(c80_w, rg80_w),
+            Conf80_vs_RiskGated80_random=pair_rate_diff(c80_r, rg80_r),
+            Conf_k3_vs_WaitMLP=pair_rate_diff(raw_k3_worst["Confidence"], raw_k3_worst["Wait_MLP"]),
+            Conf_k3_vs_StopEnsTemp3=pair_rate_diff(raw_k3_worst["Confidence"], raw_k3_worst["StopEns_Temp3"]),
+            GRU_k3_vs_StopEnsTemp3=pair_rate_diff(raw_k3_worst["Causal_GRU"], raw_k3_worst["StopEns_Temp3"]),
+            StopEnsTemp3_vs_RiskGentle=pair_rate_diff(raw_k3_worst["StopEns_Temp3"], raw_k3_worst["StopEns_RiskGentle"]),
+            StopEnsTemp3_vs_RiskFusion=pair_rate_diff(raw_k3_worst["StopEns_Temp3"], raw_k3_worst["StopEns_RiskFusion"]),
         )
         out_blind["axes"][ax] = ax_res
         print(
@@ -233,8 +244,10 @@ def main():
             f"| MLP={ax_res['Wait_MLP']['k3']['worst']['early_wrong_rate']*100:.2f}% "
             f"| GRU={ax_res['Causal_GRU']['k3']['worst']['early_wrong_rate']*100:.2f}% "
             f"| StopEns={ax_res['StopEns_Temp3']['k3']['worst']['early_wrong_rate']*100:.2f}% "
+            f"| Gentle={ax_res['StopEns_RiskGentle']['k3']['worst']['early_wrong_rate']*100:.2f}% "
             f"| RiskFus={ax_res['StopEns_RiskFusion']['k3']['worst']['early_wrong_rate']*100:.2f}% (acc={ax_res['StopEns_RiskFusion']['k3']['worst']['acc']*100:.2f}%) "
-            f"|| tau0.80: {ax_res['FixedConf_0.80']['worst']['early_wrong_rate']*100:.2f}% -> RG {ax_res['RiskGatedConf_0.80']['worst']['early_wrong_rate']*100:.2f}%",
+            f"|| tau0.80: {ax_res['FixedConf_0.80']['worst']['early_wrong_rate']*100:.2f}% (acc={ax_res['FixedConf_0.80']['worst']['acc']*100:.2f}%) "
+            f"-> RG {ax_res['RiskGatedConf_0.80']['worst']['early_wrong_rate']*100:.2f}% (acc={ax_res['RiskGatedConf_0.80']['worst']['acc']*100:.2f}%)",
             flush=True,
         )
 

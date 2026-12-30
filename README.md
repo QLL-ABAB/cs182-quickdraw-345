@@ -9,7 +9,8 @@
 |---|---|
 | 只用课程权重，已知画完 | QD48 course · 84.84% |
 | 通用视觉预训练，已知画完 | **QD55 score_mlp · 85.53%** |
-| 纯课程 Pure-8M，温度校准，首次达到 80% | 81.37% · 平均 3.97 笔 |
+| 纯课程 Pure-8M，固定置信度 τ=0.80（原始 / 温度校准 T=0.93） | 81.37% @ 3.97 笔（校准后 80.17% @ 3.76 笔） |
+| 纯课程 Pure-5M / 8M，多架构因果早停融合 `StopEns`（k=3 ≈2.56 笔） | **71.80%**（vs 置信度 +5.1~5.3 pp，0.0 因果泄漏） |
 | 同一 Pure-8M，匹配平均笔数 | 两步 GRU 82.75%，StopEns RNN 82.73% · 约 3.97 笔 |
 
 [完整成绩与证据索引](course345/docs/RESULTS.md) · [最佳配置与测试结果](course345/outputs/qd55/fusion_base/result.json) · [机器可读入口](course345/outputs/qd55/latest.json) · [方法与运行条件](course345/docs/qd55.md)
@@ -19,7 +20,7 @@
 
 > **上海科技大学 CS182 Introduction to Machine Learning (Fall 2026) — Problem #1 组内协作与成果交接仓库**
 >
-> 本仓库汇集了 **345 类官方数据（690,000 张草图，按预训练来源分开评测）** 上的全部实验代码、冻结评测结果、科研图表、交互汇报 HTML、通俗讲稿以及 **10 页 100% 原生可编辑矢量 Pre PPT**，供全组共同完善课堂展示（Presentation）与最终 5 页报告（Report）。
+> 本仓库汇集了 **官方 345 类数据（690,000 张草图，主线全程零外部预训练权重）** 上的全部实验代码、冻结评测结果、科研图表（`fig1–fig8`）、6 页交互汇报 HTML、通俗答辩讲稿以及 **11 页原生可编辑矢量 Pre PPT**，供全组共同完善课堂展示（Presentation）与最终报告（Report）。
 
 ---
 
@@ -27,43 +28,54 @@
 
 | 用途 | 文件路径 | 说明 |
 |---|---|---|
-| **早期时序模型与早停报告（历史版本）** | [`course345/docs/temporal51_report.md`](course345/docs/temporal51_report.md) | 回归纯课程 345 类零外部预训练：**固定置信度主评价标准（含温度校准）**、`128px 3 通道时序笔序 ResNet-18`、`1D-TCN`、`2-Layer LSTM`、`笔画增量 GRU`、`Causal_GRU/LSTM/TCN/Transformer` 真时序停手家族与**早停策略多架构融合（`StopEns`）** |
+| **🔥 主线纠偏与时序早停终版报告（最先读）** | [`course345/docs/temporal51_report.md`](course345/docs/temporal51_report.md) | 100% 回归纯课程 345 类零外部预训练：**固定置信度主评价标准（原始 + Guo 2017 温度校准）**、`128px 3 通道时序笔序 ResNet-18 & ViT-6L`、`1D-TCN (50ep)`、`2-Layer LSTM`、`笔画 Causal-GRU`、**真·因果时序早停家族与多架构早停融合（`StopEns`）**，及盲测**风险门控 `τ=0.80`** |
+| **原题必交图 & 最新主线前沿图（`fig5–fig8`）** | [`fig5`](course345/outputs/temporal51/fig5_class_early_difficulty.png) · [`fig6`](course345/outputs/temporal51/fig6_early_prediction_cases.png) · [`fig7`](course345/outputs/temporal51/fig7_fixed_confidence_pareto.png) · [`fig8`](course345/outputs/temporal51/fig8_stopper_ensemble_and_blind_risk.png) | 345 类早猜难度全景、6 组真实草图逐笔演进案例、固定置信度停笔前沿、早停策略架构谱系与盲测风险门控 |
+| **课堂 Pre 矢量 PPT（可直接编辑）** | [`presentation/CS182-QuickDraw-345-Pre.pptx`](presentation/CS182-QuickDraw-345-Pre.pptx) | **11 页**极简学术风格（已完全对齐纯课程早期识别与因果早停主线，原生 PowerPoint 可编辑图表 + 真实案例图） |
+| **交互式网页汇报 & 通俗自读讲稿** | [`进度汇报.html`](presentation/CS182-QuickDraw-345-进度汇报.html) · [`自读通俗讲稿.md`](presentation/CS182-QuickDraw-345-自读通俗讲稿.md) | 6 页离线单文件交互汇报（含 `完整图 / 固定三笔 / 固定置信度 τ=0.80` 三档切换）+ 大白话答辩高频追问速查 |
 | **双代理零重复协作分工说明** | [`course345/docs/ANTIGRAVITY_CODEX_SYNC.md`](course345/docs/ANTIGRAVITY_CODEX_SYNC.md) | 明确 Antigravity 与 Codex 互不重叠的目录、实验边界与统一固定置信度指标口径 |
-| **原题必交图：345 类早猜难度 & 真实案例** | [`fig5`](course345/outputs/temporal51/fig5_class_early_difficulty.png) · [`fig6`](course345/outputs/temporal51/fig6_early_prediction_cases.png) | Top-15 易/难早猜类别与混淆对 + 6 组真实测试草图逐笔演进（有效早猜 vs 置信度早错/等待救回） |
-| **课堂 Pre 矢量 PPT（可直接编辑）** | [`presentation/CS182-QuickDraw-345-Pre.pptx`](presentation/CS182-QuickDraw-345-Pre.pptx) | **11 页**极简学术风格（100% PowerPoint 原生可编辑矢量，后续随 Wave-2 完训继续刷新） |
-| **双线整合总报告（含 Track B 参照）** | [`course345/docs/unified_report.md`](course345/docs/unified_report.md) | 汇总 `drift32` 与 Codex `Round 30–49`（外部预训练对照/强线性基线/同节奏风险审计/EOF 级联），附冷水四问与十大反例 |
-| **交互式网页汇报 & 通俗自读讲稿** | [`进度汇报.html`](presentation/CS182-QuickDraw-345-进度汇报.html) · [`自读通俗讲稿.md`](presentation/CS182-QuickDraw-345-自读通俗讲稿.md) | 6 页离线单文件交互汇报 + 大白话答辩高频追问速查 |
+| **历史双线整合归档（含 Track B 参照）** | [`course345/docs/unified_report.md`](course345/docs/unified_report.md) | 归档 `drift32` 通用预处理全景与 Codex `Round 30–49`（强线性基线、同节奏风险审计、含 ImageNet 预训练参照与 EOF 条件级联） |
 
 ---
 
-## 1.5 第一轮时序模型实验（`temporal51` · 全部纯课程零外部预训练，103,500 冻结测试集）
+## 1.5 纯课程主线核心突破（`temporal51` 终版 · 全部零外部预训练，103,500 冻结测试集）
 
-- **128px 3 通道时序笔序 `ResNet-18`（累计轮廓 + 相对笔序渐变 + 最新一笔高亮）**：严格单变量相对纯灰度 `r18_combo` 完整图 **`79.66% (+0.53 pp)`**、前 3 笔 **`63.13% (+0.72 pp)`**；在固定置信度 `τ=0.80` 且校准温度完全一致（`T=1.05`）下实现**停笔更早（`3.61` vs `3.65` 笔）+ 成功率更高（`75.84%` vs `75.38%`）**双赢！
-- **补齐纯时序坐标分类家族（24 轮从零）**：**`1D-TCN`（`79.02%` / `k3 62.24%` / `±8 偏滑 49.72%`）**、**`2-Layer Causal-LSTM`（`78.35%` / `k3 61.43%`）**、**`Stroke-Level Causal-GRU`（`77.48%` / `k3 60.78%`）**全部在 `k3` 击败同轮 `2-Layer GRU (60.20%)`；零视觉纯坐标 3M 融合（`Coord + 1D-TCN + Stroke-GRU`）达 **`81.84%`**（`τ=0.80`: `78.74% @ 3.78 笔`，完美校准 `T=1.00`）。
-- **真·时序早停家族 & 早停策略多架构融合（`StopEns`，全部 `0.0` 因果误差）**：`Causal_GRU / Causal_LSTM / Causal_TCN / Causal_Transformer` 4/4 稳超静态 `Wait_MLP` 与 `Mori` 强基线；早停策略融合 `StopEns_RNN / Temp4 / All6` 在 `Pure-8M` 上将 `k=3` 推至 **`71.51%`**（纯课程在线新高），并在对齐 `τ=0.80` 同等平均笔数下比固定置信度净高 **`+1.35 ~ +1.95 pp`**（单模 `76.03% → 77.98%`、Pure-5M `80.97% → 82.41%`、Pure-8M `81.33% → 82.68%`）。
+- **128px 3 通道时序笔序视觉（累计轮廓 + 相对笔序 `j/t` + 最新笔高亮）跨架构双赢**：
+  - **`ResNet-18 Temp-3ch`**：完整图 **`79.66%` (`+0.53 pp`)**、前三笔 **`63.13%` (`+0.72 pp`)**；
+  - **`ViT-6L Temp-3ch`**：完整图 **`78.48%` (`+0.94 pp`)**、前三笔 **`61.71%` (`+1.01 pp`，净多对 1,046 张)**；
+  - 两者在校准温度完全不变（`T=1.05`）下，于 `τ=0.80`（无论校准前后）**同时实现停得更早 + 准度更高**！
+- **纯时序坐标主力与多范式早猜阶梯**：
+  - **`1D-TCN (50ep 从零)`**：`k3 62.94%` / `±8 偏滑 49.97%`，拥有全 15 单模最高的早停且答对率（`ECR = 36.4%`）及校准后最早停笔（`3.67 笔`）；**`2-Layer Causal-LSTM`** `78.35% / k3 61.43%`；**`Stroke Causal-GRU`** `77.48% / k3 60.78%`。
+  - 零视觉纯坐标 **`Pure-Seq 3M`** 达 **`81.94%`**（完美校准 `T=1.00`，`τ=0.80`: `78.79% @ 3.76 笔`）；**`Pure-5M Spatio-Temporal`**（性价比甜点）达 **`83.33%`**；**`Pure-8M Early Master`** 刷出纯课程在线新高 **`83.46%`（Top-5 97.11%）**。
+- **真·因果时序早停家族 & 早停策略多架构融合（`StopEns`，全部 `0.0` 因果误差）**：
+  - `Causal_GRU / Causal_LSTM / Causal_TCN / Causal_Transformer` + `StopEns_RNN / Temp4 / All6` 在**全部 6 个底座上 95% CI 全部严格 > 0 稳超静态 `Wait_MLP`**（`+0.13 ~ +0.23 pp`），相对 `Mori` 强线性基线净高 `+1.81 ~ +2.43 pp`；
+  - 在 `Pure-5M` 与 `Pure-8M` 双双刷出 **`k=3 71.80%`**（vs 置信度 **`+5.09 ~ +5.30 pp`**，均值 2.56 笔省 48% 笔画），对齐 `τ=0.80` 同笔数下净胜固定置信度 **`+1.36 ~ +1.95 pp`**（诚实披露：`StopEns` 相对单最优时序器增幅温和 `+0.02~+0.08 pp`，核心价值在降方差与跨预算稳健）。
+- **Bonus 盲测新突破——风险门控固定置信度 `τ=0.80`（`n=10,350, seed=32901` 零重叠）**：
+  - 将 3 架构风险头（`GRU+TCN+MLP`）接入固定置信度 `Conf − 0.55·P_risk`（同等干净停笔数），三轴随机与最难 **6/6 全部统计显著压低提前误判**（最难 `−0.40 / −0.56 / −0.56 pp`，**74%–98% 真救回**）并同步提准 `+0.57 ~ +0.77 pp`；跨视角 3M + `MultiShift-RiskHead` 将首笔 `±8` 提前误判从 `12.03%` 压半至 **`6.22%`**（83.2% 真救回）。
 
 ---
 
-## 2. 历史实验汇总（含纯课程与通用预训练对照）
+## 2. 核心实验成果总览（103,500 张官方冻结测试集，零外部预训练）
 
-### 2.1 四大模型家族与纯课程升级帕累托前沿
+### 2.1 纯课程 15 单模与多范式融合阶梯（含固定置信度 `τ=0.80` 与温度校准 `T`）
 
-| 梯队 / 家族 | 具体模型 | 关键设置 | 完整图 Top-1 | 最多三笔 Top-1 | 原始冻结文件 |
-|---|---|---|---:|---:|---|
-| 经典手工特征 | `HOG + Ridge` / `52D Geo + LR` | 324D HOG / 52D 几何 | 30.10% / 42.42% | 22.98% / 28.96% | `course345/outputs/results.json` |
-| 32px 卷积基准 | `8-Layer CNN (Gray / Order)` | 32×32，16 轮 | 74.63% / 75.77% | 58.56% / 59.57% | `course345/outputs/results.json` |
-| 顶会结构复现 | `SketchXAI Tiny (Mixed)` / `Sketch-R2CNN` | 笔画级混合前缀 / 可微墨迹 | 75.59% / 75.99% | 60.20% / 60.46% | `course345/outputs/{stroke29,hybrid29}/` |
-| 128px 视觉 & 序列 | `ConvNeXt` / `DenseNet-BC` | 128×128，50 轮 | 76.33% / 78.04% | 59.49% / 60.41% | `course345/outputs/l40s_128_long/` |
-| **通用轨迹预处理 (4/4 收益)** | **`ViT 6-Layer (Combo)`** | 128px 栅格前双机制预处理 | **77.54%** *(+0.24)* | **60.70%** | `course345/outputs/drift32/vit/` |
-| **通用轨迹预处理 (4/4 收益)** | **`2-Layer GRU (Combo)`** | 0.65M，24 轮从零 | **77.71%** *(+0.12)* | 60.38% | `course345/outputs/drift32/gru_scratch/` |
-| **通用轨迹预处理 (4/4 收益)** | **`ResNet-18 (Combo)`** | 128px 栅格前双机制预处理 | **79.14%** *(+0.15)* | 62.41% | `course345/outputs/drift32/vision/` |
-| **单模型冠军 (0.80M)** | **`Coord Transformer (Combo)`** | 50 轮从零完整余弦 | **80.73%** *(+1.31 vs旧50ep)* | **64.26%** | `course345/outputs/drift32/tr50_scratch/` |
-| **纯课程升级 3M 融合** | `tr50 + r18 + vit` (4∶4∶2) | `new_smooth_3m` / `new_combo_3m` | **82.69%** / 82.67% *(Top-5 96.81%)* | **65.98%** / 65.78% | `course345/outputs/drift32/flagship_final/` |
-| **纯课程升级 4M (性价比拐点)** | 上述 3M + `tr50_static3x` (+0.80M) | 仅多 0.80M 参数 | **83.12%** *(Top-5 96.95%)* | **66.36%** | `course345/outputs/drift32/pareto_finale/` |
-| **纯课程 8M 全集成（在线）** | 8 纯课程异构模型（零外部预训练） | 序列+视觉+笔画全融合 | **83.36%** *(Top-5 **97.12%**)* | **66.53%** | `course345/outputs/drift32/pareto_finale/` |
-| **纯课程终图专用（已知画完）** | 课程扩展融合 + 联合微调 (当前+上笔) | 仅限画完，绝不用于早停 | **84.46%** *(87,421张)* | — | `course345/outputs/round30/进度.md` |
-| **含 ImageNet 预训练（25 路在线）** | 25 路重加权 + 多步续看（无外部草图） | Track B 独立对照 | 83.25% | **67.81%** | `course345/outputs/round41/改答案还是改时刻.md` |
-| **含 ImageNet 预训练（终图专用）** | 23 路 (`85.06%`) / 39 目录 `plus` | Track B 仅限画完 | **85.30%** *(Top-5 **97.94%**)* | — | `course345/outputs/round47/请求下一笔而画已结束.md` |
+| 梯队 / 模型 | 完整图 Top-1 | 固定三笔 `k=3` | 原始 `τ=0.80`（准度 @ 笔数） | 校准温度 `T` | 校准 `cal τ=0.80` |
+|---|---:|---:|---:|---:|---:|
+| `HOG + Ridge` / `52D Geo + LR`（经典） | 30.10% / 42.42% | 22.98% / 28.96% | — | — | — |
+| `8-Layer CNN (32px Gray / Order)` | 74.63% / 75.77% | 58.56% / 59.57% | — | — | — |
+| `SketchXAI Tiny (Mixed)` / `Sketch-R2CNN` | 75.59% / 75.99% | 60.20% / 60.46% | 70.94%@3.48 / 73.63%@3.90 | 1.08 / 1.00 | 72.37%@3.68 / 73.63%@3.90 |
+| `ConvNeXt (128px)` / `DenseNet-BC (128px)` | 76.33% / 78.04% | 59.49% / 60.41% | 73.16%@3.83 / 75.24%@3.92 | 1.05 / 1.03 | 74.02%@3.97 / 75.65%@3.99 |
+| `2-Layer GRU (Combo)` / **`Stroke Causal-GRU`** | 77.71% / **77.48%** | 60.38% / **60.78%** | 74.81%@3.92 / 74.13%@3.79 | 1.03 / 1.05 | 75.17%@3.98 / 74.97%@3.92 |
+| **`2-Layer Causal-LSTM (24ep Combo)`** | **78.35%** | **61.43%** | **75.32% @ 3.86 笔** | 1.03 | **75.67% @ 3.92 笔** |
+| `ViT-6L (Gray)` → **`ViT-6L (Temp-3ch)`** | 77.54% → **78.48%** | 60.70% → **61.71%** | 73.99%@3.75 → **74.67%@3.70** | **1.05** | 74.92%@3.89 → **75.65%@3.85** |
+| **`1D-TCN (50ep Combo, 全单模最早对)`** | **79.01%** | **62.94%** | 73.69% @ **3.40 笔** (`ECR 36.4%`) | 1.10 | 75.80% @ **3.67 笔** |
+| `ResNet-18 (Gray)` → **`ResNet-18 (Temp-3ch)`** | 79.14% → **79.66%** | 62.41% → **63.13%** | 75.38%@3.65 → **75.84%@3.61** | **1.05** | 76.31%@3.78 → **76.75%@3.75** |
+| **`Coord Transformer (50ep, 0.80M)`** | **80.73%** | **64.26%** | **76.03% @ 3.50 笔** | 1.08 | **77.46% @ 3.69 笔** |
+| **`Pure-Seq 3M`（零视觉纯坐标）** | **81.94%** *(Top-5 96.68%)* | 65.42% | **78.79% @ 3.76 笔** | **1.00** | **78.79% @ 3.76 笔** |
+| **`Pure-3M Temp3ch`** (`Coord+R18-3ch+ViT-3ch`) | **82.83%** *(Top-5 96.86%)* | 66.07% | 80.19% @ 3.83 笔 | 0.98 | 79.79% @ 3.76 笔 |
+| **`Pure-5M Spatio-Temporal`（性价比甜点）** | **83.33%** *(Top-5 97.08%)* | **66.69%** | **80.97% @ 3.89 笔** (`StopEns k3 71.80%`) | 0.95 | **80.14% @ 3.75 笔** |
+| **`Pure-8M Early Master`（纯课程在线新高）** | **83.46%** *(Top-5 **97.11%**)* | 66.63% | **81.37% @ 3.97 笔** (`StopEns k3 71.80%`) | 0.93 | **80.17% @ 3.76 笔** |
+
+> *独立对照脚注（不混入纯课程在线主表）：纯课程终图专用重排（已知画完）达 `84.46%`；含通用 ImageNet 图像预训练（Track B，零外部草图数据）25 路在线早停 `72.89%` → 流式 EOF 4.4% 级联 `73.99%`，39 目录终图专用 `85.30%`，详见 `course345/docs/unified_report.md`。*
 
 ### 2.2 通用矢量轨迹预处理：全图平滑手抖 × 局部突发偏滑（`drift32`）
 
@@ -94,10 +106,11 @@
 
 ## 3. 核心科研图表预览
 
-- `course345/outputs/drift32/figures/fig1_4arch_universal_preprocessing.png`：4 类异构架构普适预处理收益与跨模态不对称；
-- `course345/outputs/drift32/figures/fig2_static_vs_online_and_pareto.png`：静态扩容倍数、幅值无免费午餐与纯课程帕累托前沿；
-- `course345/outputs/drift32/figures/fig3_blind_bonus2_defense_ladder.png`：零重叠独立盲测集 `k=2/3` 防线与 `MultiShift-RiskHead` 真救回拆分；
-- `course345/outputs/drift32/figures/fig4_unified_codex_drift32_synthesis.png`：双线整合总览（纯课程 vs 预训练分轨、强基线审计、流式 EOF 条件级联）；
+- `course345/outputs/temporal51/fig5_class_early_difficulty.png`：345 类早期可识别性全景（一笔最易 / 最难与混淆对 / 最值得多等）；
+- `course345/outputs/temporal51/fig6_early_prediction_cases.png`：6 组真实测试草图逐笔演进（有效早猜 vs 置信度早错/等待救回）；
+- `course345/outputs/temporal51/fig7_fixed_confidence_pareto.png`：固定置信度停笔前沿（`τ=0.50..0.95`）与 `StopEns_All6` 全线抬升；
+- `course345/outputs/temporal51/fig8_stopper_ensemble_and_blind_risk.png`：早停策略多架构谱系与独立零重叠盲测风险门控 `τ=0.80` 验证；
+- `course345/outputs/drift32/figures/fig1–fig4`：4 架构双机制预处理、静态扩容 vs 在线与跨视角盲测防线；
 - `presentation/figures/`：真实测试草图的全图平滑手抖 & 首笔 ±8 局部扰动肉眼可辨校验图。
 
 ---
