@@ -1,0 +1,100 @@
+{
+  "tr50_scratch/tr_base": {
+    "correct": 83413,
+    "vs": "tr50_scratch/tr_base",
+    "gained": 0,
+    "lost": 0,
+    "delta_pp": 0.0
+  },
+  "tr50_scratch/tr_static3x": {
+    "correct": 83545,
+    "vs": "tr50_scratch/tr_base",
+    "gained": 4289,
+    "lost": 4157,
+    "delta_pp": 0.12753623188405797
+  },
+  "tr50_scratch/tr_online_combo": {
+    "correct": 83558,
+    "vs": "tr50_scratch/tr_base",
+    "gained": 3797,
+    "lost": 3652,
+    "delta_pp": 0.14009661835748793
+  },
+  "vision/r18_base": {
+    "correct": 81747,
+    "vs": "vision/r18_base",
+    "gained": 0,
+    "lost": 0,
+    "delta_pp": 0.0
+  },
+  "vision/r18_smooth": {
+    "correct": 81789,
+    "vs": "vision/r18_base",
+    "gained": 830,
+    "lost": 788,
+    "delta_pp": 0.04057971014492753
+  },
+  "vision/r18_combo": {
+    "correct": 81905,
+    "vs": "vision/r18_base",
+    "gained": 1431,
+    "lost": 1273,
+    "delta_pp": 0.15265700483091788
+  },
+  "vit/vit_base": {
+    "correct": 80002,
+    "vs": "vit/vit_base",
+    "gained": 0,
+    "lost": 0,
+    "delta_pp": 0.0
+  },
+  "vit/vit_combo": {
+    "correct": 80250,
+    "vs": "vit/vit_base",
+    "gained": 1520,
+    "lost": 1272,
+    "delta_pp": 0.2396135265700483
+  },
+  "gru_scratch/gru_base": {
+    "correct": 80303,
+    "vs": "gru_scratch/gru_base",
+    "gained": 0,
+    "lost": 0,
+    "delta_pp": 0.0
+  },
+  "gru_scratch/gru_smooth": {
+    "correct": 80465,
+    "vs": "gru_scratch/gru_base",
+    "gained": 4028,
+    "lost": 3866,
+    "delta_pp": 0.1565217391304348
+  },
+  "gru_scratch/gru_combo": {
+    "correct": 80431,
+    "vs": "gru_scratch/gru_base",
+    "gained": 4724,
+    "lost": 4596,
+    "delta_pp": 0.12367149758454106
+  },
+  "smooth_only": {
+    "correct": 82331,
+    "vs": "smooth_only",
+    "gained": 0,
+    "lost": 0,
+    "delta_pp": 0.0
+  },
+  "smooth_geo": {
+    "correct": 82523,
+    "vs": "smooth_only",
+    "gained": 1644,
+    "lost": 1452,
+    "delta_pp": 0.1855072463768116
+  },
+  "combo": {
+    "correct": 82501,
+    "vs": "smooth_only",
+    "gained": 1798,
+    "lost": 1628,
+    "delta_pp": 0.16425120772946858
+  }
+}

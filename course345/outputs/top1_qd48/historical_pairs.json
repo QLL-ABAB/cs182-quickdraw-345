@@ -1,0 +1,79 @@
+{
+  "transfer_static vs course_static": {
+    "first": 88179,
+    "second": 87778,
+    "gained": 1544,
+    "lost": 1143,
+    "delta_pp": 0.3874396135265701,
+    "ci95_pp": [
+      0.289304131224692,
+      0.4855750958284481
+    ]
+  },
+  "transfer_router vs course_router": {
+    "first": 88212,
+    "second": 87780,
+    "gained": 1535,
+    "lost": 1103,
+    "delta_pp": 0.41739130434782606,
+    "ci95_pp": [
+      0.3201598594464389,
+      0.5146227492492133
+    ]
+  },
+  "transfer_dense vs course_dense": {
+    "first": 88270,
+    "second": 87816,
+    "gained": 1568,
+    "lost": 1114,
+    "delta_pp": 0.43864734299516905,
+    "ci95_pp": [
+      0.34061126951283577,
+      0.5366834164775024
+    ]
+  },
+  "transfer_both vs course_both": {
+    "first": 88253,
+    "second": 87829,
+    "gained": 1547,
+    "lost": 1123,
+    "delta_pp": 0.4096618357487923,
+    "ci95_pp": [
+      0.31184082647237565,
+      0.5074828450252089
+    ]
+  },
+  "plus vs clean_base": {
+    "first": 88283,
+    "second": 88258,
+    "gained": 327,
+    "lost": 302,
+    "delta_pp": 0.024154589371980676,
+    "ci95_pp": [
+      -0.02333966321718328,
+      0.07164884196114463
+    ]
+  },
+  "all vs control": {
+    "first": 88283,
+    "second": 88240,
+    "gained": 521,
+    "lost": 478,
+    "delta_pp": 0.04154589371980676,
+    "ci95_pp": [
+      -0.01830858881792931,
+      0.10140037625754285
+    ]
+  },
+  "clean_base vs reduced_base": {
+    "first": 88258,
+    "second": 88200,
+    "gained": 609,
+    "lost": 551,
+    "delta_pp": 0.056038647342995164,
+    "ci95_pp": [
+      -0.008458533156386791,
+      0.12053582784237711
+    ]
+  }
+}

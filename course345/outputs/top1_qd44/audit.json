@@ -1,0 +1,804 @@
+{
+  "course": {
+    "metrics": {
+      "n": 34500,
+      "views": 35,
+      "mean": 28796,
+      "reference": 29327,
+      "any_top1": 32757,
+      "any_top5": 34248,
+      "valid_candidates": 34028,
+      "missed_but_some_view_right": 3436,
+      "recovered_without_any_top1": 6,
+      "true_at_rank": [
+        29327,
+        3046,
+        864,
+        345,
+        181
+      ],
+      "median_corr": 0.5909882761317796
+    },
+    "views": [
+      {
+        "name": "runs/aug29/geometry",
+        "correct": 27398,
+        "only_correct": 0,
+        "rescues": 745,
+        "mean_marginal": -2,
+        "nearest": "runs/drift32/smooth_geo",
+        "corr": 0.9840331665896318
+      },
+      {
+        "name": "long50/runs/resnet18",
+        "correct": 27165,
+        "only_correct": 7,
+        "rescues": 778,
+        "mean_marginal": 7,
+        "nearest": "runs/drift32/vision/r18_base",
+        "corr": 0.896083877969771
+      },
+      {
+        "name": "long50/runs/vit",
+        "correct": 26603,
+        "only_correct": 6,
+        "rescues": 763,
+        "mean_marginal": 16,
+        "nearest": "runs/drift32/vit/vit_base",
+        "corr": 0.8991517586501149
+      },
+      {
+        "name": "long50/runs/densenet",
+        "correct": 26730,
+        "only_correct": 21,
+        "rescues": 813,
+        "mean_marginal": 11,
+        "nearest": "long50/runs/resnet18",
+        "corr": 0.71856453077321
+      },
+      {
+        "name": "long50/runs/gru",
+        "correct": 26674,
+        "only_correct": 20,
+        "rescues": 807,
+        "mean_marginal": 12,
+        "nearest": "runs/drift32/gru_scratch/gru_smooth",
+        "corr": 0.7380393084044886
+      },
+      {
+        "name": "long50/runs/convnext",
+        "correct": 26306,
+        "only_correct": 32,
+        "rescues": 795,
+        "mean_marginal": 9,
+        "nearest": "long50/runs/vit",
+        "corr": 0.6590997964647837
+      },
+      {
+        "name": "runs/stroke29/mixed",
+        "correct": 26022,
+        "only_correct": 59,
+        "rescues": 807,
+        "mean_marginal": 44,
+        "nearest": "runs/stroke29/tiny",
+        "corr": 0.5965874332731704
+      },
+      {
+        "name": "runs/mirror30/transformer",
+        "correct": 26676,
+        "only_correct": 20,
+        "rescues": 771,
+        "mean_marginal": 8,
+        "nearest": "runs/aug29/ink",
+        "corr": 0.7321966240089121
+      },
+      {
+        "name": "runs/mirror30/gru",
+        "correct": 25213,
+        "only_correct": 46,
+        "rescues": 811,
+        "mean_marginal": 8,
+        "nearest": "long50/runs/gru",
+        "corr": 0.6718335928598634
+      },
+      {
+        "name": "runs/mirror30/resnet18",
+        "correct": 26428,
+        "only_correct": 28,
+        "rescues": 773,
+        "mean_marginal": 10,
+        "nearest": "long50/runs/resnet18",
+        "corr": 0.7242039795501467
+      },
+      {
+        "name": "runs/mirror30/vit",
+        "correct": 26187,
+        "only_correct": 27,
+        "rescues": 780,
+        "mean_marginal": 11,
+        "nearest": "long50/runs/vit",
+        "corr": 0.8039079795998988
+      },
+      {
+        "name": "runs/neighbors30",
+        "correct": 27587,
+        "only_correct": 82,
+        "rescues": 845,
+        "mean_marginal": 56,
+        "nearest": "runs/joint30/logits",
+        "corr": 0.6543947404117393
+      },
+      {
+        "name": "runs/phase30/e58",
+        "correct": 27586,
+        "only_correct": 20,
+        "rescues": 731,
+        "mean_marginal": 16,
+        "nearest": "runs/phase30/e66",
+        "corr": 0.8387114726221271
+      },
+      {
+        "name": "runs/phase30/e66",
+        "correct": 27433,
+        "only_correct": 0,
+        "rescues": 728,
+        "mean_marginal": -4,
+        "nearest": "runs/aug29/geometry",
+        "corr": 0.9327720595317391
+      },
+      {
+        "name": "runs/kd30/student",
+        "correct": 27179,
+        "only_correct": 1,
+        "rescues": 745,
+        "mean_marginal": -11,
+        "nearest": "runs/aug29/base",
+        "corr": 0.9347020865867092
+      },
+      {
+        "name": "runs/joint30/learned",
+        "correct": 28261,
+        "only_correct": 3,
+        "rescues": 662,
+        "mean_marginal": 20,
+        "nearest": "runs/joint30/e2e",
+        "corr": 0.9095795376236732
+      },
+      {
+        "name": "runs/joint30/logits",
+        "correct": 28324,
+        "only_correct": 1,
+        "rescues": 663,
+        "mean_marginal": 2,
+        "nearest": "runs/joint30/learned",
+        "corr": 0.8944309487803922
+      },
+      {
+        "name": "runs/joint30/e2e",
+        "correct": 28265,
+        "only_correct": 2,
+        "rescues": 660,
+        "mean_marginal": 14,
+        "nearest": "runs/joint30/learned",
+        "corr": 0.9095795376236733
+      },
+      {
+        "name": "runs/drift32/tr50_scratch/tr_base",
+        "correct": 27810,
+        "only_correct": 12,
+        "rescues": 742,
+        "mean_marginal": 6,
+        "nearest": "runs/drift32/tr50_scratch/tr_online_combo",
+        "corr": 0.7642989542060731
+      },
+      {
+        "name": "runs/drift32/tr50_scratch/tr_static3x",
+        "correct": 27830,
+        "only_correct": 21,
+        "rescues": 679,
+        "mean_marginal": 24,
+        "nearest": "runs/drift32/tr50_scratch/tr_base",
+        "corr": 0.7376836682512057
+      },
+      {
+        "name": "runs/drift32/tr50_scratch/tr_online_combo",
+        "correct": 27763,
+        "only_correct": 14,
+        "rescues": 734,
+        "mean_marginal": 13,
+        "nearest": "runs/drift32/tr50_scratch/tr_base",
+        "corr": 0.7642989542060731
+      },
+      {
+        "name": "runs/drift32/vision/r18_base",
+        "correct": 27154,
+        "only_correct": 6,
+        "rescues": 746,
+        "mean_marginal": 19,
+        "nearest": "runs/drift32/vision/r18_smooth",
+        "corr": 0.9491400064308378
+      },
+      {
+        "name": "runs/drift32/vision/r18_smooth",
+        "correct": 27195,
+        "only_correct": 1,
+        "rescues": 744,
+        "mean_marginal": 15,
+        "nearest": "runs/drift32/vision/r18_base",
+        "corr": 0.9491400064308377
+      },
+      {
+        "name": "runs/drift32/vision/r18_combo",
+        "correct": 27205,
+        "only_correct": 1,
+        "rescues": 753,
+        "mean_marginal": 16,
+        "nearest": "runs/drift32/vision/r18_smooth",
+        "corr": 0.9306737080411774
+      },
+      {
+        "name": "runs/drift32/vit/vit_base",
+        "correct": 26520,
+        "only_correct": 8,
+        "rescues": 777,
+        "mean_marginal": 16,
+        "nearest": "runs/drift32/vit/vit_combo",
+        "corr": 0.92543518743417
+      },
+      {
+        "name": "runs/drift32/vit/vit_combo",
+        "correct": 26625,
+        "only_correct": 8,
+        "rescues": 794,
+        "mean_marginal": 21,
+        "nearest": "runs/drift32/vit/vit_base",
+        "corr": 0.92543518743417
+      },
+      {
+        "name": "runs/drift32/gru_scratch/gru_base",
+        "correct": 26747,
+        "only_correct": 27,
+        "rescues": 792,
+        "mean_marginal": 12,
+        "nearest": "runs/drift32/gru_scratch/gru_smooth",
+        "corr": 0.7773362536616495
+      },
+      {
+        "name": "runs/drift32/gru_scratch/gru_smooth",
+        "correct": 26753,
+        "only_correct": 20,
+        "rescues": 810,
+        "mean_marginal": 11,
+        "nearest": "runs/drift32/gru_scratch/gru_base",
+        "corr": 0.7773362536616495
+      },
+      {
+        "name": "runs/drift32/gru_scratch/gru_combo",
+        "correct": 26798,
+        "only_correct": 16,
+        "rescues": 803,
+        "mean_marginal": 4,
+        "nearest": "runs/drift32/gru_scratch/gru_smooth",
+        "corr": 0.746544476486505
+      },
+      {
+        "name": "runs/drift32/smooth_geo",
+        "correct": 27410,
+        "only_correct": 0,
+        "rescues": 746,
+        "mean_marginal": -5,
+        "nearest": "runs/aug29/geometry",
+        "corr": 0.9840331665896318
+      },
+      {
+        "name": "runs/drift32/combo",
+        "correct": 27405,
+        "only_correct": 1,
+        "rescues": 741,
+        "mean_marginal": -5,
+        "nearest": "runs/aug29/ink",
+        "corr": 0.9719773781264119
+      },
+      {
+        "name": "runs/aug29/base",
+        "correct": 27242,
+        "only_correct": 0,
+        "rescues": 716,
+        "mean_marginal": -1,
+        "nearest": "runs/kd30/student",
+        "corr": 0.9347020865867092
+      },
+      {
+        "name": "runs/aug29/ink",
+        "correct": 27397,
+        "only_correct": 0,
+        "rescues": 757,
+        "mean_marginal": -6,
+        "nearest": "runs/drift32/combo",
+        "corr": 0.9719773781264119
+      },
+      {
+        "name": "runs/hybrid29",
+        "correct": 26031,
+        "only_correct": 54,
+        "rescues": 820,
+        "mean_marginal": 24,
+        "nearest": "long50/runs/convnext",
+        "corr": 0.5997496262619461
+      },
+      {
+        "name": "runs/stroke29/tiny",
+        "correct": 25600,
+        "only_correct": 105,
+        "rescues": 829,
+        "mean_marginal": 59,
+        "nearest": "runs/stroke29/mixed",
+        "corr": 0.5965874332731705
+      }
+    ]
+  },
+  "transfer": {
+    "metrics": {
+      "n": 34500,
+      "views": 49,
+      "mean": 28929,
+      "reference": 29476,
+      "any_top1": 33009,
+      "any_top5": 34298,
+      "valid_candidates": 34028,
+      "missed_but_some_view_right": 3552,
+      "recovered_without_any_top1": 19,
+      "true_at_rank": [
+        29476,
+        2960,
+        812,
+        342,
+        151
+      ],
+      "median_corr": 0.5790863959381197
+    },
+    "views": [
+      {
+        "name": "runs/aug29/geometry",
+        "correct": 27398,
+        "only_correct": 0,
+        "rescues": 732,
+        "mean_marginal": 3,
+        "nearest": "runs/drift32/smooth_geo",
+        "corr": 0.9840331665896318
+      },
+      {
+        "name": "long50/runs/resnet18",
+        "correct": 27165,
+        "only_correct": 7,
+        "rescues": 764,
+        "mean_marginal": -7,
+        "nearest": "runs/drift32/vision/r18_base",
+        "corr": 0.896083877969771
+      },
+      {
+        "name": "long50/runs/vit",
+        "correct": 26603,
+        "only_correct": 1,
+        "rescues": 739,
+        "mean_marginal": -1,
+        "nearest": "runs/drift32/vit/vit_base",
+        "corr": 0.8991517586501149
+      },
+      {
+        "name": "long50/runs/densenet",
+        "correct": 26730,
+        "only_correct": 15,
+        "rescues": 810,
+        "mean_marginal": -2,
+        "nearest": "long50/runs/resnet18",
+        "corr": 0.71856453077321
+      },
+      {
+        "name": "long50/runs/gru",
+        "correct": 26674,
+        "only_correct": 14,
+        "rescues": 824,
+        "mean_marginal": 5,
+        "nearest": "runs/drift32/gru_scratch/gru_smooth",
+        "corr": 0.7380393084044886
+      },
+      {
+        "name": "long50/runs/convnext",
+        "correct": 26306,
+        "only_correct": 14,
+        "rescues": 812,
+        "mean_marginal": -10,
+        "nearest": "runs/imagevit30",
+        "corr": 0.6655016782499965
+      },
+      {
+        "name": "runs/stroke29/mixed",
+        "correct": 26022,
+        "only_correct": 30,
+        "rescues": 810,
+        "mean_marginal": 4,
+        "nearest": "runs/sx30/matched",
+        "corr": 0.630663085922399
+      },
+      {
+        "name": "runs/mirror30/transformer",
+        "correct": 26676,
+        "only_correct": 18,
+        "rescues": 781,
+        "mean_marginal": -3,
+        "nearest": "runs/aug29/ink",
+        "corr": 0.7321966240089124
+      },
+      {
+        "name": "runs/mirror30/gru",
+        "correct": 25213,
+        "only_correct": 35,
+        "rescues": 806,
+        "mean_marginal": -12,
+        "nearest": "long50/runs/gru",
+        "corr": 0.6718335928598634
+      },
+      {
+        "name": "runs/mirror30/resnet18",
+        "correct": 26428,
+        "only_correct": 16,
+        "rescues": 782,
+        "mean_marginal": -5,
+        "nearest": "long50/runs/resnet18",
+        "corr": 0.7242039795501467
+      },
+      {
+        "name": "runs/mirror30/vit",
+        "correct": 26187,
+        "only_correct": 15,
+        "rescues": 758,
+        "mean_marginal": -8,
+        "nearest": "long50/runs/vit",
+        "corr": 0.8039079795998988
+      },
+      {
+        "name": "runs/neighbors30",
+        "correct": 27587,
+        "only_correct": 53,
+        "rescues": 801,
+        "mean_marginal": 39,
+        "nearest": "runs/joint30/logits",
+        "corr": 0.6543947404117393
+      },
+      {
+        "name": "runs/phase30/e58",
+        "correct": 27586,
+        "only_correct": 17,
+        "rescues": 694,
+        "mean_marginal": 12,
+        "nearest": "runs/phase30/e66",
+        "corr": 0.8387114726221271
+      },
+      {
+        "name": "runs/phase30/e66",
+        "correct": 27433,
+        "only_correct": 0,
+        "rescues": 727,
+        "mean_marginal": 0,
+        "nearest": "runs/aug29/geometry",
+        "corr": 0.9327720595317391
+      },
+      {
+        "name": "runs/kd30/student",
+        "correct": 27179,
+        "only_correct": 1,
+        "rescues": 747,
+        "mean_marginal": -2,
+        "nearest": "runs/aug29/base",
+        "corr": 0.9347020865867092
+      },
+      {
+        "name": "runs/joint30/learned",
+        "correct": 28261,
+        "only_correct": 0,
+        "rescues": 672,
+        "mean_marginal": 11,
+        "nearest": "runs/joint30/e2e",
+        "corr": 0.9095795376236732
+      },
+      {
+        "name": "runs/joint30/logits",
+        "correct": 28324,
+        "only_correct": 1,
+        "rescues": 684,
+        "mean_marginal": 7,
+        "nearest": "runs/joint30/learned",
+        "corr": 0.8944309487803922
+      },
+      {
+        "name": "runs/joint30/e2e",
+        "correct": 28265,
+        "only_correct": 1,
+        "rescues": 672,
+        "mean_marginal": 13,
+        "nearest": "runs/joint30/learned",
+        "corr": 0.9095795376236733
+      },
+      {
+        "name": "runs/drift32/tr50_scratch/tr_base",
+        "correct": 27810,
+        "only_correct": 6,
+        "rescues": 836,
+        "mean_marginal": 7,
+        "nearest": "runs/drift32/tr50_scratch/tr_online_combo",
+        "corr": 0.7642989542060731
+      },
+      {
+        "name": "runs/drift32/tr50_scratch/tr_static3x",
+        "correct": 27830,
+        "only_correct": 13,
+        "rescues": 799,
+        "mean_marginal": 16,
+        "nearest": "runs/drift32/tr50_scratch/tr_base",
+        "corr": 0.7376836682512057
+      },
+      {
+        "name": "runs/drift32/tr50_scratch/tr_online_combo",
+        "correct": 27763,
+        "only_correct": 7,
+        "rescues": 798,
+        "mean_marginal": -4,
+        "nearest": "runs/drift32/tr50_scratch/tr_base",
+        "corr": 0.7642989542060731
+      },
+      {
+        "name": "runs/drift32/vision/r18_base",
+        "correct": 27154,
+        "only_correct": 2,
+        "rescues": 765,
+        "mean_marginal": -4,
+        "nearest": "runs/drift32/vision/r18_smooth",
+        "corr": 0.9491400064308378
+      },
+      {
+        "name": "runs/drift32/vision/r18_smooth",
+        "correct": 27195,
+        "only_correct": 0,
+        "rescues": 761,
+        "mean_marginal": -3,
+        "nearest": "runs/drift32/vision/r18_base",
+        "corr": 0.9491400064308377
+      },
+      {
+        "name": "runs/drift32/vision/r18_combo",
+        "correct": 27205,
+        "only_correct": 1,
+        "rescues": 766,
+        "mean_marginal": -3,
+        "nearest": "runs/drift32/vision/r18_smooth",
+        "corr": 0.9306737080411774
+      },
+      {
+        "name": "runs/drift32/vit/vit_base",
+        "correct": 26520,
+        "only_correct": 7,
+        "rescues": 780,
+        "mean_marginal": -5,
+        "nearest": "runs/drift32/vit/vit_combo",
+        "corr": 0.92543518743417
+      },
+      {
+        "name": "runs/drift32/vit/vit_combo",
+        "correct": 26625,
+        "only_correct": 5,
+        "rescues": 775,
+        "mean_marginal": -8,
+        "nearest": "runs/drift32/vit/vit_base",
+        "corr": 0.92543518743417
+      },
+      {
+        "name": "runs/drift32/gru_scratch/gru_base",
+        "correct": 26747,
+        "only_correct": 21,
+        "rescues": 843,
+        "mean_marginal": 8,
+        "nearest": "runs/drift32/gru_scratch/gru_smooth",
+        "corr": 0.7773362536616495
+      },
+      {
+        "name": "runs/drift32/gru_scratch/gru_smooth",
+        "correct": 26753,
+        "only_correct": 14,
+        "rescues": 841,
+        "mean_marginal": 6,
+        "nearest": "runs/drift32/gru_scratch/gru_base",
+        "corr": 0.7773362536616495
+      },
+      {
+        "name": "runs/drift32/gru_scratch/gru_combo",
+        "correct": 26798,
+        "only_correct": 11,
+        "rescues": 810,
+        "mean_marginal": -1,
+        "nearest": "runs/drift32/gru_scratch/gru_smooth",
+        "corr": 0.746544476486505
+      },
+      {
+        "name": "runs/drift32/smooth_geo",
+        "correct": 27410,
+        "only_correct": 0,
+        "rescues": 736,
+        "mean_marginal": -1,
+        "nearest": "runs/aug29/geometry",
+        "corr": 0.9840331665896318
+      },
+      {
+        "name": "runs/drift32/combo",
+        "correct": 27405,
+        "only_correct": 1,
+        "rescues": 724,
+        "mean_marginal": 3,
+        "nearest": "runs/aug29/ink",
+        "corr": 0.9719773781264119
+      },
+      {
+        "name": "runs/aug29/base",
+        "correct": 27242,
+        "only_correct": 0,
+        "rescues": 725,
+        "mean_marginal": 0,
+        "nearest": "runs/kd30/student",
+        "corr": 0.9347020865867092
+      },
+      {
+        "name": "runs/aug29/ink",
+        "correct": 27397,
+        "only_correct": 0,
+        "rescues": 733,
+        "mean_marginal": 0,
+        "nearest": "runs/drift32/combo",
+        "corr": 0.9719773781264119
+      },
+      {
+        "name": "runs/hybrid29",
+        "correct": 26031,
+        "only_correct": 33,
+        "rescues": 826,
+        "mean_marginal": 6,
+        "nearest": "long50/runs/convnext",
+        "corr": 0.5997496262619427
+      },
+      {
+        "name": "runs/stroke29/tiny",
+        "correct": 25600,
+        "only_correct": 60,
+        "rescues": 863,
+        "mean_marginal": 14,
+        "nearest": "runs/stroke29/mixed",
+        "corr": 0.5965874332731704
+      },
+      {
+        "name": "runs/sx30/base",
+        "correct": 26406,
+        "only_correct": 35,
+        "rescues": 834,
+        "mean_marginal": 1,
+        "nearest": "runs/stroke29/mixed",
+        "corr": 0.6228074844035041
+      },
+      {
+        "name": "runs/sx30/tiny",
+        "correct": 25663,
+        "only_correct": 29,
+        "rescues": 864,
+        "mean_marginal": 11,
+        "nearest": "runs/sx30/matched",
+        "corr": 0.6275690406421637
+      },
+      {
+        "name": "runs/sx30/matched",
+        "correct": 25951,
+        "only_correct": 34,
+        "rescues": 808,
+        "mean_marginal": -1,
+        "nearest": "runs/stroke29/mixed",
+        "corr": 0.630663085922399
+      },
+      {
+        "name": "runs/imagevit30",
+        "correct": 27240,
+        "only_correct": 20,
+        "rescues": 765,
+        "mean_marginal": -2,
+        "nearest": "runs/joint30/logits",
+        "corr": 0.6719040835322734
+      },
+      {
+        "name": "runs/transfer30",
+        "correct": 27703,
+        "only_correct": 5,
+        "rescues": 721,
+        "mean_marginal": -21,
+        "nearest": "runs/ink32/gray",
+        "corr": 0.8641258793363099
+      },
+      {
+        "name": "runs/ink32/previous",
+        "correct": 27694,
+        "only_correct": 1,
+        "rescues": 730,
+        "mean_marginal": -14,
+        "nearest": "runs/ink32/gray",
+        "corr": 0.9140683845949603
+      },
+      {
+        "name": "runs/ink32/latest",
+        "correct": 27782,
+        "only_correct": 1,
+        "rescues": 758,
+        "mean_marginal": -5,
+        "nearest": "runs/ink32/previous",
+        "corr": 0.9076943728164806
+      },
+      {
+        "name": "runs/ink32/gray",
+        "correct": 27693,
+        "only_correct": 2,
+        "rescues": 758,
+        "mean_marginal": -11,
+        "nearest": "runs/ink32/previous",
+        "corr": 0.9140683845949603
+      },
+      {
+        "name": "runs/progress36/ce",
+        "correct": 27557,
+        "only_correct": 2,
+        "rescues": 789,
+        "mean_marginal": -13,
+        "nearest": "runs/progress36/capped",
+        "corr": 0.9320126613624463
+      },
+      {
+        "name": "runs/progress36/capped",
+        "correct": 27559,
+        "only_correct": 0,
+        "rescues": 789,
+        "mean_marginal": -15,
+        "nearest": "runs/progress36/ce",
+        "corr": 0.9320126613624463
+      },
+      {
+        "name": "runs/progress36/monotone",
+        "correct": 27648,
+        "only_correct": 4,
+        "rescues": 784,
+        "mean_marginal": -16,
+        "nearest": "runs/protect41/correct",
+        "corr": 0.931412873434092
+      },
+      {
+        "name": "runs/protect41/correct",
+        "correct": 27630,
+        "only_correct": 0,
+        "rescues": 766,
+        "mean_marginal": -18,
+        "nearest": "runs/protect41/rivals",
+        "corr": 0.932133924582063
+      },
+      {
+        "name": "runs/protect41/wrong",
+        "correct": 27562,
+        "only_correct": 0,
+        "rescues": 794,
+        "mean_marginal": -8,
+        "nearest": "runs/progress36/ce",
+        "corr": 0.930468631078544
+      },
+      {
+        "name": "runs/protect41/rivals",
+        "correct": 27625,
+        "only_correct": 2,
+        "rescues": 763,
+        "mean_marginal": -20,
+        "nearest": "runs/protect41/correct",
+        "corr": 0.9321339245820629
+      }
+    ]
+  }
+}

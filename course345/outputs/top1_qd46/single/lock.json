@@ -1,0 +1,23 @@
+{
+  "source": "79ae8d0fc840bdfd86205ce9deb5b704e073bb6662c96964cab3966c1e42f8e1",
+  "script": "74f649f6b1da283b8bcd377e49fd24e92b9663aa1459a4b28033dd866e2abfbe",
+  "orders": {
+    "continue": [
+      "0fb3b1982d4cee5a0f15cf2dfad2623418d0bb1ebf625102b82d389ee1b4c959",
+      "1540bf6891cd8d009952c7dc5d899220479354d834d20b2bacc77c2df60adb0d"
+    ],
+    "stroke": [
+      "0fb3b1982d4cee5a0f15cf2dfad2623418d0bb1ebf625102b82d389ee1b4c959",
+      "1540bf6891cd8d009952c7dc5d899220479354d834d20b2bacc77c2df60adb0d"
+    ]
+  },
+  "weights": {
+    "continue": "4bb88f9b25c37b03614058a2ea3010157763a527850bedb992070658499531a5",
+    "stroke": "817a50537378e10b2b46c3fba05e8df9f7d93eb3bf7a62916debcac308861abc"
+  },
+  "params": {
+    "continue": 797273,
+    "stroke": 890621
+  },
+  "choice": "stroke"
+}

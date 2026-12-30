@@ -1,0 +1,47 @@
+{
+  "sources": {
+    "transformer": "79ae8d0fc840bdfd86205ce9deb5b704e073bb6662c96964cab3966c1e42f8e1",
+    "resnet18": "ccfbe08317b41b4acd48be4f352b2219405eaded27ca138932b1c89368bc3f0a",
+    "vit": "5c1eda4e87fb8b28799621afa88aef2582775d9bc887c1e73b01e9b5ba884422"
+  },
+  "scripts": {
+    "qd46_cache.py": "c8ab68d9e21ab30ce234ddec9d961825f2ce73e54d01114a557a8739f972a6de",
+    "qd46_head.py": "3fd099a4f06297749a0db9010fca8eb4230caa3d1b645e06d5f58d031a4412c5",
+    "qd46_fit.py": "e329becdd52e24180cbb2c440f706f8ef51ce8451ec6990479b955ba0151731c"
+  },
+  "seeds": [
+    4601,
+    4602,
+    4603
+  ],
+  "batch": 4096,
+  "epochs": 5,
+  "candidates": 16,
+  "primary": "full_top1",
+  "secondary": "k3_top1",
+  "choice": {
+    "trv": "both",
+    "coord": "coord_both"
+  },
+  "weights": {
+    "coord_now_4603.pt": "5ee09123b1ac7015a6c19572c509cbcb59065ae067571a27d354ff46bd274bff",
+    "history_4601.pt": "78e07a97e9aca20e9476374818a08be3d84e89337e50958e85317af5dee2c719",
+    "coord_both_4603.pt": "0d4cd78ea7b07d5819eed6fe2c9aea7a51dafcabbd094251cbb5347761be174e",
+    "coord_now_4602.pt": "a819ea3ded71ad85eacdc4599ee213c8f3294df3d77abda03a68e33b870146df",
+    "both_4602.pt": "1fa86d82b8b990e5182eb53cdba9bf613ebdee02b430f09f1b534afae8b30427",
+    "now_4603.pt": "329cd2362bb18cf4a66131c8b943d01ac812eaf69cd1cd56c96b4269b69b295e",
+    "now_4602.pt": "87aae9f35f716b01f5e87d8e92d27a54ed1946e8d96576df6d4981f527223be1",
+    "coord_now_4601.pt": "dd13bb8a341ab538452e7cecb5c18d15249bdc77ab51113f9a3c464f91cf7bef",
+    "count_4602.pt": "3d9cafad9bd6ee7aa08289bf3cf7935864f0358c6df93ce959c53c39d49dd8bb",
+    "both_4601.pt": "e115c9694bcd16f3f5c67aeefb7f232a7a1e5b2815228fc1079da16904db6925",
+    "coord_both_4602.pt": "15d7b372ce6efa02de46b87e259dea446ba426409ce4896a55f581fefec63659",
+    "count_4601.pt": "bdc59fd62bcb176453d374cbee90922d33ecdbb5ab02391a8a60274ed5ab3d6b",
+    "coord_both_4601.pt": "df919e8069a8cfe2519810f79d2d542ac878ad61dd49a0027706d5dec4794016",
+    "now_4601.pt": "790f7c8721faaf637411bfb8c30664ac1d972b7a25b2bb290474016813e44513",
+    "both_4603.pt": "b75f83a0ae6bfb60a4672995b5295f096c9d1ef8f8c7443446e2bd2563b82db3",
+    "history_4602.pt": "1d029d40a618e2375d6cc34a5689b1b572de3360753279a39460ec0d6695cbdd",
+    "count_4603.pt": "536d0f541059e91c4c96e9461bf5d9da9587754dc1b52bf2766349eb7390a95b",
+    "history_4603.pt": "7c1f4e4e01ddb60b416dc32aee50f2ff8fd937ed63925dbac67f4c5950faf289"
+  },
+  "train_n": 483000
+}

@@ -1,0 +1,28 @@
+{
+  "selected": "all_avg",
+  "hold_counts": {
+    "temporal": 29287,
+    "set": 29297,
+    "geometry": 29306,
+    "set_avg": 29315,
+    "all_avg": 29317,
+    "with_geometry": 29302
+  },
+  "hold": 34500,
+  "script": "ba46b8967e07f19cbab75811e0c76498ce14c263fdb31f93bf5c2197a0af05cd",
+  "seeds": [
+    120,
+    231,
+    342
+  ],
+  "sha": {
+    "set42_set_120.pt": "c4cf4683e4b448d7d2ff09005f78412ded749a0cfaa4fc988bb9039a5ce92926",
+    "set42_geometry_342.pt": "6fac5f39b8f0df5b7e38cc9a36cfdec217b1dcb4c5050bf107fed54602517244",
+    "set42_geometry_231.pt": "3188ad617ef61b11c6308fbd6f72ce0c4bd656b4c5f0490b0cad6ff131782c2b",
+    "set42_set_342.pt": "617504a9d82cb8dee029adf711bf6cb56d5739a1bdda12bc963a58079736aaf4",
+    "set42_geometry_120.pt": "969c64e043185f3e59a899261fd7b7ca0867a8f83d9d3db742b4a93671002972",
+    "set42_set_231.pt": "8e1ec574058f5c1324559abb15408b5fa4757615beb2e24a18d529e29fa45fe9",
+    "geometry.npz": "928a3f0cbd8436c6a76f8807c1d545e7618173525bd6e5583795b7fc8cf6e32a",
+    "frozen.json": "1c5c1e88b31c9df4de9816c5b51d433c4868a8574cb2003c66e5441e6c4c4a57"
+  }
+}
