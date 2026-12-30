@@ -1,0 +1,10 @@
+{
+  "base": "0e6d8527aecb48016c2d92e7cec7ed1a580312c4125babb9c6622845c8bda05e",
+  "script": "c0fbfbc05553b8c2bfccfce80f94fc16220f1a949799b2a7ac9f45ead13fbd9a",
+  "weights": {
+    "reduced_all_4401.pt": "6e51760fcb4c005d9cc4429239ba129fd54bd52bf4775989bfefc774554fe2ca",
+    "reduced_all_4402.pt": "3b8d6c1a5260137f8491b152f522a839d0e23d7f74ce3922ab6a5c5a2cd36194",
+    "reduced_all_4403.pt": "f96a19ad8f24f0c8ef8d1bd4faa459fc6ce82919be4d810cf181b89260fe3d1d"
+  },
+  "formula": "0.5 reduced_base + 0.5 reduced_all"
+}

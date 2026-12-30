@@ -1,0 +1,9 @@
+{
+  "source": "runs/top1_qd47/rotation_test.npz",
+  "crosscheck": "dense_test.npz current coordinate logits",
+  "n": 103500,
+  "top1": 84353,
+  "top5": 100342,
+  "tied_top1": 575,
+  "top1_mismatches_vs_dense": 0
+}

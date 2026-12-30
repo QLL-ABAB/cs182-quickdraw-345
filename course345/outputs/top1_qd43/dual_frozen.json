@@ -1,0 +1,15 @@
+{
+  "val": {
+    "mean": 86469,
+    "current": 86505,
+    "temporal": 86669
+  },
+  "selected": "temporal",
+  "source": "ae76510c0998b1b78e6d9d4be3acfa7a7e7daae122c37115d8e34f99fab2764b",
+  "image": "bf31f9a27ef560e0c849d562ff03a4146cf9e1d52a8f9b2d48731cdae176f293",
+  "point": "5e982bc1d21829b29cf77e33b45d8f4693f48a2fb59c229d2ed7dca8b3b4a3cf",
+  "weights": {
+    "current": "b66c7b8ec234fb76185cf2543cb64427cf598681189f3f7740384aee54e1ecc7",
+    "temporal": "7e6af0ab4646c646f9e2f6b667deae27161a4d479c011ec987fccb3faa0f939e"
+  }
+}

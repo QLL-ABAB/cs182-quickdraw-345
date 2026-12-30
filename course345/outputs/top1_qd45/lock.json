@@ -1,0 +1,57 @@
+{
+  "variants": [
+    "base",
+    "full",
+    "flip",
+    "combo",
+    "both"
+  ],
+  "seeds": [
+    4501,
+    4502,
+    4503
+  ],
+  "fit": 68038,
+  "selector_n": 34500,
+  "single": "rotation",
+  "selected": {
+    "arm": "base",
+    "alpha": 0.0,
+    "correct": 29504
+  },
+  "sha": {
+    "qd45_rank.py": "973003d92802dbbdbb531a8666fe24bfe39908d1402fab6555d96d7620d442cc",
+    "qd45_train.py": "989f03023b571fd44bf0e71967c9dc58333ab972771e1d5b77843195bbd40001",
+    "qd45_views.py": "298b8d6ad782d171088e0fb6fae2c9633ea00c59badd40d15ce23153cc7c2a29",
+    "rank_full_4503.pt": "be1d317171ac72cbe5e7e394d39e4910a925be117091f2b0dcf84ac59fc0a354",
+    "style.pt": "9970c061c6bc55fe7d2109d76e661f40fa6bf69e5ac5773f2fa60521ce06bc13",
+    "rank_flip_4501.pt": "771bcc3ae7c8c62be235392f5bcb076e09c6a79131d76123310ca2fe6aea5da3",
+    "rank_base_4503.pt": "7c9f3d4f8dc213f74804502a1bb62f2f044786959a4c68dca2cb73fa5f33b429",
+    "rank_combo_4502.pt": "4b501f6364c4c353a5fdb4a068ce7c7186fc2cc22f65556515e957d3a1aa7fc0",
+    "rank_base_4501.pt": "f08db7af0b7fa8a063729d4d3220ec5b45e26d25618da668889846d0269ba59c",
+    "rank_full_4502.pt": "6184f8ee1599d45ebee7cc41c8fa906e60ac216bce4235a35f0a663c82df1f38",
+    "combo.pt": "18e7f21177963b4a091d1185185b49b679ac6d1c41cf56791edc2e85cf612d6c",
+    "rank_combo_4501.pt": "659b656651dfbcbc67d283f6c603104dbe7b8f83308cbe24c65229edfa02bf84",
+    "rank_full_4501.pt": "3d8412b53030240ac72e88cc1ac610c1e90139c1d2c6f71f8c9ab44c905ea137",
+    "slip.pt": "cd83359dafa3e3f6c9e363e699244695a9ae16a4268b903029771543227b1325",
+    "rank_flip_4503.pt": "95ffd1f39e83156da74aa1c185ed211226068b5f8134055fe9381ce63ff0e025",
+    "combo_base.pt": "3889a9d553447fdd18f548317f1f0f2005693608e82d4683be0fcb496721ab63",
+    "rank_flip_4502.pt": "3ea2a0a2f7dc667aca1d838f4bd04fad9075846ce44a2b8ef93926db40a679d3",
+    "rank_base_4502.pt": "435d010396aea35b9a53f77a932c1ade7fe06ba89bd4275ab9bd99b239579f8f",
+    "rank_combo_4503.pt": "3e8b99f1f023e6bf8587ba37cdeaa39aa6eeb8fba5a4bec66d8a850cd3058fb2",
+    "rank_both_4501.pt": "4ffbebdea2ac7488ce036f2dee809b88337ae2504db9c156e6d19ed2c7786a4b",
+    "rank_both_4502.pt": "99653be1aff5f594da72a3016593e488f4055e6fe1b20d8e1b3d30dfd31c3cab",
+    "rank_both_4503.pt": "7243a1cadf52a31010e578f06d2a14fb47ea91aee84c100fa691d3ae524941ca",
+    "smooth.pt": "283bd7fd1835919c61d0d28a699a301951255ea3184be429dac6b9bd4205113e"
+  },
+  "previous": "8055ed97c4f3a7f79b755831d89d87b0b3dfa018af4efad362c9f3f8ac3de68a",
+  "sources": {
+    "runs/top1_qd43/qd43_warp.py": "106ac5d290be3e21803d4de5a62ec36eace6d776d8fdc69eb99aa0cf4f06a827",
+    "runs/top1_qd43/qd43_control.py": "1f9af3cf3ef7c3f2d94309e28da4df800ffab7b13d85b3bfe5dca85e55d007c6",
+    "study/drift32.py": "adfe26e64443d6768f7a744b741ea7276289f3ebed6c474c841c376ce6e50a72",
+    "study/fast_train.py": "153b5e8318b55d889268410c567c8768322f444feca2e235e29f8ce3b57b2d07",
+    "study/seq_fast.py": "28f781570bd0ea27c536cef854f574ca27ad3db50e81f96682d991732b7385a8",
+    "study/sx30.py": "53f7045d0a26471c9667f701a7c5150ee6dcc89f96b98f411ecda395e9b3921b",
+    "study/stroke29.py": "3c3c1478f444668dc08d43e4ca968ab42a8ccddc79fd6de7136597131051ccc7"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "val": 84555,
+  "records": [
+    {
+      "epoch": 1,
+      "n": 483000,
+      "order": "4790c03c2f420134911162795937ef37a2f693c1bef4c2e61a4fe09efac0c9cc"
+    },
+    {
+      "epoch": 2,
+      "n": 483000,
+      "order": "59fb15f8aef3b377572d39011f5de42f727bff734f78e6a0193b5750e58248a8"
+    }
+  ],
+  "source": "6b63d0a52381d0796da5be0ce51df389a28287cdfe3ed35cd98771228d9c22c9",
+  "weights": "6c16ea5d1ccd1b4a6e21885833aa63919573e7018474c4121fc8c088abf38a53",
+  "seconds": 180.62737517803907,
+  "max_mib": 742
+}

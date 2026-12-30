@@ -1,0 +1,165 @@
+QD48 worker PID 1992
+name, memory.free [MiB], utilization.gpu [%]
+NVIDIA L40S, 43801 MiB, 65 %
+val mean39 28940
+start course Wed Dec 30 13:07:40 2026
+val course_mean 28805
+val True 42 19 0.8447536231884057
+val True 73 14 0.8457391304347827
+val True 91 22 0.8453333333333334
+course_transition 431 2718
+course_transition 432 2718
+course_transition 433 2718
+course_route 4401 2718
+course_route 4402 2718
+course_route 4403 2718
+course_rich 4401 2718
+course_rich 4402 2718
+course_rich 4403 2718
+val course_route 29314
+val course_rich 29329
+val course 29322
+start transfer Wed Dec 30 13:08:38 2026
+val transfer_mean 28231
+val True 42 14 0.8415942028985507
+val True 73 19 0.8411884057971014
+val True 91 22 0.841391304347826
+transfer_transition 431 2718
+transfer_transition 432 2720
+transfer_transition 433 2720
+transfer_route 4401 2720
+transfer_route 4402 2720
+transfer_route 4403 2720
+transfer_rich 4401 2720
+transfer_rich 4402 2720
+transfer_rich 4403 2720
+val transfer_route 28978
+val transfer_rich 29146
+val transfer 29105
+start neither Wed Dec 30 13:09:27 2026
+val neither_mean 28820
+val True 42 19 0.8473333333333334
+val True 73 22 0.8475942028985507
+val True 91 19 0.8469855072463768
+neither_transition 431 2722
+neither_transition 432 2722
+neither_transition 433 2722
+neither_route 4401 2722
+neither_route 4402 2722
+neither_route 4403 2722
+neither_rich 4401 2722
+neither_rich 4402 2722
+neither_rich 4403 2722
+val neither_route 29373
+val neither_rich 29355
+val neither 29376
+start no_sx Wed Dec 30 13:10:20 2026
+val no_sx_mean 28820
+val True 42 19 0.8473333333333334
+val True 73 22 0.8475942028985507
+val True 91 19 0.8469855072463768
+no_sx_transition 431 2722
+no_sx_transition 432 2722
+no_sx_transition 433 2722
+no_sx_route 4401 2722
+no_sx_route 4402 2722
+no_sx_route 4403 2722
+no_sx_rich 4401 2722
+no_sx_rich 4402 2722
+no_sx_rich 4403 2722
+val no_sx_route 29390
+val no_sx_rich 29344
+val no_sx 29383
+start no_hybrid Wed Dec 30 13:11:14 2026
+val no_hybrid_mean 28942
+val True 42 22 0.8518260869565217
+val True 73 14 0.8513913043478261
+val True 91 19 0.8512173913043478
+no_hybrid_transition 431 2722
+no_hybrid_transition 432 2722
+no_hybrid_transition 433 2722
+no_hybrid_route 4401 2722
+no_hybrid_route 4402 2722
+no_hybrid_route 4403 2722
+no_hybrid_rich 4401 2722
+no_hybrid_rich 4402 2722
+no_hybrid_rich 4403 2722
+val no_hybrid_route 29478
+val no_hybrid_rich 29494
+val no_hybrid 29503
+DONE val
+name, memory.free [MiB], utilization.gpu [%]
+NVIDIA L40S, 45710 MiB, 0 %
+test mean39 86915
+start course Wed Dec 30 13:12:14 2026
+test course_mean 86530
+course_transition 431 2714
+course_transition 432 2714
+course_transition 433 2714
+course_route 4401 2714
+course_route 4402 2714
+course_route 4403 2714
+course_rich 4401 2714
+course_rich 4402 2714
+course_rich 4403 2714
+test course_route 87782
+test course_rich 87781
+test course 87812
+start transfer Wed Dec 30 13:12:41 2026
+test transfer_mean 84928
+transfer_transition 431 2714
+transfer_transition 432 2714
+transfer_transition 433 2714
+transfer_route 4401 2714
+transfer_route 4402 2714
+transfer_route 4403 2714
+transfer_rich 4401 2714
+transfer_rich 4402 2714
+transfer_rich 4403 2714
+test transfer_route 87018
+test transfer_rich 87326
+test transfer 87320
+start neither Wed Dec 30 13:13:01 2026
+test neither_mean 86541
+neither_transition 431 2714
+neither_transition 432 2714
+neither_transition 433 2714
+neither_route 4401 2714
+neither_route 4402 2714
+neither_route 4403 2714
+neither_rich 4401 2714
+neither_rich 4402 2714
+neither_rich 4403 2714
+test neither_route 87980
+test neither_rich 87987
+test neither 88016
+start no_sx Wed Dec 30 13:13:25 2026
+test no_sx_mean 86547
+no_sx_transition 431 2714
+no_sx_transition 432 2714
+no_sx_transition 433 2714
+no_sx_route 4401 2714
+no_sx_route 4402 2714
+no_sx_route 4403 2714
+no_sx_rich 4401 2714
+no_sx_rich 4402 2714
+no_sx_rich 4403 2714
+test no_sx_route 87998
+test no_sx_rich 88022
+test no_sx 87997
+start no_hybrid Wed Dec 30 13:13:49 2026
+test no_hybrid_mean 86912
+no_hybrid_transition 431 2714
+no_hybrid_transition 432 2714
+no_hybrid_transition 433 2714
+no_hybrid_route 4401 2714
+no_hybrid_route 4402 2714
+no_hybrid_route 4403 2714
+no_hybrid_rich 4401 2714
+no_hybrid_rich 4402 2714
+no_hybrid_rich 4403 2714
+test no_hybrid_route 88230
+test no_hybrid_rich 88278
+test no_hybrid 88273
+DONE test
+QD48 FINISHED
